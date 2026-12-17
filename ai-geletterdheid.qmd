@@ -59,7 +59,7 @@ Per component staan hieronder de clusters van het AI-GO-raamwerk, met wat ze bij
 
 ## Vaardigheden
 
-- **Technische AI-vaardigheden** (IT-vaardigheden; data-analyse; AI-toepassingen gebruiken; programmeren en algoritmisch denken; AI-modellen ontwikkelen). *Bij TW:* werken in R, Python of Matlab; data opschonen en analyseren; zelf een eenvoudig voorspel- of classificatiemodel bouwen, trainen en eerlijk valideren.
+- **Technische AI-vaardigheden** (IT-vaardigheden; data-analyse; AI-toepassingen gebruiken; programmeren en algoritmisch denken; AI-modellen ontwikkelen). *Bij TW:* werken in R en Python; data opschonen en analyseren; zelf een eenvoudig voorspel- of classificatiemodel bouwen, trainen en eerlijk valideren.
 - **Cognitieve AI-vaardigheden** (kritisch, computationeel, probleemoplossend, creatief en reflectief denken). *Bij TW:* dit zijn de denkvaardigheden uit hoofdstuk 4 van de visie. Kritisch denken betekent hier concreet: een afleiding of code van AI stap voor stap nalopen, randgevallen testen en uitkomsten vergelijken met een schatting (stap 3 van het vierstappenmodel).
 - **AI-interactievaardigheden** (communiceren over AI-uitvoer; erover in gesprek gaan; samenwerken; AI aansturen). *Bij TW:* gericht sparren met AI, vragen om uitleg in plaats van antwoorden (stap 2). Kunnen uitleggen wat je AI liet doen en hoe je het controleerde (stap 4). Een modeluitkomst, mét de onzekerheid, begrijpelijk uitleggen aan een opdrachtgever zonder wiskundige achtergrond.
 

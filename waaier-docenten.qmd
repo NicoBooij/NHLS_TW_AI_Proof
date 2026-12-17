@@ -70,7 +70,7 @@ Onze visie kiest per opdracht op grond van één vraag: welke denkstappen moet d
 | Formatieve toets in de les | 1 | Laat student en docent zien wat de student zelf kan; telt niet mee voor het cijfer. |
 | Mondeling of verdediging | 1 | Het gesprek zelf is het bewijs van eigenaarschap. |
 | Oefenopgaven en huiswerk | 3 | Eerst zelf, dan AI voor uitleg en feedback op de eigen uitwerking (vierstappenmodel). Advies, geen controle. |
-| Practicum programmeren (R, Python, Matlab) | 3–4 | AI mag foutmeldingen uitleggen en code verbeteren; de student kan elke regel uitleggen. |
+| Practicum programmeren (R, Python) | 3–4 | AI mag foutmeldingen uitleggen en code verbeteren; de student kan elke regel uitleggen. |
 | Modelleeropdracht of casus (bijv. regressie, levensduur) | 4 | AI mag meedoen bij analyse en code; de modelkeuze en de interpretatie doet en verantwoordt de student. |
 | Project met opdrachtgever, stage, afstuderen | 4 | Zoals in het werkveld; met tussenproducten, gesprekken en verantwoording van het AI-gebruik. |
 | Opdracht over AI zelf (bijv. bias in een model, een AI-tool vergelijken) | 5 | Hier is AI het onderwerp; kansen, risico's en beperkingen van AI horen bij de beoordeling. |

@@ -70,7 +70,7 @@ Our vision chooses per assignment based on one question: which thinking steps mu
 | Formative test in class | 1 | Shows student and lecturer what the student can do alone; does not count towards the grade. |
 | Oral exam or defence | 1 | The conversation itself is the evidence of ownership. |
 | Practice exercises and homework | 3 | Think first, then AI for explanation and feedback on one's own work (four-step model). Advice, not control. |
-| Programming practical (R, Python, Matlab) | 3–4 | AI may explain error messages and improve code; the student can explain every line. |
+| Programming practical (R, Python) | 3–4 | AI may explain error messages and improve code; the student can explain every line. |
 | Modelling assignment or case (e.g. regression, reliability) | 4 | AI may help with analysis and code; the model choice and interpretation are done and justified by the student. |
 | Project with a client, internship, graduation | 4 | As in the professional field; with intermediate products, conversations and an account of AI use. |
 | Assignment about AI itself (e.g. bias in a model, comparing AI tools) | 5 | Here AI is the subject; opportunities, risks and limitations of AI are part of the assessment. |

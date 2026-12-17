@@ -63,7 +63,7 @@ For each component, the clusters of the AI-GO framework are listed below, with w
 
 ## Skills
 
-- **Technical AI skills** (IT skills; data analysis; using AI applications; programming and algorithmic thinking; developing AI models). *In Applied Mathematics:* working in R, Python or Matlab; cleaning and analysing data; building, training and honestly validating a simple prediction or classification model yourself.
+- **Technical AI skills** (IT skills; data analysis; using AI applications; programming and algorithmic thinking; developing AI models). *In Applied Mathematics:* working in R and Python; cleaning and analysing data; building, training and honestly validating a simple prediction or classification model yourself.
 - **Cognitive AI skills** (critical, computational, problem-solving, creative and reflective thinking). *In Applied Mathematics:* these are the thinking skills from chapter 4 of the vision. Critical thinking concretely means: checking a derivation or code from AI step by step, testing edge cases and comparing results with an estimate (step 3 of the four-step model).
 - **AI interaction skills** (communicating about AI output; discussing it; collaborating; directing AI). *In Applied Mathematics:* targeted sparring with AI, asking for explanations instead of answers (step 2). Being able to explain what you had AI do and how you checked it (step 4). Explaining a model result, including its uncertainty, clearly to a client without a mathematical background.
 
