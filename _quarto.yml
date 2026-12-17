@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: docs
+
+lang: nl
+
+website:
+  title: "TW AI-proof"
+  description: "Open voorstel: hoe de opleiding Toegepaste Wiskunde AI inzet om het kritische denken te versterken. Lees mee, reageer en denk mee."
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Start
+      - href: visie.qmd
+        text: AI-visie (v0.5)
+      - href: meedoen.qmd
+        text: Meedoen en discussie
+    right:
+      - icon: github
+        href: https://github.com/NicoBooij/NHLS_TW_AI_Proof
+        aria-label: GitHub
+  page-footer:
+    center: "Concept – voorstel ter bespreking, nog niet vastgesteld. Initiatief van docenten Toegepaste Wiskunde; geen officieel standpunt van de hogeschool."
+
+format:
+  html:
+    theme: cosmo
+    css: stijl.css
+    toc: true
+    toc-title: "Op deze pagina"
+    toc-depth: 3
+    number-sections: false
+    smooth-scroll: true

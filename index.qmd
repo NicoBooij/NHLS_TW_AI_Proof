@@ -1,0 +1,84 @@
+---
+title: "AI versterkt het denken – samen maken we het waar"
+subtitle: "Een open voorstel van de opleiding Toegepaste Wiskunde, om te lezen, te bespreken en te verbeteren"
+toc: false
+---
+
+::: hero
+[Concept · voorstel ter bespreking]{.status}
+
+AI-tools maken in een paar seconden een uitwerking, een stuk code of een heel verslag. Studenten gebruiken ze, docenten gebruiken ze, het werkveld gebruikt ze. De vraag is dus niet óf AI in ons onderwijs zit, maar **hoe we ervoor zorgen dat studenten er beter van leren denken in plaats van minder.**
+
+Op deze site delen we de AI-visie van de opleiding Toegepaste Wiskunde (TW) en nodigen we iedereen uit om mee te lezen en mee te denken.
+:::
+
+## Waarom deze site?
+
+Sinds eind 2022 is AI in het onderwijs in razend tempo veranderd van curiositeit naar dagelijks gereedschap. Beleid, procedures en officiële websites kunnen dat tempo maar moeilijk bijhouden. Ondertussen staan docenten elke week voor de klas en moeten ze keuzes maken: wat mag hier met AI, wat moet een student zelf kunnen, en hoe zie je dat?
+
+Binnen de opleiding Toegepaste Wiskunde hebben we die keuzes opgeschreven in een **visie op AI in het onderwijs**. Die visie is in een jaar gegroeid, van een eerste opzet in januari 2026 tot de huidige versie 0.5 (december 2026), met commentaar van collega's, een gesprek met de informatiebeveiliging van de hogeschool en een toets aan de Europese AI-verordening.
+
+Een visie wordt pas echt iets als mensen hem lezen, bespreken en ermee aan de slag gaan. We wilden niet wachten tot de visie via de officiële kanalen op een website staat. Daarom staat hij hier: **open, leesbaar op elk apparaat, en met ruimte voor reactie.**
+
+## Waar staan we voor?
+
+::: kader
+**Visie.** We zetten AI bewust in om het kritische denken van studenten te versterken en het leren te versnellen. De denkstappen die een student zelf moet leren, laten we niet aan AI over.
+
+**Houding.** Waar het kan zijn we transparant over AI-gebruik, studenten én docenten; verder vertrouwen we elkaar. Geen fraudejacht, wel goed toetsontwerp.
+:::
+
+Drie uitgangspunten dragen de visie:
+
+1. **AI versterkt het denken, maar neemt het niet over.** AI mag uitleggen, feedback geven en controleren; de denkstap die de student moet leren, doet de student zelf.
+2. **De student is eigenaar van het werk.** Met of zonder AI: de student kan elke stap uitleggen en verdedigen.
+3. **Het leerproces telt, niet alleen het eindproduct.** Voortgang wordt regelmatig zichtbaar gemaakt en besproken.
+
+## Wat betekent "AI-proof"?
+
+Voor ons betekent AI-proof **niet** dat AI buiten de deur wordt gehouden, en ook niet dat alles met AI mag. Het betekent dat een diploma van Toegepaste Wiskunde iets blijft zeggen: dat de afgestudeerde zelf kan redeneren, modelleren en beslissen, én dat hij of zij AI kritisch en verantwoord kan inzetten. Dat bereik je niet met een verbod of met detectiesoftware, maar met:
+
+- duidelijke keuzes over welke denkvaardigheden we **beschermen** en welke we met AI **versterken**;
+- een **vierstappenmodel** voor studenten: eerst zelf, dan gericht sparren, dan controleren en begrijpen, dan delen en verantwoorden;
+- **toetsing in twee sporen**: zonder AI onder toezicht voor de kern van het vak, en mét AI waar het werkveld het ook gebruikt;
+- **verantwoord gebruik**: privacy, auteursrecht, gelijke kansen, duurzaamheid, en een mens die altijd beslist (*human in the loop*).
+
+## Dit is een begin, geen eindpunt
+
+De visie is een **voorstel**. Hij is nog niet vastgesteld en hij is niet af. Juist daarom delen we hem. Wij zijn ervan overtuigd dat een opleiding alleen AI-proof wordt als het gesprek erover breed gevoerd wordt: door docenten, studenten, het werkveld en collega's van andere opleidingen en hogescholen. Iedereen loopt tegen dezelfde vragen aan; laten we de antwoorden delen.
+
+We hopen dat deze site een plek wordt waar dat gesprek op gang komt:
+
+::: kaarten
+::: kaart
+### Lees
+De volledige [AI-visie (versie 0.5)](visie.qmd): visie en missie, uitgangspunten, denkvaardigheden, vierstappenmodel, privacy en ethiek, toetsing en de aansluiting op beleid en wet.
+:::
+
+::: kaart
+### Reageer
+Wat vind je sterk, wat mis je, waar ben je het niet mee eens? Op de pagina [Meedoen en discussie](meedoen.qmd) staat hoe je kunt reageren, met een paar vragen om mee te beginnen.
+:::
+
+::: kaart
+### Deel
+Gebruik je zelf een goede aanpak, een opdrachtformulier of een manier van toetsen die werkt in het AI-tijdperk? Deel het, zodat anderen ervan kunnen leren.
+:::
+:::
+
+## Wat komt hier nog?
+
+Deze site groeit mee met het gesprek. We denken aan:
+
+- voorbeelden van opdrachten en opdrachtformulieren met een duidelijk AI-niveau;
+- een toelichting op de Europese AI-verordening voor het onderwijs: wat zegt de wet echt, en wat niet?
+- ervaringen van studenten en docenten met het vierstappenmodel;
+- nieuwe versies van de visie, waarin we de reacties verwerken.
+
+::: {.callout-note collapse="true" appearance="simple"}
+## In English
+
+This site shares the draft vision on AI in education of the bachelor programme Applied Mathematics (Toegepaste Wiskunde). Its core: *AI strengthens critical thinking, but does not take it over.* Students remain full owners of their work, the learning process counts as much as the end product, and we prefer transparency and trust over fraud detection. The vision is a proposal (version 0.5, December 2026), not yet adopted. We publish it openly to start a broad discussion with colleagues, students, industry and other institutions. Reactions in English are very welcome.
+:::
+
+*Deze site is een initiatief van docenten van de opleiding Toegepaste Wiskunde. De inhoud is een voorstel ter bespreking en geen officieel standpunt van de opleiding of de hogeschool.*

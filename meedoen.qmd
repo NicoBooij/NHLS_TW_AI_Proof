@@ -1,0 +1,45 @@
+---
+title: "Meedoen en discussie"
+subtitle: "Een visie wordt beter als meer mensen meedenken"
+---
+
+## Hoe kun je reageren?
+
+Deze site staat op GitHub. Daar kun je op twee manieren reageren; je hebt alleen een (gratis) GitHub-account nodig.
+
+::: kaarten
+::: kaart
+### Discussie
+Voor meningen, vragen, ervaringen en ideeën: open of beantwoord een onderwerp bij [Discussions](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions).
+:::
+
+::: kaart
+### Concreet voorstel
+Zie je een fout, een onduidelijke zin of een concrete verbetering in de tekst? Maak een [Issue](https://github.com/NicoBooij/NHLS_TW_AI_Proof/issues) aan en noem de paragraaf (bijvoorbeeld "5.2").
+:::
+:::
+
+Geen GitHub-account? Bespreek het dan gewoon met een docent van de opleiding Toegepaste Wiskunde. Elke reactie telt.
+
+## Vragen om mee te beginnen
+
+Weet je niet waar je moet beginnen? Kies een van deze vragen.
+
+1. **Beschermen of versterken?** Welke denkvaardigheden moet een student in jouw vak zelf beheersen, ook zonder AI? En waar mag AI juist helpen? ([hoofdstuk 4](visie.qmd#denkvaardigheden-wat-beschermen-we-wat-versterken-we))
+2. **Het leerproces zichtbaar maken.** Hoe zie je dat een student het werk zelf begrijpt, zonder dat het veel extra nakijkwerk kost? ([paragraaf 5.2](visie.qmd#hoe-maken-we-het-concreet))
+3. **Vertrouwen in plaats van controle.** Is "transparant waar het kan, verder vertrouwen" genoeg? Wat doe je als je twijfelt aan de eigen inbreng van een student? ([paragraaf 2.3](visie.qmd#wat-de-visie-niet-is))
+4. **Gelijke kansen.** Een betaald AI-abonnement geeft een voordeel. Hoe ontwerp je opdrachten die met gratis tools net zo goed te doen zijn? ([paragraaf 6.3](visie.qmd#ethische-vragen))
+5. **De docent als voorbeeld.** Hoe gebruik jij als docent AI, en vertel je dat aan studenten? ([paragraaf 7.5](visie.qmd#hoe-docenten-zelf-ai-gebruiken))
+6. **Het werkveld.** Wat verwacht het werkveld van een afgestudeerde die met AI werkt? Wat moet die echt zelf kunnen?
+7. **Studenten aan het woord.** Helpt het vierstappenmodel je bij het leren, of voelt het als een extra verplichting? ([paragraaf 5.1](visie.qmd#de-vier-stappen))
+
+## Spelregels
+
+- **Respectvol en inhoudelijk.** We bespreken ideeën, geen personen.
+- **Geen persoonsgegevens.** Noem geen namen van studenten of collega's en plaats geen studentwerk, cijfers of vertrouwelijke bedrijfsgegevens.
+- **Ervaringen zijn welkom.** Een concreet voorbeeld uit de les zegt vaak meer dan een algemene mening.
+- **Kritiek is welkom.** Ben je het ergens niet mee eens? Juist dan willen we het horen, liefst met een alternatief.
+
+## Wat gebeurt er met de reacties?
+
+We lezen alle reacties en verzamelen ze. In een volgende versie van de visie verwerken we wat de visie sterker maakt, en we laten in een overzicht zien wat we met de reacties hebben gedaan, zoals we dat ook bij eerdere versies deden.

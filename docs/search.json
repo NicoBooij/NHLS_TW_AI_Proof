@@ -1,0 +1,261 @@
+[
+  {
+    "objectID": "visie.html",
+    "href": "visie.html",
+    "title": "Visie op AI in het onderwijs",
+    "section": "",
+    "text": "WaarschuwingStatus: voorstel ter bespreking\n\n\n\nDit is versie 0.5 (14 december 2026) van een voorstel voor de visie van de opleiding Toegepaste Wiskunde (Academie Technology & Design). De visie is nog niet vastgesteld. Reacties zijn welkom: zie Meedoen en discussie."
+  },
+  {
+    "objectID": "visie.html#aanleiding",
+    "href": "visie.html#aanleiding",
+    "title": "Visie op AI in het onderwijs",
+    "section": "1.1 Aanleiding",
+    "text": "1.1 Aanleiding\nKunstmatige intelligentie (AI), en vooral generatieve AI die tekst, code en berekeningen maakt, is in korte tijd onderdeel geworden van het dagelijks leven van studenten en van het werkveld. Voor een opleiding waarin redeneren, modelleren, rekenen en programmeren centraal staan, is dat een grote verandering. Veel van de taken die studenten bij ons oefenen, kan een AI-tool in een paar seconden uitvoeren, overtuigend en steeds vaker ook goed. Hoe goed, hangt sterk af van de gebruikte AI-tool.\nNHL Stenden vraagt in het addendum AI in Design Based Education (20-10-2026) aan iedere opleiding om haar visie op leren, toetsen en onderwijs te herijken en AI doordacht in het curriculum op te nemen (NHL Stenden, 2026, p. 3–4 en 7–10). Ook de NVAO verwacht dat opleidingen “bewuste en proportionele keuzes maken in de omgang met GenAI” en weegt die keuzes mee bij een visitatie (NHL Stenden, 2026, p. 4–5). Met het oog op de visitatie van Toegepaste Wiskunde in 2027 is een uitgewerkte visie dus ook nodig."
+  },
+  {
+    "objectID": "visie.html#doel-en-status-van-dit-document",
+    "href": "visie.html#doel-en-status-van-dit-document",
+    "title": "Visie op AI in het onderwijs",
+    "section": "1.2 Doel en status van dit document",
+    "text": "1.2 Doel en status van dit document\nDit document is een voorstel voor de visie van de opleiding Toegepaste Wiskunde op het gebruik van AI in het onderwijs. Het is ontstaan uit de eigen onderwijspraktijk in wiskunde, statistiek en programmeren (R en Python) en is besproken met de coördinator en met collega’s. Het voorstel is bedoeld als startpunt voor het gesprek in het opleidingsteam; het is nog niet vastgesteld. Hoofdstuk 9 beschrijft de voorgestelde vervolgstappen."
+  },
+  {
+    "objectID": "visie.html#voor-wie",
+    "href": "visie.html#voor-wie",
+    "title": "Visie op AI in het onderwijs",
+    "section": "1.3 Voor wie",
+    "text": "1.3 Voor wie\nHet document is geschreven voor docenten en studenten van de opleiding, en voor de opleidingscommissie, de examencommissie, het management en werkveldpartners. Het is bewust in gewone taal geschreven, zodat ook lezers zonder achtergrond in onderwijskunde of AI het kunnen volgen."
+  },
+  {
+    "objectID": "visie.html#leeswijzer",
+    "href": "visie.html#leeswijzer",
+    "title": "Visie op AI in het onderwijs",
+    "section": "1.4 Leeswijzer",
+    "text": "1.4 Leeswijzer\n\nHoofdstuk 2 geeft de visie en missie, met uitleg in gewone woorden en wat we onder kritisch denken verstaan.\nHoofdstuk 3 beschrijft de drie uitgangspunten en een aandachtspunt: AI-overproductie.\nHoofdstuk 4 laat zien welke denkvaardigheden we beschermen en welke we met AI versterken.\nHoofdstuk 5 beschrijft het vierstappenmodel en hoe we dat concreet maken in modules en opdrachten.\nHoofdstuk 6 gaat over verantwoord AI-gebruik: privacy, databescherming, eigenaarschap van data en ethiek.\nHoofdstuk 7 beschrijft de gevolgen voor onderwijs en toetsing, de rol van de docent, AI-gebruik door docenten en de ondersteuning van studenten.\nHoofdstuk 8 laat zien hoe de visie aansluit op het beleid van NHL Stenden; hoofdstuk 9 geeft de vervolgstappen.\nBijlage A bevat een begrippenlijst, bijlage B een handreiking voor studenten, bijlage C de toetsing aan de AI-verordening en bijlage D een uitgebreide tabel met denkvaardigheden."
+  },
+  {
+    "objectID": "visie.html#visie",
+    "href": "visie.html#visie",
+    "title": "Visie op AI in het onderwijs",
+    "section": "2.1 Visie",
+    "text": "2.1 Visie\n\nVisie\nWe zetten AI bewust in om het kritische denken van studenten te versterken en het leren te versnellen. De denkstappen die een student zelf moet leren, laten we niet aan AI over.\n\nIn gewone woorden: AI is voor ons een hulpmiddel om beter te leren denken, geen machine die het denken van de student vervangt. AI mag uitleggen, feedback geven, alternatieven laten zien en fouten helpen opsporen. Maar het begrijpen, het kiezen en het redeneren doet de student zelf, want dat is precies wat een toegepast wiskundige in het werkveld moet kunnen.\nWat bedoelen we met kritisch denken? Kritisch denken is redelijk en reflectief denken, gericht op de vraag wat je moet geloven of doen (Ennis, 2011). Voor een toegepast wiskundige betekent dat:\n\naannames herkennen en nagaan of ze kloppen;\neen redenering, afleiding of berekening stap voor stap controleren;\nbeoordelen of een uitkomst aannemelijk is, bijvoorbeeld met een schatting of een randgeval;\nbewust kiezen welke methode of welk model bij een vraag past, en die keuze kunnen verantwoorden.\n\nPrecies dit vermogen is nodig om de uitvoer van AI te beoordelen. Het addendum noemt kritisch denken daarom als een van de denkprocessen die een opleiding kan beschermen (NHL Stenden, 2026, p. 8–9).\nWat bedoelen we met ‘denkstappen die de student zelf moet leren’? Dat is het denken dat het leerdoel van een opdracht is: bij een opgave over limieten de limiet zelf bepalen, bij een statistiekopdracht de juiste toets kiezen en de uitkomst interpreteren, bij een modelleeropdracht de praktijkvraag vertalen naar een model. Ander werk, zoals een foutmelding opzoeken of een tekst opmaken, mag AI overnemen."
+  },
+  {
+    "objectID": "visie.html#missie",
+    "href": "visie.html#missie",
+    "title": "Visie op AI in het onderwijs",
+    "section": "2.2 Missie",
+    "text": "2.2 Missie\n\nMissie\nWe leren studenten AI te gebruiken als kritische sparringpartner bij wiskundig redeneren, modelleren, programmeren en data-analyse. De student blijft volledig eigenaar van het eigen werk en laat het leerproces stap voor stap zien.\n\nIn gewone woorden: een sparringpartner is iemand met wie je ideeën uitwisselt en die je scherp houdt, maar die niet het werk voor je doet. Tegelijkertijd weten we: AI kan het werk wel doen, en dat gebeurt ook vaak. Juist daarom is het een bewuste keuze hoe je AI gebruikt. Studenten leren AI zo te gebruiken: als gesprekspartner die vragen beantwoordt en tegenvragen stelt, en die ze zelf kritisch controleren. Ze laten regelmatig zien hoe hun werk tot stand komt, zodat docenten en medestudenten kunnen meekijken en meedenken."
+  },
+  {
+    "objectID": "visie.html#wat-de-visie-niet-is",
+    "href": "visie.html#wat-de-visie-niet-is",
+    "title": "Visie op AI in het onderwijs",
+    "section": "2.3 Wat de visie niet is",
+    "text": "2.3 Wat de visie niet is\n\nGeen verbod. We verbieden AI niet waar het werkveld het gebruikt; studenten moeten er juist goed mee leren werken.\nGeen vrijbrief. Het is niet de bedoeling dat AI het werk doet en de student het antwoord overneemt zonder het te begrijpen.\nGeen fraudejacht. We besteden geen tijd aan het opsporen van AI-gebruik: AI-detectors zijn onbetrouwbaar en bijna iedereen gebruikt AI. De vraag is niet óf een student AI heeft gebruikt, maar of de student eigenaar is van het werk: kan de student het uitleggen en verdedigen? Ook het addendum zegt dat de oplossing niet ligt in meer controle en fraudedetectie, maar in goed toetsontwerp (NHL Stenden, 2026, p. 9). Ons uitgangspunt: transparant waar het kan, en verder vertrouwen.\nGeen wiskunde zonder inspanning. Leren blijft moeite kosten; AI kan het leren sneller en rijker maken, niet overbodig.\nGeen vervanging van de docent. De docent blijft de expert, coach en beoordelaar, en is eindverantwoordelijk. AI kan fouten maken; bij twijfel bespreekt de student het met de docent."
+  },
+  {
+    "objectID": "visie.html#ai-versterkt-het-denken-maar-neemt-het-niet-over",
+    "href": "visie.html#ai-versterkt-het-denken-maar-neemt-het-niet-over",
+    "title": "Visie op AI in het onderwijs",
+    "section": "3.1 AI versterkt het denken, maar neemt het niet over",
+    "text": "3.1 AI versterkt het denken, maar neemt het niet over\nHet grootste risico van AI in het onderwijs is niet fraude, maar het uitbesteden van denkstappen (in de literatuur cognitive offloading genoemd; Risko & Gilbert, 2016). Daarmee bedoelen we dat een student een denkstap die de student juist zelf moet leren, zonder nadenken aan AI overlaat. Het resultaat ziet er goed uit, maar de student heeft het niet zelf bedacht en begrijpt het vaak niet. Zo ontstaat de schijn van begrip, terwijl de eigen vaardigheden juist afnemen.\nOnderzoek laat zien dat dit risico reëel is, juist in de wiskunde. In een veldexperiment met bijna duizend scholieren maakten leerlingen met een gewone chatbot de oefenopgaven veel beter, maar op de toets zonder AI scoorden ze slechter dan leerlingen die geen chatbot hadden. Bij een chatbot die was ingesteld om hints en uitleg te geven in plaats van antwoorden, verdween dat nadeel grotendeels (Bastani et al., 2025). Ook in een onderzoek onder 666 deelnemers hing veel AI-gebruik samen met minder kritisch denken, via het uitbesteden van denkstappen (Gerlich, 2025).\nNiet al het uitbesteden is slecht. Ook een rekenmachine of een statistisch programma neemt werk over, en daardoor houdt de student tijd over voor het echte denken. Het addendum van NHL Stenden noemt dit ook: wie eenvoudige taken met AI laat ondersteunen, houdt meer ruimte over voor kritisch en creatief denken (NHL Stenden, 2026, p. 20–21). Het gaat mis als de student juist de denkstap uitbesteedt die het doel van de opdracht is.\nGoed ingezet doet AI het omgekeerde en versterkt het leren:\n\nSnellere feedback: de student krijgt direct een reactie op een redenering, een berekening of een stuk code, en hoeft niet tot de volgende les te wachten.\nMeer diepgang: de student kan snel verschillende oplossingsmethoden naast elkaar zetten en vergelijken.\nBeter nadenken over het eigen denken: door AI te vragen een oplossing stap voor stap te verantwoorden, en zelf te controleren of die redenering klopt, leert de student het eigen denkproces te bewaken (metacognitie)."
+  },
+  {
+    "objectID": "visie.html#de-student-is-eigenaar-van-het-werk",
+    "href": "visie.html#de-student-is-eigenaar-van-het-werk",
+    "title": "Visie op AI in het onderwijs",
+    "section": "3.2 De student is eigenaar van het werk",
+    "text": "3.2 De student is eigenaar van het werk\nVoor alle opdrachten, code en analyses geldt één duidelijke afspraak: de student is voor honderd procent eigenaar van het eindproduct. Het maakt niet uit of een regel code, een formule of een stuk tekst met of zonder AI tot stand is gekomen. Dat betekent:\n\nKunnen uitleggen. Kan een student niet zelf toelichten waarom een model is gekozen, wat een stuk code doet of welke aannames onder een berekening liggen, dan beheerst de student de stof (nog) niet.\nKritisch controleren. AI kan fouten maken die heel overtuigend klinken; dat heet hallucineren. Niet elke fout is voor een student te vinden, maar de student is zich bewust van dit risico en neemt een uitkomst niet zonder controle over.\nOpen zijn over het gebruik. De student vermeldt welke AI-tool is gebruikt, waarvoor, en hoe de uitkomst is gecontroleerd (zie 5.2 en hoofdstuk 6)."
+  },
+  {
+    "objectID": "visie.html#het-leerproces-telt-niet-alleen-het-eindproduct",
+    "href": "visie.html#het-leerproces-telt-niet-alleen-het-eindproduct",
+    "title": "Visie op AI in het onderwijs",
+    "section": "3.3 Het leerproces telt, niet alleen het eindproduct",
+    "text": "3.3 Het leerproces telt, niet alleen het eindproduct\nMet de huidige AI-tools kan een student weken niets doen en in de laatste nacht voor de deadline een verslag laten maken dat er acceptabel uitziet. Als docenten kunnen en willen we daarom niet alleen op het eindverslag beoordelen. De aandacht verschuift van het eindproduct naar het leerproces:\n\nRegelmatig zichtbaar werk. Geen grote opleveringen uit het niets, maar voortgang die stap voor stap wordt opgebouwd en regelmatig getoond: code, verkenningen van data, wiskundige afleidingen. Het werk wordt in herhaalde rondes verbeterd (iteratief werken).\nErvaringen delen in de groep. Studenten bespreken niet alleen wát ze gedaan hebben, maar ook hóé: wat lieten ze AI doen, wat deden ze zelf, en hoe hebben ze het gecontroleerd? Welke vraag aan AI leverde juist helderheid op? Hoe hebben medestudenten een vergelijkbaar probleem aangepakt?\nFeedback tijdens het leren. Het gesprek in de contacturen, de werksessies en de mondelinge toelichtingen geven het beste beeld van wat een student kan. Deze formatieve momenten tellen niet mee voor het cijfer, maar helpen de student vooruit."
+  },
+  {
+    "objectID": "visie.html#een-aandachtspunt-ai-overproductie",
+    "href": "visie.html#een-aandachtspunt-ai-overproductie",
+    "title": "Visie op AI in het onderwijs",
+    "section": "3.4 Een aandachtspunt: AI-overproductie",
+    "text": "3.4 Een aandachtspunt: AI-overproductie\nAI maakt het heel makkelijk om veel te maken: lange verslagen, extra opgaven, uitgebreide feedback, hele readers. Dat gebeurt in de praktijk veel, bij studenten én bij docenten. Maar meer tekst is niet meer leren. De lezer, of dat nu een docent, een student of een opdrachtgever is, heeft beperkte tijd, en een lange AI-tekst kan verbergen dat het eigen denken ontbreekt. Daarom kiezen we voor kwaliteit boven hoeveelheid:\n\nOpdrachten vragen om de kern: een maximale omvang, een korte conclusie, een advies op één pagina.\nStudenten leren AI-uitvoer in te korten tot wat er echt toe doet.\nDocenten die met AI lesmateriaal of feedback maken, kiezen bewust wat studenten echt nodig hebben."
+  },
+  {
+    "objectID": "visie.html#de-vier-stappen",
+    "href": "visie.html#de-vier-stappen",
+    "title": "Visie op AI in het onderwijs",
+    "section": "5.1 De vier stappen",
+    "text": "5.1 De vier stappen\nOm de uitgangspunten in de praktijk te brengen, werken studenten volgens vier stappen. Het model is eenvoudig genoeg voor een eerstejaars en blijft bruikbaar tot en met het afstuderen.\n\n\n\n\n\n\n\n\nStap\nWat doet de student?\nVraag om jezelf te stellen\n\n\n\n\n1. Eerst zelf\nVoordat de student een vraag aan AI stelt, zet de student het probleem zelf op papier: wat is gegeven, wat is gevraagd, welke grootheden en randvoorwaarden zijn er, wat verwacht ik als uitkomst?\nWat weet ik al, en waar loop ik precies vast?\n\n\n2. Gericht sparren\nDe student gebruikt AI om begrippen te verhelderen, fouten in code te vinden of aannames te testen. De student vraagt om uitleg, niet om een kant-en-klare uitwerking.\nLeer ik hiervan, of laat ik het werk doen?\n\n\n3. Controleren en begrijpen\nDe student loopt elke stap na en weet precies wat elke regel code of elke rekenstap doet. De student test randgevallen en vergelijkt met het lesmateriaal.\nKan ik dit nu ook zonder AI uitleggen?\n\n\n4. Delen en verantwoorden\nDe student deelt de bevindingen regelmatig met medestudenten en docent: wat liet de student AI doen, wat deed de student zelf, en hoe is het gecontroleerd?\nKan ik laten zien hoe ik tot dit resultaat ben gekomen?\n\n\n\nVoorbeeld van een goede vraag aan AI. Een eerstejaars die limieten nog lastig vindt, vraagt niet “wat is het antwoord?”, maar: “Ik ben eerstejaars en begrijp niet hoe ik de limiet van (3x² + 2)/(x² − 1) voor x naar oneindig bepaal. Kun je de aanpak stap voor stap uitleggen, zonder het antwoord te geven?” Daarna maakt de student zelf een vergelijkbare opgave en controleert die met de regels uit het lesmateriaal.\nWaar komt het model vandaan? Het vierstappenmodel is binnen de opleiding ontwikkeld, vanuit de eigen onderwijspraktijk (versie 0.1 van deze visie, januari 2026). Het is geen extern getoetst model. Het sluit wel aan bij onderzoek: AI helpt het leren als het uitleg en hints geeft in plaats van antwoorden, en schaadt het leren als het als kruk wordt gebruikt (Bastani et al., 2025). Ook het addendum vraagt om een bewuste balans tussen taken met en zonder AI (NHL Stenden, 2026, p. 21). We evalueren het model samen met studenten en stellen het bij waar nodig (hoofdstuk 9).\nBijlage B bevat een uitgebreidere handreiking voor studenten, voor beginners en voor gevorderden."
+  },
+  {
+    "objectID": "visie.html#hoe-maken-we-het-concreet",
+    "href": "visie.html#hoe-maken-we-het-concreet",
+    "title": "Visie op AI in het onderwijs",
+    "section": "5.2 Hoe maken we het concreet?",
+    "text": "5.2 Hoe maken we het concreet?\nEen visie werkt alleen als duidelijk is wat er in elke module en elke opdracht gebeurt. De tabel laat zien hoe we de denkvaardigheden (hoofdstuk 4), het vierstappenmodel en de afspraken (6.4) in de praktijk brengen, en hoe we zien dat het werkt. Daarbij geldt: transparant waar het kan, en verder vertrouwen. Het gaat om leren zichtbaar maken, niet om controleren of iemand AI heeft gebruikt.\n\n\n\n\n\n\n\n\nOnderdeel\nHoe we het doen\nHoe we zien dat het werkt\n\n\n\n\nDenkvaardigheden (hoofdstuk 4)\nPer module staat in de OER en de studiewijzer welke denkvaardigheden de student zelf moet beheersen.\nToetsing zonder AI onder toezicht (spoor 1) en mondelinge toelichting.\n\n\nVierstappenmodel\nElk opdrachtformulier noemt het AI-niveau (AIAS) en welke stappen zichtbaar moeten zijn, bijvoorbeeld een eigen aanzet (stap 1) en een korte verantwoording (stap 4).\nDe eigen aanzet en de verantwoording worden in de les besproken; bij twijfel volgt een kort gesprek.\n\n\nAfspraken (6.4)\nIn de eerste les van elke module bespreekt de docent het AI-niveau en de afspraken.\nStudenten kunnen uitleggen wat er in het vak met AI mag.\n\n\nVerantwoording van AI-gebruik\nBij elke opdracht met AI beantwoordt de student drie vragen: welke tool, waarvoor? wat heb ik zelf gedaan? hoe heb ik het gecontroleerd?\nDe antwoorden zijn kort en worden besproken, niet afgerekend.\n\n\n\nOok buiten de wiskunde. Het patroon is in elk vak hetzelfde: eerst zelf, dan sparren, dan controleren, dan delen. Een docent kan voor elk vak, ook bij projectonderwijs, schrijfopdrachten, stage en afstuderen, steeds dezelfde drie vragen stellen: welk denkwerk moet de student in dit vak zelf leren? Waar mag AI daarbij helpen? En hoe zie ik dat de student het zelf beheerst? De antwoorden komen in de studiewijzer of, bij stage en afstuderen, in de afstudeerhandleiding; dat laatste vraagt de NVAO ook (NHL Stenden, 2026, p. 5)."
+  },
+  {
+    "objectID": "visie.html#privacy-en-bescherming-van-gegevens",
+    "href": "visie.html#privacy-en-bescherming-van-gegevens",
+    "title": "Visie op AI in het onderwijs",
+    "section": "6.1 Privacy en bescherming van gegevens",
+    "text": "6.1 Privacy en bescherming van gegevens\n\nPersoonsgegevens: eerst anonimiseren, nooit in afgekeurde tools. Namen, studentnummers, cijfers, foto’s en andere gegevens waarmee iemand herkenbaar is, voeren we niet in bij tools die de hogeschool heeft afgekeurd. Een lijst met goedgekeurde tools is er (nog) niet; waar het kan, maken we gegevens daarom eerst onherkenbaar. Dit volgt uit de AVG en het AI Compliance Beleid van NHL Stenden, en geldt voor studenten én docenten.\nData anonimiseren. Werken studenten met echte data (bijvoorbeeld uit zorg of verzekeringen), dan gebeurt dat alleen met geanonimiseerde gegevens en met toestemming van de eigenaar.\nBewust van opslag. Wat in een AI-tool wordt ingevoerd, kan door de aanbieder worden opgeslagen en soms gebruikt om het model verder te trainen. Ga er daarom van uit dat ingevoerde gegevens niet meer helemaal van jou zijn.\nLet op waar gegevens terechtkomen (soevereiniteit). Veel AI-tools komen van Amerikaanse bedrijven. Die vallen onder Amerikaanse wetgeving, waardoor overheidsinstanties daar toegang tot gegevens kunnen afdwingen, ook als de servers in Europa staan. Persoonsgegevens en vertrouwelijke gegevens anonimiseren we daarom eerst, en we voeren ze nooit in bij tools die de hogeschool heeft afgekeurd (AVG)."
+  },
+  {
+    "objectID": "visie.html#eigenaarschap-van-data-en-werk",
+    "href": "visie.html#eigenaarschap-van-data-en-werk",
+    "title": "Visie op AI in het onderwijs",
+    "section": "6.2 Eigenaarschap van data en werk",
+    "text": "6.2 Eigenaarschap van data en werk\n\nBedrijfsdata blijven van de opdrachtgever. Vertrouwelijke informatie van een opdrachtgever of stagebedrijf gaat niet zonder toestemming in een AI-tool. Geheimhoudingsafspraken gelden ook voor AI.\nAuteursrecht respecteren. Beschermd materiaal (boeken, artikelen, lesmateriaal van anderen) wordt niet zonder toestemming ingevoerd (NHL Stenden, 2026, p. 27).\nHet werk van de student is van de student. AI beoordeelt studentwerk nooit zelfstandig. Een docent kan AI wel gebruiken om het nakijken voor te bereiden of om de eigen beoordeling te controleren, altijd met geanonimiseerd werk. De examinator controleert elke uitkomst en stelt zelf de score en het cijfer vast. Een score is dus altijd een eigen oordeel, dat de docent ook zonder AI kan uitleggen. Een wettelijke plicht om studenten hierover vooraf te informeren is er niet: bij geanonimiseerd werk geldt de AVG niet, en de informatieplicht van de AI-verordening (art. 26) geldt alleen voor hoog-risicosystemen, zoals een tool die zelfstandig beoordeelt (6.3). Toch zijn we er als opleiding open over: docenten vertellen studenten hoe zij AI bij het nakijken gebruiken (zie 7.5).\nVerantwoordelijk voor de uitkomst. Wie AI-uitvoer gebruikt, blijft verantwoordelijk voor de juistheid ervan en controleert bronnen, omdat AI ook niet-bestaande bronnen kan verzinnen."
+  },
+  {
+    "objectID": "visie.html#ethische-vragen",
+    "href": "visie.html#ethische-vragen",
+    "title": "Visie op AI in het onderwijs",
+    "section": "6.3 Ethische vragen",
+    "text": "6.3 Ethische vragen\n\nBias (vooringenomenheid). AI leert van bestaande data, en die data kunnen eenzijdig zijn. Daardoor kunnen uitkomsten oneerlijk uitpakken voor bepaalde groepen. Voor toegepast wiskundigen is dit ook vakinhoud: bias in data en modellen herkennen hoort bij het vak.\nTransparantie. Bij opdrachten en toetsen verantwoorden studenten hun AI-gebruik: welke tool, waarvoor en hoe de uitkomst is gecontroleerd. Dat hoort bij de toetsing, want de docent moet kunnen zien wat de student zelf kan (hoofdstuk 7). Voor de opleiding en docenten gelden de transparantieregels van de AI-verordening (art. 50): een chatbot die de opleiding aanbiedt, maakt duidelijk dat het AI is, en beeld, audio of video die echt lijkt op bestaande personen (een deepfake) wordt als kunstmatig aangeduid. Lesmateriaal dat een docent met AI maakt en zelf controleert, zoals readers, opgaven, uitwerkingen en presentaties, valt daar niet onder; daarvoor geldt geen wettelijke vermeldingsplicht. De docent blijft verantwoordelijk voor de inhoud. Toch zijn docenten er open over: wie van studenten transparantie vraagt, geeft zelf het goede voorbeeld (7.5).\nGelijke kansen. Opdrachten moeten voor alle studenten goed uitvoerbaar zijn. Niet iedere student heeft een betaald AI-abonnement (ongeveer € 20 per maand); wie dat wel heeft, kan met sterkere modellen werken en daardoor een voordeel hebben. Opdrachten moeten daarom ook goed uit te voeren zijn met gratis AI-tools of met tools die de hogeschool aanbiedt. Docenten houden daarbij rekening met gelijke kansen, zoals het beleid van NHL Stenden vraagt (NHL Stenden, 2026, p. 16).\nDuurzaamheid. AI-gebruik kost energie. We gebruiken AI waar het echt iets toevoegt, niet voor alles (NHL Stenden, 2026, p. 27). Om het in verhouding te zien: een korte vraag aan een chatbot kost naar schatting 0,2 tot 0,3 wattuur (Google, 2025). Een uur video streamen kost ongeveer 80 wattuur (IEA, 2020). Eén uur Netflix kijken staat dus gelijk aan enkele honderden korte vragen. Lange taken, zoals het laten schrijven van een heel verslag of code, kosten wel meer.\nDe mens beslist. AI neemt nooit een beslissing over een student, zoals een cijfer, een toelating of een studievoortgangsbeslissing. Er is altijd een mens die meekijkt en ingrijpt (human in the loop), en de docent is eindverantwoordelijk. AI-systemen die leerresultaten evalueren zijn volgens de AI-verordening hoog risico (bijlage III, punt 3; NHL Stenden, 2026, p. 24), ook als ze alleen feedback geven om het leerproces te sturen. Daarom maken we onderscheid:\n\nEen student die zelf een AI-tool om feedback vraagt, gebruikt AI als hulpmiddel bij het leren; daarvoor gelden de afspraken in 6.4.\nGebruikt een docent AI ter voorbereiding of controle van het nakijken, dan gelden de voorwaarden in 6.2: geanonimiseerd werk, en de examinator stelt zelf de score vast.\nWil de opleiding een AI-tool inzetten die studentwerk zelfstandig beoordeelt of feedback geeft, dan gebeurt dat alleen na toetsing door het AI Compliance Team, met menselijk toezicht door de docent en met duidelijke informatie aan studenten.\n\nGeen emotieherkenning; AI-toezicht bij toetsen alleen onder voorwaarden. AI-systemen die emoties van studenten herkennen zijn in het onderwijs verboden (AI-verordening, art. 5). AI-systemen die fraude tijdens toetsen opsporen, zoals online proctoring, zijn hoog risico. Ze mogen alleen worden ingezet als aan alle eisen van de AI-verordening is voldaan (vanaf 2 december 2027). AI-detectors, die zouden aangeven of een tekst met AI is geschreven, zijn onbetrouwbaar; een uitslag is op zichzelf geen bewijs van fraude, en we gebruiken ze niet om studenten op te sporen (2.3). Bij twijfel over de eigen inbreng voeren we een gesprek met de student (hoofdstuk 7).\nEigen denkvermogen en keuzevrijheid. Studenten leren AI zo te gebruiken dat hun eigen vermogen om zelfstandig en kritisch te denken niet afneemt (zie hoofdstuk 3)."
+  },
+  {
+    "objectID": "visie.html#afspraken-in-het-kort",
+    "href": "visie.html#afspraken-in-het-kort",
+    "title": "Visie op AI in het onderwijs",
+    "section": "6.4 Afspraken in het kort",
+    "text": "6.4 Afspraken in het kort\n\nZeven afspraken voor studenten en docenten (gebaseerd op bijlage I van het addendum)\n\nJe blijft zelf verantwoordelijk voor wat je invoert en voor de kwaliteit van wat je gebruikt.\nBij opdrachten en toetsen vermeld je welke AI-tool je gebruikt hebt, waarvoor en hoe je de uitkomst hebt gecontroleerd.\nJe voert geen persoonsgegevens, vertrouwelijke bedrijfsdata of niet-geanonimiseerde onderzoeksdata in bij tools die de hogeschool heeft afgekeurd; waar het kan, anonimiseer je eerst.\nJe voert geen auteursrechtelijk beschermd materiaal in zonder toestemming.\nJe kiest bewust welke taken je aan AI overlaat en welke niet.\nJe gebruikt AI alleen waar het iets toevoegt, ook met het oog op duurzaamheid.\nAI neemt nooit een beslissing over een student; de docent houdt altijd toezicht en is eindverantwoordelijk.\n\nDeze afspraken gelden vanaf de vaststelling van deze visie door het MT (datum: in te vullen)."
+  },
+  {
+    "objectID": "visie.html#twee-sporen-toetsen-met-en-zonder-ai",
+    "href": "visie.html#twee-sporen-toetsen-met-en-zonder-ai",
+    "title": "Visie op AI in het onderwijs",
+    "section": "7.1 Twee sporen: toetsen met en zonder AI",
+    "text": "7.1 Twee sporen: toetsen met en zonder AI\nWe volgen de tweesporenaanpak uit het addendum (NHL Stenden, 2026, p. 15–16; Liu & Bridgeman, 2023):\n\nSpoor 1 – zonder AI, onder toezicht. Voor wiskundige basiskennis en de denkvaardigheden die we beschermen (hoofdstuk 4), bijvoorbeeld een schriftelijk tentamen.\nSpoor 2 – met AI. Voor opdrachten waarin het werkveld ook AI gebruikt, zoals projecten en practica. Daarbij geven we duidelijke instructies over wat mag, vragen we om openheid over het gebruik, en houden we zicht op het proces."
+  },
+  {
+    "objectID": "visie.html#meer-soorten-bewijs-van-leren",
+    "href": "visie.html#meer-soorten-bewijs-van-leren",
+    "title": "Visie op AI in het onderwijs",
+    "section": "7.2 Meer soorten bewijs van leren",
+    "text": "7.2 Meer soorten bewijs van leren\nEen verslag dat thuis is geschreven, zegt zonder zicht op het proces weinig meer over wat een student kan. Het addendum spreekt van proxy’s: indirecte bewijzen van leren, in vier soorten (NHL Stenden, 2026, p. 14–18). We gebruiken een mix daarvan:\n\n\n\n\n\n\n\nSoort\nVoorbeelden in onze opleiding\n\n\n\n\nProduct\nTentamen, verslag, model, programmacode, advies aan een opdrachtgever.\n\n\nPrestatie\nMondelinge toelichting, code-review, presentatie, verdediging, demonstratie.\n\n\nProces\nRegelmatige tussenversies, logboek, afleidingen, verantwoording van AI-gebruik, feedback van medestudenten.\n\n\nPraktijk\nStage, werken aan een echte vraag van een opdrachtgever."
+  },
+  {
+    "objectID": "visie.html#duidelijke-instructie-bij-elke-opdracht",
+    "href": "visie.html#duidelijke-instructie-bij-elke-opdracht",
+    "title": "Visie op AI in het onderwijs",
+    "section": "7.3 Duidelijke instructie bij elke opdracht",
+    "text": "7.3 Duidelijke instructie bij elke opdracht\n\nWat we van studenten verwachten, staat op papier: in de OER en de studiewijzer van elke module, en in elk opdrachtformulier. Daar staat wat er met AI mag, welke denkstappen de student zelf doet en hoe de student het AI-gebruik verantwoordt (5.2).\nVoor het AI-niveau gebruiken we de vijf niveaus van de AI Assessment Scale (AIAS), van “geen AI” tot “AI volledig geïntegreerd” (NHL Stenden, 2026, p. 18).\nDe student verantwoordt het AI-gebruik kort, met de drie vragen uit 5.2.\nDe docent bespreekt de instructie in de les, zodat studenten weten wat er verwacht wordt (NHL Stenden, 2026, p. 18).\nBij twijfel over de eigen inbreng volgt een kort gesprek, waarin de student laat zien dat het werk begrepen is. Dat is geen fraudeonderzoek: de vraag is of de student eigenaar is van het werk."
+  },
+  {
+    "objectID": "visie.html#de-rol-van-de-docent",
+    "href": "visie.html#de-rol-van-de-docent",
+    "title": "Visie op AI in het onderwijs",
+    "section": "7.4 De rol van de docent",
+    "text": "7.4 De rol van de docent\n\nDe docent is coach: bespreekt met studenten hoe ze AI gebruiken en wat dat met hun leren doet.\nDe docent is examinator: kiest per toets het spoor en de soorten bewijs, en beslist zelf, op basis van meerdere bewijzen.\nDocenten stemmen af met collega’s over grensgevallen bij het beoordelen (kalibreren).\nDocenten ontwikkelen zich: AI-geletterdheid en toetsbekwaamheid in het AI-tijdperk zijn een gezamenlijke opgave van team en hogeschool (NHL Stenden, 2026, p. 18–19 en 23–24). Dit is ook een wettelijke plicht: de hogeschool moet maatregelen nemen om de AI-geletterdheid van medewerkers die met AI werken te ondersteunen (AI-verordening, art. 4)."
+  },
+  {
+    "objectID": "visie.html#hoe-docenten-zelf-ai-gebruiken",
+    "href": "visie.html#hoe-docenten-zelf-ai-gebruiken",
+    "title": "Visie op AI in het onderwijs",
+    "section": "7.5 Hoe docenten zelf AI gebruiken",
+    "text": "7.5 Hoe docenten zelf AI gebruiken\nOok docenten gebruiken AI, bijvoorbeeld om lesmateriaal en oefenopgaven te maken, uitwerkingen te controleren, het nakijken voor te bereiden of de eigen beoordeling te kalibreren. Daarvoor geldt hetzelfde als voor studenten:\n\nAI als nieuwe collega. Behandel AI als een nieuwe collega: snel en vaak goed, maar je controleert het werk voordat je het gebruikt. De docent houdt toezicht (human in the loop) en is eindverantwoordelijk voor alles wat bij studenten terechtkomt, van een opgave tot een cijfer.\nTransparant als voorbeeld. Docenten vertellen studenten hoe zij AI gebruiken: bij het maken van lesmateriaal, bij feedback en bij het voorbereiden van het nakijken. Dat is geen wettelijke plicht (6.2 en 6.3), maar onze houding: wie van studenten openheid vraagt, geeft zelf het goede voorbeeld.\nNiet meer dan nodig. Ook voor docenten geldt: kwaliteit boven hoeveelheid (3.4)."
+  },
+  {
+    "objectID": "visie.html#hoe-we-studenten-ondersteunen",
+    "href": "visie.html#hoe-we-studenten-ondersteunen",
+    "title": "Visie op AI in het onderwijs",
+    "section": "7.6 Hoe we studenten ondersteunen",
+    "text": "7.6 Hoe we studenten ondersteunen\nStudenten leren goed AI-gebruik niet vanzelf. Het addendum noemt doelgerichte begeleiding over verantwoord AI-gebruik daarom expliciet als taak van de opleiding (NHL Stenden, 2026, p. 21). Wij ondersteunen studenten zo:\n\nIn elk vak. De docent bespreekt in de eerste les wat er met AI mag en laat zien hoe AI in dat vak goed werkt, bijvoorbeeld hoe je een goede vraag stelt over een R-foutmelding of over een limiet (5.1). Want wat goed AI-gebruik is, verschilt per vak.\nVoordoen. Docenten laten in de les zien hoe zij zelf met AI werken, inclusief het controleren van de uitkomst.\nOpbouw door de opleiding heen. In het eerste jaar ligt de nadruk op eerst zelf doen en gericht vragen; later op AI als sparringpartner bij modelleren, projecten en afstuderen (bijlage B).\nSamen leren. Studenten delen in de groep wat werkt en wat niet (3.3).\nGelijke toegang. Opdrachten zijn uit te voeren met gratis AI-tools of met tools die de hogeschool aanbiedt (6.3)."
+  },
+  {
+    "objectID": "visie.html#b.1-voor-beginners",
+    "href": "visie.html#b.1-voor-beginners",
+    "title": "Visie op AI in het onderwijs",
+    "section": "B.1 Voor beginners",
+    "text": "B.1 Voor beginners\n\nBegin bij jezelf. Schrijf het probleem in eigen woorden op. Noteer wat je al weet en waar je precies vastloopt.\nStel een goede vraag. Vertel wat je studeert, wat je voorkennis is en wat je niet begrijpt. Vraag om uitleg, niet om het antwoord.\nKies het soort hulp: uitleg van een begrip, een stapsgewijze aanpak, of een vergelijkbaar voorbeeld met andere getallen.\nVolg actief. Stop bij elke stap en controleer of je het begrijpt. Vraag door: “waarom is deze stap nodig?”\nControleer en vergelijk. Los het probleem daarna zelf op zonder AI, vergelijk met de uitleg en met het lesmateriaal.\nReflecteer. Wat begrijp je nu beter? Welke vragen neem je mee naar de docent?\n\nVeiligheidsregels: blijf zelf nadenken en controleren; werk van eenvoudig naar moeilijk; AI kan fouten maken, dus bespreek twijfels met je docent."
+  },
+  {
+    "objectID": "visie.html#b.2-voor-gevorderden",
+    "href": "visie.html#b.2-voor-gevorderden",
+    "title": "Visie op AI in het onderwijs",
+    "section": "B.2 Voor gevorderden",
+    "text": "B.2 Voor gevorderden\n\nVan gebruiken naar samenwerken. Vraag niet alleen om oplossingen, maar om denkwijzen: “laat je redenering bij deze integraal stap voor stap zien.”\nKritisch kijken. Vraag naar de onderliggende stelling, zoek alternatieve aanpakken, en test de grenzen: “wanneer werkt deze methode niet?”\nAdvocaat van de duivel. Laat AI je eigen oplossing aanvallen en zoek de zwakke plekken in je redenering.\nFouten zoeken. Geef je eigen uitwerking en vraag welke fouten erin zitten en waarom.\nVerbanden leggen. Vraag hoe een onderwerp samenhangt met andere wiskunde en met toepassingen in de techniek of de zorg.\nEigen oefenstof. Laat oefenopgaven maken die precies je zwakke punten aanpakken.\n\nKritische vragen aan jezelf: word ik beter in wiskundig denken, of alleen beter in AI gebruiken? Kan ik de stof nu ook zonder AI uitleggen? Los ik vergelijkbare problemen sneller en beter op? Tip: plan af en toe een studiesessie zonder AI om te testen wat je echt kunt."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI versterkt het denken – samen maken we het waar",
+    "section": "",
+    "text": "Concept · voorstel ter bespreking\nAI-tools maken in een paar seconden een uitwerking, een stuk code of een heel verslag. Studenten gebruiken ze, docenten gebruiken ze, het werkveld gebruikt ze. De vraag is dus niet óf AI in ons onderwijs zit, maar hoe we ervoor zorgen dat studenten er beter van leren denken in plaats van minder.\nOp deze site delen we de AI-visie van de opleiding Toegepaste Wiskunde (TW) en nodigen we iedereen uit om mee te lezen en mee te denken."
+  },
+  {
+    "objectID": "index.html#waarom-deze-site",
+    "href": "index.html#waarom-deze-site",
+    "title": "AI versterkt het denken – samen maken we het waar",
+    "section": "Waarom deze site?",
+    "text": "Waarom deze site?\nSinds eind 2022 is AI in het onderwijs in razend tempo veranderd van curiositeit naar dagelijks gereedschap. Beleid, procedures en officiële websites kunnen dat tempo maar moeilijk bijhouden. Ondertussen staan docenten elke week voor de klas en moeten ze keuzes maken: wat mag hier met AI, wat moet een student zelf kunnen, en hoe zie je dat?\nBinnen de opleiding Toegepaste Wiskunde hebben we die keuzes opgeschreven in een visie op AI in het onderwijs. Die visie is in een jaar gegroeid, van een eerste opzet in januari 2026 tot de huidige versie 0.5 (december 2026), met commentaar van collega’s, een gesprek met de informatiebeveiliging van de hogeschool en een toets aan de Europese AI-verordening.\nEen visie wordt pas echt iets als mensen hem lezen, bespreken en ermee aan de slag gaan. We wilden niet wachten tot de visie via de officiële kanalen op een website staat. Daarom staat hij hier: open, leesbaar op elk apparaat, en met ruimte voor reactie."
+  },
+  {
+    "objectID": "index.html#waar-staan-we-voor",
+    "href": "index.html#waar-staan-we-voor",
+    "title": "AI versterkt het denken – samen maken we het waar",
+    "section": "Waar staan we voor?",
+    "text": "Waar staan we voor?\n\nVisie. We zetten AI bewust in om het kritische denken van studenten te versterken en het leren te versnellen. De denkstappen die een student zelf moet leren, laten we niet aan AI over.\nHouding. Waar het kan zijn we transparant over AI-gebruik, studenten én docenten; verder vertrouwen we elkaar. Geen fraudejacht, wel goed toetsontwerp.\n\nDrie uitgangspunten dragen de visie:\n\nAI versterkt het denken, maar neemt het niet over. AI mag uitleggen, feedback geven en controleren; de denkstap die de student moet leren, doet de student zelf.\nDe student is eigenaar van het werk. Met of zonder AI: de student kan elke stap uitleggen en verdedigen.\nHet leerproces telt, niet alleen het eindproduct. Voortgang wordt regelmatig zichtbaar gemaakt en besproken."
+  },
+  {
+    "objectID": "index.html#wat-betekent-ai-proof",
+    "href": "index.html#wat-betekent-ai-proof",
+    "title": "AI versterkt het denken – samen maken we het waar",
+    "section": "Wat betekent “AI-proof”?",
+    "text": "Wat betekent “AI-proof”?\nVoor ons betekent AI-proof niet dat AI buiten de deur wordt gehouden, en ook niet dat alles met AI mag. Het betekent dat een diploma van Toegepaste Wiskunde iets blijft zeggen: dat de afgestudeerde zelf kan redeneren, modelleren en beslissen, én dat hij of zij AI kritisch en verantwoord kan inzetten. Dat bereik je niet met een verbod of met detectiesoftware, maar met:\n\nduidelijke keuzes over welke denkvaardigheden we beschermen en welke we met AI versterken;\neen vierstappenmodel voor studenten: eerst zelf, dan gericht sparren, dan controleren en begrijpen, dan delen en verantwoorden;\ntoetsing in twee sporen: zonder AI onder toezicht voor de kern van het vak, en mét AI waar het werkveld het ook gebruikt;\nverantwoord gebruik: privacy, auteursrecht, gelijke kansen, duurzaamheid, en een mens die altijd beslist (human in the loop)."
+  },
+  {
+    "objectID": "index.html#dit-is-een-begin-geen-eindpunt",
+    "href": "index.html#dit-is-een-begin-geen-eindpunt",
+    "title": "AI versterkt het denken – samen maken we het waar",
+    "section": "Dit is een begin, geen eindpunt",
+    "text": "Dit is een begin, geen eindpunt\nDe visie is een voorstel. Hij is nog niet vastgesteld en hij is niet af. Juist daarom delen we hem. Wij zijn ervan overtuigd dat een opleiding alleen AI-proof wordt als het gesprek erover breed gevoerd wordt: door docenten, studenten, het werkveld en collega’s van andere opleidingen en hogescholen. Iedereen loopt tegen dezelfde vragen aan; laten we de antwoorden delen.\nWe hopen dat deze site een plek wordt waar dat gesprek op gang komt:\n\n\nLees\nDe volledige AI-visie (versie 0.5): visie en missie, uitgangspunten, denkvaardigheden, vierstappenmodel, privacy en ethiek, toetsing en de aansluiting op beleid en wet.\n\n\nReageer\nWat vind je sterk, wat mis je, waar ben je het niet mee eens? Op de pagina Meedoen en discussie staat hoe je kunt reageren, met een paar vragen om mee te beginnen.\n\n\nDeel\nGebruik je zelf een goede aanpak, een opdrachtformulier of een manier van toetsen die werkt in het AI-tijdperk? Deel het, zodat anderen ervan kunnen leren."
+  },
+  {
+    "objectID": "index.html#wat-komt-hier-nog",
+    "href": "index.html#wat-komt-hier-nog",
+    "title": "AI versterkt het denken – samen maken we het waar",
+    "section": "Wat komt hier nog?",
+    "text": "Wat komt hier nog?\nDeze site groeit mee met het gesprek. We denken aan:\n\nvoorbeelden van opdrachten en opdrachtformulieren met een duidelijk AI-niveau;\neen toelichting op de Europese AI-verordening voor het onderwijs: wat zegt de wet echt, en wat niet?\nervaringen van studenten en docenten met het vierstappenmodel;\nnieuwe versies van de visie, waarin we de reacties verwerken.\n\n\n\n\n\n\n\nOpmerkingIn English\n\n\n\n\n\nThis site shares the draft vision on AI in education of the bachelor programme Applied Mathematics (Toegepaste Wiskunde). Its core: AI strengthens critical thinking, but does not take it over. Students remain full owners of their work, the learning process counts as much as the end product, and we prefer transparency and trust over fraud detection. The vision is a proposal (version 0.5, December 2026), not yet adopted. We publish it openly to start a broad discussion with colleagues, students, industry and other institutions. Reactions in English are very welcome.\n\n\n\nDeze site is een initiatief van docenten van de opleiding Toegepaste Wiskunde. De inhoud is een voorstel ter bespreking en geen officieel standpunt van de opleiding of de hogeschool."
+  },
+  {
+    "objectID": "meedoen.html",
+    "href": "meedoen.html",
+    "title": "Meedoen en discussie",
+    "section": "",
+    "text": "Deze site staat op GitHub. Daar kun je op twee manieren reageren; je hebt alleen een (gratis) GitHub-account nodig.\n\n\n\nVoor meningen, vragen, ervaringen en ideeën: open of beantwoord een onderwerp bij Discussions.\n\n\n\nZie je een fout, een onduidelijke zin of een concrete verbetering in de tekst? Maak een Issue aan en noem de paragraaf (bijvoorbeeld “5.2”).\n\n\nGeen GitHub-account? Bespreek het dan gewoon met een docent van de opleiding Toegepaste Wiskunde. Elke reactie telt."
+  },
+  {
+    "objectID": "meedoen.html#hoe-kun-je-reageren",
+    "href": "meedoen.html#hoe-kun-je-reageren",
+    "title": "Meedoen en discussie",
+    "section": "",
+    "text": "Deze site staat op GitHub. Daar kun je op twee manieren reageren; je hebt alleen een (gratis) GitHub-account nodig.\n\n\n\nVoor meningen, vragen, ervaringen en ideeën: open of beantwoord een onderwerp bij Discussions.\n\n\n\nZie je een fout, een onduidelijke zin of een concrete verbetering in de tekst? Maak een Issue aan en noem de paragraaf (bijvoorbeeld “5.2”).\n\n\nGeen GitHub-account? Bespreek het dan gewoon met een docent van de opleiding Toegepaste Wiskunde. Elke reactie telt."
+  },
+  {
+    "objectID": "meedoen.html#vragen-om-mee-te-beginnen",
+    "href": "meedoen.html#vragen-om-mee-te-beginnen",
+    "title": "Meedoen en discussie",
+    "section": "Vragen om mee te beginnen",
+    "text": "Vragen om mee te beginnen\nWeet je niet waar je moet beginnen? Kies een van deze vragen.\n\nBeschermen of versterken? Welke denkvaardigheden moet een student in jouw vak zelf beheersen, ook zonder AI? En waar mag AI juist helpen? (hoofdstuk 4)\nHet leerproces zichtbaar maken. Hoe zie je dat een student het werk zelf begrijpt, zonder dat het veel extra nakijkwerk kost? (paragraaf 5.2)\nVertrouwen in plaats van controle. Is “transparant waar het kan, verder vertrouwen” genoeg? Wat doe je als je twijfelt aan de eigen inbreng van een student? (paragraaf 2.3)\nGelijke kansen. Een betaald AI-abonnement geeft een voordeel. Hoe ontwerp je opdrachten die met gratis tools net zo goed te doen zijn? (paragraaf 6.3)\nDe docent als voorbeeld. Hoe gebruik jij als docent AI, en vertel je dat aan studenten? (paragraaf 7.5)\nHet werkveld. Wat verwacht het werkveld van een afgestudeerde die met AI werkt? Wat moet die echt zelf kunnen?\nStudenten aan het woord. Helpt het vierstappenmodel je bij het leren, of voelt het als een extra verplichting? (paragraaf 5.1)"
+  },
+  {
+    "objectID": "meedoen.html#spelregels",
+    "href": "meedoen.html#spelregels",
+    "title": "Meedoen en discussie",
+    "section": "Spelregels",
+    "text": "Spelregels\n\nRespectvol en inhoudelijk. We bespreken ideeën, geen personen.\nGeen persoonsgegevens. Noem geen namen van studenten of collega’s en plaats geen studentwerk, cijfers of vertrouwelijke bedrijfsgegevens.\nErvaringen zijn welkom. Een concreet voorbeeld uit de les zegt vaak meer dan een algemene mening.\nKritiek is welkom. Ben je het ergens niet mee eens? Juist dan willen we het horen, liefst met een alternatief."
+  },
+  {
+    "objectID": "meedoen.html#wat-gebeurt-er-met-de-reacties",
+    "href": "meedoen.html#wat-gebeurt-er-met-de-reacties",
+    "title": "Meedoen en discussie",
+    "section": "Wat gebeurt er met de reacties?",
+    "text": "Wat gebeurt er met de reacties?\nWe lezen alle reacties en verzamelen ze. In een volgende versie van de visie verwerken we wat de visie sterker maakt, en we laten in een overzicht zien wat we met de reacties hebben gedaan, zoals we dat ook bij eerdere versies deden."
+  }
+]
