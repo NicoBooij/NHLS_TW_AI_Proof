@@ -145,7 +145,7 @@ AI literacy does not happen by itself. The framework names factors at three leve
 
 # Join the discussion {.unnumbered}
 
-Which indicators do you think matter most for an applied mathematician? Is the pathway feasible, and is anything missing? Respond via [Join the discussion](meedoen.qmd).
+Which indicators do you think matter most for an applied mathematician? Is the pathway feasible, and is anything missing? Respond in [the discussion on AI literacy](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions/2) on GitHub, or see [Join the discussion](meedoen.qmd).
 
 # References {.unnumbered}
 

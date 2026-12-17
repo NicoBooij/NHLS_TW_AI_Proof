@@ -141,7 +141,7 @@ AI-geletterdheid ontstaat niet vanzelf. Het raamwerk noemt factoren op drie nive
 
 # Praat mee {.unnumbered}
 
-Welke indicatoren vind jij het belangrijkst voor een toegepast wiskundige? Is de leerlijn haalbaar, en mist er iets? Reageer via [Meedoen en discussie](meedoen.qmd).
+Welke indicatoren vind jij het belangrijkst voor een toegepast wiskundige? Is de leerlijn haalbaar, en mist er iets? Reageer in [de discussie over AI-geletterdheid](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions/2) op GitHub, of zie [Meedoen en discussie](meedoen.qmd).
 
 # Bronnen {.unnumbered}
 
