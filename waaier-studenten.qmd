@@ -1,0 +1,126 @@
+---
+title: "De AI-waaier voor toetsen – voor studenten"
+subtitle: "Wat mag je met AI bij een opdracht of toets van Toegepaste Wiskunde? Met een toets van onze AI-visie aan de studentversie van de waaier"
+author: "Nico Booij, docent Toegepaste Wiskunde"
+date: 2026-12-17
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-tip appearance="simple"}
+Deze pagina is het **studentendeel**. Voor docenten is er een eigen pagina: [De AI-waaier voor docenten](waaier-docenten.qmd). Paragraafnummers verwijzen naar de [AI-visie, versie 0.5](visie.qmd).
+:::
+
+# In het kort {.unnumbered}
+
+Bij elke opdracht en toets wil je vooraf weten: **mag ik hier AI gebruiken, en zo ja, hoe?** Daarvoor heeft Npuls de **AI-waaier** gemaakt, met een aparte versie voor studenten (Van Beek, z.d.). De waaier heeft vijf categorieën, van *geen AI* tot *innoveren met AI*. Op deze pagina lees je wat die categorieën betekenen bij Toegepaste Wiskunde (TW), wat je inlevert, en hoe de waaier past bij onze AI-visie.
+
+::: kader
+**Wat je moet onthouden**
+
+1. In de studiewijzer en het opdrachtformulier staat bij elke opdracht een **categorie** (1 t/m 5). De docent bespreekt dat in de eerste les.
+2. Hoe hoger de categorie, hoe meer AI mag. Maar **je blijft altijd eigenaar van je werk**: je kunt elke stap uitleggen en verdedigen, met of zonder AI.
+3. Bij AI-gebruik beantwoord je kort **drie vragen**: *welke tool, waarvoor? wat heb ik zelf gedaan? hoe heb ik het gecontroleerd?*
+4. Werk volgens het **vierstappenmodel**: eerst zelf, dan gericht sparren, dan controleren en begrijpen, dan delen en verantwoorden.
+:::
+
+![De AI-waaier van Npuls (Van Beek, z.d.; CC BY 4.0).](img/waaier.png){width="80%"}
+
+# De vijf categorieën bij Toegepaste Wiskunde
+
+De studentversie van de waaier geeft per categorie aan wat je mag, wat je laat zien en wat je inlevert. Alle voorbeelden in de waaier zijn schrijfopdrachten (een verslag). Hieronder staan ze vertaald naar wiskunde, statistiek en programmeren.
+
+## Categorie 1 – Geen AI
+
+**Wat mag je?** Geen AI, op geen enkele manier.
+
+**Wat laat je zien?** Dat je het zelf kunt: redeneren, rekenen, een model opstellen, een methode kiezen en je keuze verantwoorden.
+
+**Waar kom je dit tegen?** Bij het schriftelijk tentamen, formatieve toetsen in de les en mondelinge toetsen. Altijd **onder toezicht**.
+
+**Waarom?** Dit zijn de denkvaardigheden die we *beschermen* (visie, hoofdstuk 4). Je hebt ze nodig om later ook de uitvoer van AI te kunnen beoordelen.
+
+*Tip:* plan af en toe een studiesessie zonder AI, om te testen wat je echt kunt (visie, bijlage B).
+
+## Categorie 2 – Plannen met AI
+
+**Wat mag je?** AI gebruiken om te verkennen en te plannen: welke aanpak of welk type model past bij deze vraag, welke zoektermen kun je gebruiken, hoe kun je een verslag opbouwen. **De uitwerking maak je zelf.**
+
+**Wat laat je zien?** Dat je zelf de keuzes maakt en uitwerkt, en dat je kunt uitleggen hoe AI je in de beginfase hielp. Je houdt bij wat van jou is en wat van AI komt.
+
+**Voorbeeld.** Bij een modelleeropdracht vraag je AI welke soorten modellen bij dit type vraag passen. Je kiest er zelf een, onderbouwt waarom, en werkt het model zelf uit.
+
+## Categorie 3 – Verbeteren met AI
+
+**Wat mag je?** **Eerst maak je zelf een versie.** Daarna mag AI helpen verbeteren: je eigen afleiding laten controleren, een foutmelding in R of Python laten uitleggen, je code netter maken, je tekst duidelijker maken of feedback vragen.
+
+**Wat laat je zien?** Dat je eerst zelf aan de slag ging, en wat AI voorstelde en wat jij daarmee deed. Je controleert alles wat AI aanlevert.
+
+**Voorbeeld.** Je maakt een oefenopgave over limieten zelf. Loop je vast of twijfel je, dan vraag je AI om uitleg van de aanpak, niet om het antwoord. Daarna maak je zelf een vergelijkbare opgave (visie 5.1).
+
+## Categorie 4 – Samenwerken met AI
+
+**Wat mag je?** AI gebruiken bij alle onderdelen: data verkennen, code schrijven, een analyse uitvoeren, een eerste opzet van je verslag maken. **Jij houdt de regie.**
+
+**Wat laat je zien?** Dat je begrijpt wat AI maakt en kunt beoordelen of het klopt. De keuze voor het model en de interpretatie van de uitkomsten zijn van jou. Je kunt je keuzes uitleggen, bijvoorbeeld in een gesprek of een logboek.
+
+**Voorbeeld.** In een regressiecasus of een project met een opdrachtgever helpt AI bij de code en de analyse. Jij kiest het model, controleert de aannames, interpreteert de resultaten en schrijft het advies, en je kunt elke regel code uitleggen.
+
+## Categorie 5 – Innoveren met AI
+
+**Wat mag je?** AI inzetten als creatieve partner, om iets te maken dat zonder AI niet kan. Je experimenteert met tools en kiest bewust welke tool en welke prompts je gebruikt.
+
+**Wat laat je zien?** Dat je AI doelgericht inzet, en dat je de kansen, risico's en beperkingen van AI kunt benoemen. Je blijft eindverantwoordelijk voor de kwaliteit.
+
+**Voorbeeld.** Een opdracht over AI zelf: onderzoek of een model bias bevat, of vergelijk hoe verschillende AI-tools een statistisch probleem aanpakken en waar ze de fout in gaan.
+
+# Wat lever je in?
+
+De waaier vraagt per categorie om screenshots, overzichten van wat AI heeft gemaakt en reflecties. Bij TW houden we het kort (visie 3.4 en 5.2):
+
+| Categorie | Wat lever je in naast je werk? |
+|:--|:--|
+| 1 Geen AI | Niets extra. Je laat het zien in het tentamen, de toets of het gesprek. |
+| 2 Plannen met AI | De drie verantwoordingsvragen: *welke tool, waarvoor? wat heb ik zelf gedaan? hoe heb ik het gecontroleerd?* |
+| 3 Verbeteren met AI | Je eigen aanzet (wat je deed vóór je AI gebruikte) en de drie verantwoordingsvragen. |
+| 4 Samenwerken met AI | Je eigen aanzet en de drie verantwoordingsvragen. Vaak volgt ook een mondelinge toelichting. |
+| 5 Innoveren met AI | De drie verantwoordingsvragen, plus kort waarom AI hier meerwaarde heeft. |
+
+De antwoorden op de drie vragen worden **besproken, niet afgerekend**. Twijfelt een docent of je het werk zelf begrijpt, dan volgt een kort gesprek. Dat is geen fraudeonderzoek: je laat zien dat je eigenaar bent van je werk (visie 7.3).
+
+**Eerlijk is eerlijk:** thuis kan niemand controleren of je AI alleen voor een opzet (categorie 2) of ook voor verbetering (categorie 3) gebruikte. Zie die categorieën daarom vooral als **advies om goed te leren**. Laat je AI het denkwerk doen, dan merk je dat vanzelf bij het tentamen, waar geen AI mag.
+
+# Voldoet onze AI-visie aan de studentversie van de waaier?
+
+De tabel zet wat de studentversie van de waaier van studenten vraagt naast onze visie (versie 0.5).
+
+| Wat de waaier van studenten vraagt | Waar in onze visie | Oordeel |
+|:-----------------------|:-----------------------|:--------|
+| Vooraf weten wat wel en niet mag met AI | 5.2 en 7.3: AI-niveau in elk opdrachtformulier en de studiewijzer; 7.6: bespreken in de eerste les. | Voldoet |
+| Cat. 1: de opdracht maken met eigen kennis en vaardigheden, zonder AI | Hoofdstuk 4 (wat we beschermen) en 7.1 (spoor 1, zonder AI onder toezicht). | Voldoet |
+| Cat. 2: bewaken wat van jou is en wat van AI komt | 5.2: verantwoordingsvraag "wat heb ik zelf gedaan?"; vierstappenmodel stap 4. | Voldoet |
+| Cat. 3: eerst zelf een versie maken, dan AI | Vierstappenmodel stap 1 "Eerst zelf"; 5.2: eigen aanzet in het opdrachtformulier. | Voldoet |
+| Altijd zelf controleren wat AI maakt, en aanpassen waar nodig | 3.2 (kritisch controleren, hallucineren) en stap 3 "Controleren en begrijpen". | Voldoet |
+| Cat. 4: de regie houden en keuzes kunnen uitleggen in een gesprek, reflectie of logboek | 3.2 (de student is eigenaar van het werk), 7.2 (mondelinge toelichting, logboek). | Voldoet |
+| Cat. 5: AI doelgericht, creatief en kritisch inzetten; keuze van tools en prompts verantwoorden; kansen, risico's en beperkingen benoemen | Bijlage B.2 (kritisch kijken, grenzen van AI testen), 6.3 (bias, gelijke kansen, duurzaamheid). Experimenteren als doel staat er niet expliciet in. | Deels: past binnen de visie |
+| Inleveren: eerste versie, screenshots of beschrijving van het AI-gebruik, overzicht van AI-delen, reflectie | 5.2: drie verantwoordingsvragen en een eigen aanzet; kort gehouden vanwege AI-overproductie (3.4). | Voldoet, lichter dan de waaier |
+| Eerlijk en bewust werken; laten zien wat je zelf kunt | Hoofdstuk 3 (drie uitgangspunten) en de houding "transparant waar het kan, verder vertrouwen" (2.3). | Voldoet |
+| Privacy (disclaimer: verantwoordelijkheid van de instelling) | 6.1 en afspraak 3: geen persoonsgegevens in afgekeurde tools, eerst anonimiseren; geldt ook voor studenten. | Voldoet, gaat verder |
+
+**Waar de visie verder gaat dan de studentversie van de waaier:**
+
+- **Een werkwijze om te leren met AI**: het vierstappenmodel (5.1) en een handreiking voor beginners en gevorderden (bijlage B). De waaier zegt wat mag; de visie laat ook zien *hoe* je met AI leert in plaats van het denken uit handen te geven.
+- **Uitleg waarom**: welke denkvaardigheden je zelf moet beheersen en welke AI mag versterken (hoofdstuk 4).
+- **Vertrouwen in plaats van controle**: geen fraudejacht, wel een gesprek bij twijfel (2.3 en 7.3).
+- **Gelijke kansen**: opdrachten moeten ook met gratis AI-tools goed te maken zijn (6.3 en 7.6).
+- **Ondersteuning**: docenten laten in hun vak zien hoe AI goed werkt, en vertellen hoe ze zelf AI gebruiken (7.5 en 7.6).
+
+**Conclusie.** Ook voor studenten voldoet onze visie aan de AI-waaier. De categorieën van de waaier zijn een duidelijke manier om per opdracht te laten zien wat mag; de visie voegt daar een manier van leren met AI aan toe. Het enige gedeeltelijke punt, ruimte voor experiment met AI (categorie 5), hoort bij de uitwerking per module, bijvoorbeeld in projecten en bij het afstuderen.
+
+# Bronnen {.unnumbered}
+
+::: {.hangindent}
+Booij, N. (2026, 14 december). *Visie op AI in het onderwijs – opleiding Toegepaste Wiskunde* (versie 0.5, voorstel ter bespreking). NHL Stenden Hogeschool.
+
+Van Beek, L. (z.d.). *AI-waaier student: AI-gebruik bij opdrachten en examens.* Npuls, Utrecht. CC BY 4.0. <https://npuls.nl/kennisbank/ai-waaier-voor-toetsen>
+:::

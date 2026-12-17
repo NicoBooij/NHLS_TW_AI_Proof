@@ -4,7 +4,12 @@ project:
   render:
     - index.qmd
     - visie.qmd
+    - ai-verordening.qmd
+    - waaier-docenten.qmd
+    - waaier-studenten.qmd
     - meedoen.qmd
+  resources:
+    - img/
 
 lang: nl
 
@@ -18,6 +23,14 @@ website:
         text: Start
       - href: visie.qmd
         text: AI-visie (v0.5)
+      - href: ai-verordening.qmd
+        text: AI-verordening
+      - text: AI-waaier
+        menu:
+          - href: waaier-docenten.qmd
+            text: Voor docenten
+          - href: waaier-studenten.qmd
+            text: Voor studenten
       - href: meedoen.qmd
         text: Meedoen en discussie
     right:

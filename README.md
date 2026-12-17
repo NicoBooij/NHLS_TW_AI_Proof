@@ -57,6 +57,11 @@ Niet dat AI buiten de deur blijft, en ook niet dat alles met AI mag. Wel dat een
 
 👉 **[Lees de volledige visie (versie 0.5)](VISIE.md)**: met hoofdstukken over denkvaardigheden, privacy en ethiek, toetsing, de rol van de docent en de aansluiting op beleid en de AI-verordening.
 
+## Verdieping
+
+- ⚖️ **[De AI-verordening in het onderwijs](https://nicobooij.github.io/NHLS_TW_AI_Proof/ai-verordening.html)**: geest en letter van de Europese wet, met situaties uit ons onderwijs en veelgestelde vragen. Wat mag wel, wat niet, en wat zegt de wet helemaal niet?
+- 🪭 **De AI-waaier van Npuls, vertaald naar TW**: welke categorie AI-gebruik past bij welke opdracht, en voldoet onze visie eraan? [Voor docenten](https://nicobooij.github.io/NHLS_TW_AI_Proof/waaier-docenten.html) · [Voor studenten](https://nicobooij.github.io/NHLS_TW_AI_Proof/waaier-studenten.html)
+
 ## Praat mee
 
 De visie is een **voorstel**: niet af, en juist daarom gedeeld. Een opleiding wordt pas AI-proof als het gesprek breed gevoerd wordt, door docenten, studenten, het werkveld en collega's van andere opleidingen en hogescholen.
@@ -69,8 +74,7 @@ De visie is een **voorstel**: niet af, en juist daarom gedeeld. Een opleiding wo
 
 ## Wat komt hier nog?
 
-- voorbeelden van opdrachten en opdrachtformulieren met een duidelijk AI-niveau;
-- een toelichting op de Europese AI-verordening voor het onderwijs: wat zegt de wet echt, en wat niet?
+- voorbeelden van opdrachten en opdrachtformulieren met een duidelijk AI-niveau (categorie van de AI-waaier);
 - ervaringen van studenten en docenten met het vierstappenmodel;
 - nieuwe versies van de visie, waarin we de reacties verwerken.
 

@@ -1,0 +1,149 @@
+---
+title: "De AI-waaier voor toetsen – voor docenten"
+subtitle: "De AI-waaier van Npuls toegespitst op Toegepaste Wiskunde, met een toets aan onze AI-visie"
+author: "Nico Booij, docent Toegepaste Wiskunde"
+date: 2026-12-15
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-tip appearance="simple"}
+Deze pagina is het **docentendeel**. Voor studenten is er een eigen pagina: [De AI-waaier voor studenten](waaier-studenten.qmd). Paragraafnummers verwijzen naar de [AI-visie, versie 0.5](visie.qmd).
+:::
+
+# In het kort {.unnumbered}
+
+Npuls heeft de **AI-waaier voor toetsen** ontwikkeld: een hulpmiddel om per opdracht of toets vast te leggen hoeveel AI een student mag gebruiken. Deze pagina vat de waaier samen, vertaalt hem naar de praktijk van de docenten van Toegepaste Wiskunde (TW) en laat zien in hoeverre onze visie al aansluit.
+
+::: kader
+**De conclusie in vier punten**
+
+1. **De AI-waaier is een praktisch hulpmiddel**, geen visie. Hij helpt een docent om per opdracht of toets vooraf vast te leggen hoeveel AI een student mag gebruiken, in vijf categorieën: *geen AI, plannen, verbeteren, samenwerken en innoveren met AI*.
+2. **Onze visie voldoet er al grotendeels aan.** De waaier gebruikt vrijwel dezelfde vijf niveaus als de *AI Assessment Scale* (AIAS) die onze visie al voorschrijft voor elk opdrachtformulier (visie 5.2 en 7.3). Bijna alle aandachtspunten voor docenten uit de waaier staan ook in de visie; op twee punten is de aansluiting gedeeltelijk (hoofdstuk 4).
+3. **De visie gaat op een aantal punten verder** dan de waaier: AI-gebruik door docenten, privacy en de AI-verordening, het vierstappenmodel, geen fraudejacht en AI-overproductie.
+4. **Voor de praktijk:** gebruik de waaier als Nederlandstalige, visuele weergave van het AI-niveau in de studiewijzer, het opdrachtformulier en de eerste les. Let daarbij op drie TW-kanttekeningen: categorie 1 alleen onder toezicht, categorie 2 en 3 zijn thuis niet te controleren, en de inleverlijsten van de waaier kunnen korter (hoofdstuk 3).
+:::
+
+# Wat is de AI-waaier?
+
+De AI-waaier is ontwikkeld door Npuls, het landelijke programma voor de digitale transformatie van mbo, hbo en wo (Van Beek, z.d.). Er is een versie voor docenten en een versie voor studenten. De docentversie bevat per categorie zowel de kant van de student als aandachtspunten voor de docent. De waaier valt onder de licentie Creative Commons Naamsvermelding 4.0: we mogen hem vrij gebruiken en aanpassen, met vermelding van de bron.
+
+![De AI-waaier van Npuls (Van Beek, z.d.; CC BY 4.0).](img/waaier.png){width="80%"}
+
+**Doel.** De waaier helpt docenten om **vooraf** duidelijke afspraken te maken over AI-gebruik bij opdrachten en examens. Studenten weten dan wat wel en niet mag, en dat geeft duidelijkheid, transparantie en gelijke behandeling. Docenten kunnen de waaier gebruiken bij het **ontwerpen** van opdrachten en toetsen, het **bespreken** van verwachtingen met studenten en het **beoordelen** van werk.
+
+**Wat de waaier niet doet.** De waaier geeft geen visie op leren met AI en zegt niet welke categorie bij welk leerdoel past; dat is aan de opleiding en de docent. Privacy laat de waaier uitdrukkelijk bij de instelling: die is zelf verantwoordelijk voor het naleven van de wet- en regelgeving.
+
+**Relatie met de AIAS.** De vijf categorieën komen vrijwel overeen met de vijf niveaus van de *AI Assessment Scale* (Perkins et al., 2024), die het AI-addendum van NHL Stenden en onze visie al noemen. De waaier noemt de AIAS niet, maar het is in feite een Nederlandstalige, uitgewerkte versie ervan, met voorbeelden en aandachtspunten.
+
+| Waaier | AIAS (versie 2) |
+|:---------------------|:---------------------|
+| 1 Geen AI | 1 No AI |
+| 2 Plannen met AI (idee, structuur) | 2 AI Planning |
+| 3 Verbeteren met AI (bewerken) | 3 AI Collaboration |
+| 4 Samenwerken met AI (aanvullen) | 4 Full AI |
+| 5 Innoveren met AI (co-creatie) | 5 AI Exploration |
+
+# De vijf categorieën in het kort
+
+De tabel vat per categorie samen wat de student mag, wat de student laat zien en waar de docent op let. De voorbeelden in de waaier zijn allemaal schrijfopdrachten (een verslag van 600–800 woorden); in hoofdstuk 3 vertalen we ze naar TW.
+
+| Categorie | Wat mag de student? | Wat laat de student zien en levert die in? | Aandachtspunten voor de docent |
+|:--------|:--------------|:--------------|:--------------|
+| **1 Geen AI** | Op geen enkele manier AI gebruiken. | Eigen kennis en vaardigheden. In het voorbeeld: handschrift of versiegeschiedenis, bronnenlijst, reflectie op de aanpak. | Uitvoeren in een **gecontroleerde setting**. Leg vooraf uit **waarom** AI niet mag; denk na over de afnamecondities. |
+| **2 Plannen met AI** | AI voor brainstormen, zoektermen, een opzet of structuur. Het eindproduct maakt de student zelf. | Hoe AI is ingezet en welke keuzes de student maakte. Levert eerste versie, eindversie en een beschrijving of screenshot van het AI-gebruik in. | AI alleen voor voorbereiding. Beoordeel het eigen denkwerk. Bespreek het verschil tussen inspiratie ophalen en inhoud laten maken. |
+| **3 Verbeteren met AI** | AI om eigen werk te verbeteren: spelling, opbouw, aanpassen voor een ander publiek, feedback. | **Eerst een eigen versie**, daarna AI. Een overzicht van wat AI heeft gemaakt of aangepast, en een reflectie. | Maak duidelijk welke verbeteringen mogen. Stimuleer kritisch gebruik van AI-feedback. Beoordeel of de student de inhoud nog zelf begrijpt. |
+| **4 Samenwerken met AI** | AI bij alle onderdelen: onderzoek, analyse, eerste opzet, tekst. De student houdt de regie. | Kritisch gebruik en eigen conclusies. Een overzicht van hoe en waarom AI is gebruikt, met een kritische reflectie: wat klopte wel en niet? | Beoordeel niet alleen het product, maar ook **proces, keuzes en reflectie**. Kies werkvormen waarin studenten keuzes **mondeling** of schriftelijk verantwoorden. |
+| **5 Innoveren met AI** | AI als creatieve partner om iets te maken dat zonder AI niet kan. | Doelgericht AI-gebruik, verantwoorde keuze van tools en prompts, kansen en risico's van AI. | Geef ruimte aan experiment. Bespreek ethiek (bias, auteurschap, verantwoordelijkheid). Zorg voor **gelijke toegang** tot tools. Neem AI-geletterdheid en kritisch denken op in de **beoordelingscriteria**. |
+
+Een rode draad loopt door alle categorieën: **maak vooraf duidelijk wat mag, laat de student het eigen aandeel verantwoorden en beoordeel het eigen denkwerk.** Hoe hoger de categorie, hoe meer het proces en de verantwoording meetellen.
+
+# De waaier in de TW-praktijk
+
+## Welke categorie past bij welke toetsvorm?
+
+Onze visie kiest per opdracht op grond van één vraag: welke denkstappen moet de student hier zelf leren (visie 2.1 en hoofdstuk 4)? Wat we **beschermen** (logisch redeneren, kritisch denken, modelleren, beslissen, reflecteren), toetsen we zonder AI onder toezicht; wat we **versterken**, oefenen en toetsen we mét AI. Dat levert voor de gangbare TW-situaties de volgende indeling op. Het is een voorstel: de examinator kiest per opdracht.
+
+| Situatie in TW | Categorie | Waarom |
+|:-------------------|:------:|:----------------------|
+| Schriftelijk tentamen (bijv. statistiek, analyse) | 1 | Toetst de denkvaardigheden die we beschermen; onder toezicht (spoor 1). |
+| Formatieve toets in de les | 1 | Laat student en docent zien wat de student zelf kan; telt niet mee voor het cijfer. |
+| Mondeling of verdediging | 1 | Het gesprek zelf is het bewijs van eigenaarschap. |
+| Oefenopgaven en huiswerk | 3 | Eerst zelf, dan AI voor uitleg en feedback op de eigen uitwerking (vierstappenmodel). Advies, geen controle. |
+| Practicum programmeren (R, Python, Matlab) | 3–4 | AI mag foutmeldingen uitleggen en code verbeteren; de student kan elke regel uitleggen. |
+| Modelleeropdracht of casus (bijv. regressie, levensduur) | 4 | AI mag meedoen bij analyse en code; de modelkeuze en de interpretatie doet en verantwoordt de student. |
+| Project met opdrachtgever, stage, afstuderen | 4 | Zoals in het werkveld; met tussenproducten, gesprekken en verantwoording van het AI-gebruik. |
+| Opdracht over AI zelf (bijv. bias in een model, een AI-tool vergelijken) | 5 | Hier is AI het onderwerp; kansen, risico's en beperkingen van AI horen bij de beoordeling. |
+
+## Wat zet je in studiewijzer en opdrachtformulier?
+
+Onze visie vraagt dat in de OER en de studiewijzer van elke module en in elk opdrachtformulier staat wat er met AI mag (visie 5.2 en 7.3). Met de waaier wordt dat kort en herkenbaar:
+
+1. **De categorie** (1 t/m 5), eventueel met het plaatje van de waaier.
+2. **Eén zin waarom**: welk denkwerk de student hier zelf leert. Dat vraagt de waaier ook ("maak duidelijk waarom AI niet is toegestaan").
+3. **Wat de student zichtbaar maakt.** Bij categorie 2 t/m 5: de drie verantwoordingsvragen uit de visie: *welke tool, waarvoor? wat heb ik zelf gedaan? hoe heb ik het gecontroleerd?* Bij categorie 3 en hoger ook een eigen aanzet vóór het AI-gebruik (stap 1 van het vierstappenmodel).
+4. **Hoe er beoordeeld wordt**: alleen het product, of ook proces, tussenproducten en een mondelinge toelichting.
+
+In de **eerste les** van de module bespreekt de docent de categorieën van de opdrachten (visie 7.6). De studentversie van de waaier is daarbij een handig hulpmiddel om uit te delen of te tonen.
+
+## Kanttekeningen bij de waaier vanuit TW
+
+De waaier is bruikbaar, maar we passen hem toe in de geest van onze visie. Vijf kanttekeningen:
+
+- **Categorie 1 alleen onder toezicht.** De waaier noemt een gecontroleerde setting, maar geeft als voorbeeld een verslag dat thuis wordt geschreven, met versiegeschiedenis als bewijs. Thuis is "geen AI" niet te controleren, en we gaan niet op fraudejacht (visie 2.3). In TW betekent categorie 1 daarom: spoor 1, onder toezicht.
+- **Categorie 2 en 3 zijn thuis niet te handhaven.** Of een student AI alleen voor een opzet (2) of ook voor verbetering (3) heeft gebruikt, is niet na te gaan. Bij thuiswerk zijn deze categorieën daarom vooral een **advies voor goed leren**. Bij de beoordeling telt of de student eigenaar is van het werk: kan de student het uitleggen? Bij twijfel volgt een kort gesprek, geen fraudeonderzoek (visie 7.3).
+- **Schrijfvoorbeelden vertalen naar wiskunde.** "Eerst een eigen versie" wordt in TW: eerst zelf het probleem opzetten, een aanpak kiezen en een schatting maken. "Spelling en opbouw verbeteren" wordt: een foutmelding laten uitleggen of een eigen afleiding laten controleren.
+- **Inleverlijsten kort houden.** De waaier vraagt per categorie om screenshots, overzichten van AI-delen en reflecties. Dat kan leiden tot veel extra papier, zonder meer leren (AI-overproductie, visie 3.4). De drie verantwoordingsvragen uit de visie volstaan; ze worden besproken, niet afgerekend.
+- **Categorie 5 bewust en beperkt.** Ruimte voor experiment is waardevol, zeker in projecten en afstuderen. Maar ook dan moet de student de denkvaardigheden die we beschermen zelf beheersen; die toetsen we elders zonder AI.
+
+# Voldoet onze AI-visie aan de waaier?
+
+De tabel zet de aandachtspunten voor docenten uit de waaier naast onze visie (versie 0.5). De paragraafnummers verwijzen naar de visie.
+
+| Aandachtspunt uit de waaier | Waar in onze visie | Oordeel |
+|:-----------------------|:-----------------------|:--------|
+| Vooraf per opdracht duidelijk maken hoeveel AI mag (cat. 1–5) | 5.2 en 7.3: AI-niveau (AIAS) in elk opdrachtformulier, OER en studiewijzer; bespreken in de eerste les. | Voldoet |
+| Uitleggen **waarom** AI niet mag (cat. 1) | Hoofdstuk 4: wat we beschermen, en waarom; 2.1: de denkstappen die de student zelf moet leren. | Voldoet |
+| Gecontroleerde setting en afnamecondities (cat. 1) | 7.1: spoor 1, zonder AI onder toezicht. | Voldoet |
+| Verschil tussen inspiratie ophalen en inhoud laten maken (cat. 2) | 2.1 en vierstappenmodel stap 2: vraag om uitleg, niet om een kant-en-klare uitwerking. | Voldoet |
+| Eerst een eigen versie, dan AI (cat. 3) | Vierstappenmodel stap 1 "Eerst zelf"; 5.2: eigen aanzet in het opdrachtformulier. | Voldoet |
+| Student licht toe hoe AI is gebruikt | 3.2 en 5.2: drie verantwoordingsvragen; afspraak 2 (6.4). | Voldoet, lichter dan de waaier |
+| AI-output kritisch controleren | 3.2 (kritisch controleren, hallucineren) en stap 3 van het vierstappenmodel. | Voldoet |
+| Beoordelen op proces, keuzes en reflectie, niet alleen het product (cat. 4–5) | 3.3 (leerproces telt) en 7.2 (product, prestatie, proces, praktijk). | Voldoet |
+| Keuzes mondeling of schriftelijk laten verantwoorden | 7.2 (mondelinge toelichting, verdediging) en 7.3 (kort gesprek bij twijfel). | Voldoet |
+| De student houdt de regie en eigen professionele afweging | 3.2: de student is voor honderd procent eigenaar van het werk. | Voldoet |
+| Ethiek: transparantie, bias, auteurschap, verantwoordelijkheid (cat. 5) | 6.2 en 6.3: bias, transparantie, auteursrecht, verantwoordelijk voor de uitkomst. | Voldoet |
+| Gelijke toegang tot AI-tools (cat. 5) | 6.3 en 7.6: opdrachten uitvoerbaar met gratis tools of tools van de hogeschool. | Voldoet |
+| Dialoog in de klas over AI en het werkveld | 3.3 (ervaringen delen in de groep), 7.6 (voordoen, samen leren). | Voldoet |
+| Privacy is verantwoordelijkheid van de instelling (disclaimer) | 6.1 en afspraak 3: anonimiseren, niet in afgekeurde tools, AVG en AI-verordening. | Voldoet, gaat verder |
+| AI-geletterdheid en kritisch denken **in de beoordelingscriteria** (cat. 5) | Vervolgstap 5: AI-geletterdheid in de beoogde leerresultaten. Beoordelingscriteria per opdracht worden niet genoemd. | Deels: uitwerken per module |
+| **Ruimte voor experiment en innovatie** met AI (cat. 5) | Hoofdstuk 4: creatief denken en problemen oplossen versterken met AI. De nadruk ligt op beschermen; experimenteren als doel staat er niet expliciet in. | Deels: past binnen de visie |
+
+**Waar de visie verder gaat dan de waaier.** De waaier gaat alleen over AI-gebruik door studenten bij opdrachten en toetsen. Onze visie behandelt daarnaast:
+
+- **AI-gebruik door docenten** (7.5): AI als nieuwe collega, *human in the loop* bij het nakijken, de examinator stelt zelf de score vast;
+- **wet en beleid**: de AI-verordening (bijlage C), de AVG, soevereiniteit en het addendum van NHL Stenden (hoofdstuk 8);
+- **een werkwijze voor studenten**: het vierstappenmodel en de handreiking (hoofdstuk 5, bijlage B);
+- **een houding**: geen fraudejacht, "transparant waar het kan, en verder vertrouwen" (2.3);
+- **AI-overproductie en duurzaamheid** (3.4 en 6.3).
+
+**Conclusie.** Onze visie voldoet aan de AI-waaier en past er goed bij: de waaier is een handige uitwerking van het AI-niveau dat de visie al per opdracht vraagt. De visie hoeft daarvoor niet te worden aangepast. De twee gedeeltelijke punten, AI-geletterdheid in de beoordelingscriteria en ruimte voor experiment, horen bij de uitwerking per module (vervolgstap 4 en 5 van de visie).
+
+# Voorstel voor de opleiding
+
+1. **Gebruik de waaier als vorm voor het AI-niveau.** Waar de visie "AI-niveau (AIAS)" zegt, kunnen docenten in studiewijzer en opdrachtformulier de categorie van de waaier noemen; de nummering is gelijk. Bij gebruik van het plaatje vermelden we de bron (CC BY 4.0).
+2. **Een TW-indeling als startpunt.** De tabel in 3.1 kan dienen als gemeenschappelijk startpunt; de examinator kiest per opdracht en legt in één zin uit waarom.
+3. **Kort verantwoorden.** We houden de drie verantwoordingsvragen van de visie aan in plaats van de langere inleverlijsten van de waaier.
+4. **Bij de uitwerking per module meenemen:** waar AI-geletterdheid en kritisch denken in de beoordelingscriteria staan, en of er in een project of bij afstuderen ruimte is voor een opdracht in categorie 5.
+
+# Bronnen {.unnumbered}
+
+::: {.hangindent}
+Booij, N. (2026, 14 december). *Visie op AI in het onderwijs – opleiding Toegepaste Wiskunde* (versie 0.5, voorstel ter bespreking). NHL Stenden Hogeschool.
+
+NHL Stenden Hogeschool (2026, 20 oktober). *AI in Design Based Education: Addendum bij het OO&I-beleid.* Dienst Onderwijs, Onderzoek & Internationalisering.
+
+Perkins, M., Furze, L., Roe, J., & MacVaugh, J. (2024). The Artificial Intelligence Assessment Scale (AIAS): A framework for ethical integration of generative AI in educational assessment. *Journal of University Teaching and Learning Practice, 21*(6). <https://aiassessmentscale.com/>
+
+Van Beek, L. (z.d.). *AI-waaier docent: AI-gebruik bij opdrachten en examens* (met een versie voor studenten). Npuls, Utrecht. CC BY 4.0. <https://npuls.nl/kennisbank/ai-waaier-voor-toetsen>
+:::

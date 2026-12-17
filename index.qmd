@@ -56,6 +56,11 @@ De volledige [AI-visie (versie 0.5)](visie.qmd): visie en missie, uitgangspunten
 :::
 
 ::: kaart
+### Verdiep
+[De AI-verordening in het onderwijs](ai-verordening.qmd): wat zegt de Europese wet echt, en wat niet? En [de AI-waaier van Npuls](waaier-docenten.qmd), vertaald naar TW, [voor docenten](waaier-docenten.qmd) en [voor studenten](waaier-studenten.qmd), met een toets aan de visie.
+:::
+
+::: kaart
 ### Reageer
 Wat vind je sterk, wat mis je, waar ben je het niet mee eens? Op de pagina [Meedoen en discussie](meedoen.qmd) staat hoe je kunt reageren, met een paar vragen om mee te beginnen.
 :::
@@ -70,8 +75,7 @@ Gebruik je zelf een goede aanpak, een opdrachtformulier of een manier van toetse
 
 Deze site groeit mee met het gesprek. We denken aan:
 
-- voorbeelden van opdrachten en opdrachtformulieren met een duidelijk AI-niveau;
-- een toelichting op de Europese AI-verordening voor het onderwijs: wat zegt de wet echt, en wat niet?
+- voorbeelden van opdrachten en opdrachtformulieren met een duidelijk AI-niveau (categorie van de AI-waaier);
 - ervaringen van studenten en docenten met het vierstappenmodel;
 - nieuwe versies van de visie, waarin we de reacties verwerken.
 

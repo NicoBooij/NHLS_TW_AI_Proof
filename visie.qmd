@@ -459,7 +459,7 @@ Versie 0.3 is getoetst aan de Europese AI-verordening (Verordening (EU) 2024/168
 | **AVG, art. 22** | Geen besluit uitsluitend op basis van geautomatiseerde verwerking. | 6.3 en afspraak 7. |
 | **Soevereiniteit** (advies CISO) | Amerikaanse aanbieders vallen onder Amerikaanse wetgeving. | 6.1: persoonsgegevens en vertrouwelijke gegevens eerst anonimiseren en nooit in tools die de hogeschool heeft afgekeurd (AVG). |
 
-**Let op.** De AI-verordening is in 2026 gewijzigd door Verordening (EU) 2026/1744 (de *digitale omnibus over AI*). De regels voor hoog-risicosystemen in het onderwijs gelden daardoor vanaf 2 december 2027 in plaats van 2 augustus 2026, en de plicht rond AI-geletterdheid is een inspanningsplicht geworden. De principes in deze visie veranderen daardoor niet. Een uitgebreide uitleg staat in het ondersteunende document *De AI-verordening in het onderwijs – geest en letter van de wet* (11 december 2026).
+**Let op.** De AI-verordening is in 2026 gewijzigd door Verordening (EU) 2026/1744 (de *digitale omnibus over AI*). De regels voor hoog-risicosystemen in het onderwijs gelden daardoor vanaf 2 december 2027 in plaats van 2 augustus 2026, en de plicht rond AI-geletterdheid is een inspanningsplicht geworden. De principes in deze visie veranderen daardoor niet. Een uitgebreide uitleg staat in het ondersteunende document [*De AI-verordening in het onderwijs – geest en letter van de wet*](ai-verordening.qmd) (11 december 2026).
 
 # Bijlage D  Denkvaardigheden en AI {.unnumbered}
 

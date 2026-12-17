@@ -938,8 +938,8 @@ hoog-risicosystemen in het onderwijs gelden daardoor vanaf 2 december
 2027 in plaats van 2 augustus 2026, en de plicht rond AI-geletterdheid
 is een inspanningsplicht geworden. De principes in deze visie veranderen
 daardoor niet. Een uitgebreide uitleg staat in het ondersteunende
-document *De AI-verordening in het onderwijs – geest en letter van de
-wet* (11 december 2026).
+document [*De AI-verordening in het onderwijs – geest en letter van de
+wet*](https://nicobooij.github.io/NHLS_TW_AI_Proof/ai-verordening.html) (11 december 2026).
 
 ## Bijlage D – Denkvaardigheden en AI
 
