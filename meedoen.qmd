@@ -10,7 +10,7 @@ Deze site staat op GitHub. Daar kun je op twee manieren reageren; je hebt alleen
 ::: kaarten
 ::: kaart
 ### Discussie
-Voor meningen, vragen, ervaringen en ideeën: open of beantwoord een onderwerp bij [Discussions](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions).
+Voor meningen, vragen, ervaringen en ideeën: begin bij de [welkomstdiscussie](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions/1), of open een eigen onderwerp bij [Discussions](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions).
 :::
 
 ::: kaart

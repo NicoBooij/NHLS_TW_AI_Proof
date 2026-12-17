@@ -6,6 +6,7 @@
 > **Concept · voorstel ter bespreking.** Dit is een initiatief van docenten Toegepaste Wiskunde. De visie is nog niet vastgesteld en is geen officieel standpunt van de opleiding of de hogeschool.
 
 <p>
+<a href="https://nicobooij.github.io/NHLS_TW_AI_Proof/"><b>🌐 Naar de website</b></a> &nbsp;·&nbsp;
 <a href="VISIE.md"><b>📖 Lees de visie</b></a> &nbsp;·&nbsp;
 <a href="https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions"><b>💬 Praat mee</b></a> &nbsp;·&nbsp;
 <a href="#in-english"><b>🇬🇧 In English</b></a>
@@ -79,4 +80,4 @@ This repository shares the draft vision on AI in education of the bachelor progr
 
 ---
 
-<sub>Over deze repository: de map <code>docs/</code> bevat dezelfde inhoud als website (Quarto). Bewerken: pas de <code>.qmd</code>-bestanden aan en render met <code>quarto render</code>.</sub>
+<sub>Over deze repository: de map <code>docs/</code> bevat dezelfde inhoud als <a href="https://nicobooij.github.io/NHLS_TW_AI_Proof/">website</a> (Quarto). Bewerken: pas de <code>.qmd</code>-bestanden aan en render met <code>quarto render</code>.</sub>
