@@ -1,0 +1,162 @@
+---
+title: "AI literacy in Applied Mathematics"
+subtitle: "What AI literacy is, what the law requires, and a proposal for a learning pathway: elaborating next step 5 of the AI vision"
+author: "Nico Booij, lecturer in Applied Mathematics"
+date: 2026-12-17
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-note appearance="simple"}
+**Translation.** This is an English translation of the Dutch page [AI-geletterdheid bij Toegepaste Wiskunde](../ai-geletterdheid.html). If the two differ, the Dutch text prevails.
+:::
+
+::: {.callout-note appearance="simple"}
+**Proposal for discussion.** The [AI vision (version 0.5)](visie.qmd) lists as next step 5: *include AI literacy in the intended learning outcomes*. This page works that out, based on the AI-GO framework by Npuls (Renkema et al., 2025). It is not adopted policy. Section numbers refer to the vision.
+:::
+
+# In brief {.unnumbered}
+
+::: kader
+**What you need to know**
+
+- **AI literacy** is the interplay of knowledge, skills and attitudes needed to deal with AI critically, responsibly and effectively, with ethical awareness as its foundation (Renkema et al., 2025).
+- **The law** requires the university to support the AI literacy of its *staff* (AI Act, Art. 4). There is no legal duty for students. However, the NHL Stenden AI addendum asks for AI literacy in the learning outcomes, and the profession asks for it too.
+- **Applied Mathematics has a head start.** The core of AI is data, statistics, probability, linear algebra and optimisation: our subject. An applied mathematician can therefore not only *use* AI, but also explain *why* it works and where it goes wrong.
+- **Proposal:** no separate course, but a learning pathway across the four years of study, assessed within the existing two tracks (7.1). Chapter 4 gives a wording for the learning outcome and a pathway per year.
+:::
+
+# What is AI literacy?
+
+AI literacy is more than knowing what ChatGPT is or writing good prompts. Based on 31 review studies and conversations with lecturers and students from vocational education, universities of applied sciences and research universities, the Npuls project on AI and data literacy developed the **AI-GO framework**: AI literacy in education (*AI-Geletterdheid in het Onderwijs*; Renkema et al., 2025). In it, AI literacy consists of four components that work together:
+
+| Component | What is it about? |
+|:----------|:------------------|
+| **Knowledge** about AI | Knowing what AI is and is not, how it works, and how it is applied in your own field. |
+| **Skills** with AI | Being able to work with AI technically, to think well with and about it, and to communicate well with and about it. |
+| **Attitudes** towards AI | Your stance: trust, self-confidence, interest, openness. |
+| **Ethics** with AI | Awareness of consequences, bias, transparency, privacy and your own responsibility. According to the framework, this is the foundation under the other three. |
+
+Three features of the framework matter for a degree programme:
+
+1. **It is about the interplay.** Isolated knowledge without a critical attitude, or handy prompts without ethical awareness, does not make someone AI-literate.
+2. **There are no levels.** The framework does not distinguish basic from advanced. The more indicators someone masters, the more AI-literate they are.
+3. **The programme chooses.** Not everyone needs to meet every indicator. The framework recommends that a programme decides which indicators fit the profession, and then differentiates per year of study. We do that in chapters 3 and 4.
+
+# What does the law require, and what not?
+
+Article 4 of the AI Act has applied since 2 February 2025. After the 2026 amendment it is a **duty of effort**: the university takes measures to support the AI literacy of staff and others who work with AI systems on its behalf. It does not have to guarantee a particular level per person. See [The EU AI Act in education](ai-verordening.qmd#ai-literacy-article-4).
+
+- **For lecturers**, AI literacy is therefore a joint task of the team and the university. The vision mentions this in 7.4. Chapter 5 of this page is about it.
+- **For students**, this legal duty does not apply: they do not work *on behalf of* the university. Including AI literacy in the learning outcomes anyway is a choice of the programme. The reason: the addendum asks for it (NHL Stenden, 2026, p. 4) and employers expect it of a graduate mathematician.
+
+In line with the vision, we do **not** turn AI literacy into an extra rule on top of law and policy. It is a learning goal: something students learn with us, just like statistics or programming. Nobody is required to use AI where it is not needed for the learning goal.
+
+# The framework translated to Applied Mathematics
+
+For each component, the clusters of the AI-GO framework are listed below, with what they mean in Applied Mathematics. The examples show where this already happens in the programme, or could happen.
+
+## Knowledge
+
+- **Factual knowledge about AI** (basic principles; data, algorithms and statistics; programming and developing AI). *In Applied Mathematics:* this is our subject. Regression and classification, probability models, linear algebra (a neural network is a series of matrix multiplications with a non-linear function in between), optimisation (gradient descent), overfitting and validation. An Applied Mathematics student can explain that a language model *predicts* the next word from a probability distribution, and why it can therefore sound convincing while being wrong.
+- **Knowledge about applying AI** (in your own field; humans and AI; strengths and weaknesses; combining your own expertise with AI output; working across disciplines). *In Applied Mathematics:* knowing what AI is good at (explaining in other words, setting up code, exploring approaches) and where it often goes wrong (arithmetic, skipped steps, invented sources, assumptions that do not hold). Knowing how to combine AI output with your own mathematical knowledge, and how to work with clients from other fields.
+
+## Skills
+
+- **Technical AI skills** (IT skills; data analysis; using AI applications; programming and algorithmic thinking; developing AI models). *In Applied Mathematics:* working in R, Python or Matlab; cleaning and analysing data; building, training and honestly validating a simple prediction or classification model yourself.
+- **Cognitive AI skills** (critical, computational, problem-solving, creative and reflective thinking). *In Applied Mathematics:* these are the thinking skills from chapter 4 of the vision. Critical thinking concretely means: checking a derivation or code from AI step by step, testing edge cases and comparing results with an estimate (step 3 of the four-step model).
+- **AI interaction skills** (communicating about AI output; discussing it; collaborating; directing AI). *In Applied Mathematics:* targeted sparring with AI, asking for explanations instead of answers (step 2). Being able to explain what you had AI do and how you checked it (step 4). Explaining a model result, including its uncertainty, clearly to a client without a mathematical background.
+
+## Attitudes
+
+- **Attitudes and emotions towards AI** (trust in AI; confidence in your own ability with AI; interest and motivation).
+- **Openness and readiness** (feeling ready to use AI; accepting AI where it adds value).
+
+*In Applied Mathematics:* we aim for **calibrated trust**: no blind trust, but no blanket rejection either. For a mathematician this is a familiar question: how likely is it that this is correct, and how do I check it? A student who can verify whether AI is right also dares to use AI where it helps.
+
+## Ethics
+
+- **Awareness of consequences** for people, society and the economy, including the consequences for professions.
+- **Fairness and justice:** being able to judge whether an AI system discriminates. *In Applied Mathematics:* bias is measurable. With statistics you can show whether a model systematically predicts worse for one group than for another.
+- **Accountability and transparency:** understanding how data are processed in an AI system, and why explainability matters. *In Applied Mathematics:* knowing the difference between a model you can explain (regression) and a *black box*, and taking that into account when choosing a model.
+- **Safe use:** privacy, confidentiality and data protection. *In Applied Mathematics:* no personal data or confidential client data in an AI tool without agreements (vision, chapter 6).
+- **Ownership:** taking responsibility yourself for how you do and do not use AI. *In Applied Mathematics:* this is principle 3.2 of the vision: the student owns the work.
+
+# Proposal: AI literacy in the learning outcomes
+
+The framework advises: choose the indicators that fit the profession, include them as a learning goal, and make sure teaching and assessment are aligned with them (*constructive alignment*). For Applied Mathematics we propose the following.
+
+## A learning outcome
+
+::: kader
+**Proposed wording**
+
+*The graduate applied mathematician uses AI critically, responsibly and effectively in their own work: explains how AI models work and where they fall short, checks and accounts for AI output, and weighs privacy, bias and ownership in their choices.*
+:::
+
+The learning outcome is deliberately not a separate course. It returns in existing modules, as programming, statistics and critical thinking already do.
+
+## A pathway through the years of study
+
+| Year | Focus | Example of evidence |
+|:-----|:------|:--------------------|
+| **1** | **Learning responsibly with AI.** The four-step model; AI as an explainer, not an answer machine. Roughly knowing what a language model is and why it makes arithmetic errors. Basic privacy rules. | A short account with assignments: what did you have AI do, how did you check it? An oral check whether the student can explain their own work. |
+| **2** | **The mathematics under AI.** Regression, classification, probability models and validation as the basis of machine learning. Recognising overfitting, bias and uncertainty. | Building and validating a simple model yourself, and comparing the result with what an AI tool produces. Explaining why they differ. |
+| **3** | **AI in projects.** Using AI purposefully in modelling and data analysis (fan categories 3 and 4). Explainability; handling a client's data. | Project report accounting for AI use, verification and ethical considerations; defence in a conversation. |
+| **4** | **Independent and professional.** During the internship and graduation project, deciding yourself whether and how AI fits, and accounting for that to the programme and the client. Room for innovation with AI (category 5). | Account of AI use in the graduation work; explaining model results and uncertainty to the client. |
+
+## Assessment
+
+- We add **no extra tests**. AI literacy is assessed within the two tracks of the vision (7.1): what we *protect* is assessed without AI; what we *strengthen* is assessed with AI, with an account of its use.
+- Per module, the **assessment criteria** state where AI literacy and critical thinking count. This point also came out of the check against the [AI fan](waaier-docenten.qmd).
+- The **AI fan** makes clear per assignment which AI use is allowed; the pathway determines what the student must show about AI at that point.
+
+# AI literacy of lecturers
+
+This is where the legal duty of effort applies. The AI-GO framework also describes what lecturers need, the *pedagogical dimension*:
+
+- **Knowledge:** of the technology, of teaching with AI, of the ethical side, of **how students actually use AI**, and of AI literacy itself.
+- **Skills:** designing learning activities with AI, using AI where it strengthens learning, adapting the curriculum to new developments, and presenting complex AI topics in manageable portions.
+- **Attitude:** open and at the same time critical; conveying that students must learn to judge the role of AI critically.
+- **Ethics:** working responsibly with AI yourself, and guiding students in doing so.
+
+**What do we propose for the team?** Knowledge sharing in team meetings (what works in which module, and what does not); every lecturer asks students in their own module how they use AI; and the pathway in chapter 4 is worked out together, so every lecturer knows what students learned the year before. This fits 7.4 and 7.5 of the vision.
+
+# What is needed?
+
+AI literacy does not happen by itself. The framework names factors at three levels: the individual, the organisation and policy. For Applied Mathematics the most important are:
+
+- **Time and space** for professional development, as an ongoing learning path and not as a one-off workshop.
+- **Access to safe AI tools** for lecturers and students, equal for everyone, so that AI use does not depend on who has a paid subscription.
+- **Developing together:** we build the pathway and assessment criteria with the team, and evaluate them with students.
+
+# How this fits the vision
+
+| AI-GO component | Where in the vision (version 0.5) | What this page adds |
+|:----------------|:----------------------------------|:--------------------|
+| Knowledge | Thinking critically about AI output (3.1); AI overproduction (3.4). | Explicitly: *how AI works* as part of the subject, with a place in year 2. |
+| Skills | Thinking skills (chapter 4); four-step model (chapter 5). | Link to the clusters of the framework; technical skills per year. |
+| Attitudes | Not worked out separately. | Calibrated trust as a goal. |
+| Ethics | Privacy, data, ownership and ethical questions (chapter 6; 3.2). | Bias and explainability as something an applied mathematician can measure and weigh. |
+| Lecturers | Lecturers develop themselves; legal duty (7.4); own AI use (7.5). | The pedagogical dimension and concrete steps for the team. |
+| Learning outcomes | Next step 5. | A wording and a pathway per year. |
+
+**Conclusion.** The vision already covers the skills and ethics of the AI-GO framework well. This page adds two things: **knowledge of how AI works**, where Applied Mathematics can be particularly strong, and **attitude**. The vision itself does not need to change; this belongs to the elaboration of next step 5.
+
+# Join the discussion {.unnumbered}
+
+Which indicators do you think matter most for an applied mathematician? Is the pathway feasible, and is anything missing? Respond via [Join the discussion](meedoen.qmd).
+
+# References {.unnumbered}
+
+::: hangindent
+NHL Stenden University of Applied Sciences (2026, 20 October). *AI in Design Based Education: Addendum bij het OO&I-beleid.* Dienst Onderwijs, Onderzoek & Internationalisering.
+
+Renkema, M., Van den Boom-Muilenburg, E., Friso-van den Bos, I., Theelen, H., Wopereis, I., & Schildkamp, K. (2025). *AI-GO! Een raamwerk voor AI-geletterdheid in het onderwijs (AI-GO Raamwerk).* Utrecht: Npuls AI- en Datageletterdheid. <https://npuls.nl/kennisbank/ai-go-een-raamwerk-voor-ai-geletterdheid-in-het-onderwijs>
+
+Regulation (EU) 2024/1689 (AI Act), Article 4, as amended in 2026.
+:::
+
+::: {.callout-note appearance="simple"}
+**Licence.** Chapters 1, 3 and 5 contain a summary and adaptation (in translation) of the AI-GO framework by Renkema et al. (2025), Npuls, published under [Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). This adaptation is shared under the same licence. The link to Applied Mathematics and the proposal are by the author of this page.
+:::

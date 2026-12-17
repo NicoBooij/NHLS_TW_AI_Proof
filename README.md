@@ -60,6 +60,7 @@ Niet dat AI buiten de deur blijft, en ook niet dat alles met AI mag. Wel dat een
 ## Verdieping
 
 - ⚖️ **[De AI-verordening in het onderwijs](https://nicobooij.github.io/NHLS_TW_AI_Proof/ai-verordening.html)**: geest en letter van de Europese wet, met situaties uit ons onderwijs en veelgestelde vragen. Wat mag wel, wat niet, en wat zegt de wet helemaal niet?
+- 🎓 **[AI-geletterdheid](https://nicobooij.github.io/NHLS_TW_AI_Proof/ai-geletterdheid.html)**: wat AI-geletterdheid is (AI-GO-raamwerk van Npuls), wat de wet vraagt, en een voorstel voor een leerlijn door de vier studiejaren.
 - ✅ **[De visie getoetst aan de AI-verordening](https://nicobooij.github.io/NHLS_TW_AI_Proof/toets-ai-verordening.html)**: versie 0.5 naast de EU AI Act, en wat de toets aan de visie veranderde.
 - 🪭 **De AI-waaier van Npuls, vertaald naar TW**: welke categorie AI-gebruik past bij welke opdracht, en voldoet onze visie eraan? [Voor docenten](https://nicobooij.github.io/NHLS_TW_AI_Proof/waaier-docenten.html) · [Voor studenten](https://nicobooij.github.io/NHLS_TW_AI_Proof/waaier-studenten.html)
 

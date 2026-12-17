@@ -1,0 +1,158 @@
+---
+title: "AI-geletterdheid bij Toegepaste Wiskunde"
+subtitle: "Wat AI-geletterdheid is, wat de wet vraagt, en een voorstel voor een leerlijn: een uitwerking van vervolgstap 5 van de AI-visie"
+author: "Nico Booij, docent Toegepaste Wiskunde"
+date: 2026-12-17
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-note appearance="simple"}
+**Voorstel ter bespreking.** De [AI-visie (versie 0.5)](visie.qmd) noemt als vervolgstap 5: *AI-geletterdheid opnemen in de beoogde leerresultaten*. Deze pagina werkt dat uit, op basis van het AI-GO-raamwerk van Npuls (Renkema et al., 2025). Het is geen vastgesteld beleid. Paragraafnummers verwijzen naar de visie.
+:::
+
+# In het kort {.unnumbered}
+
+::: kader
+**Wat je moet weten**
+
+- **AI-geletterdheid** is het samenspel van kennis, vaardigheden en houding om kritisch, verantwoord en effectief met AI om te gaan, met ethisch bewustzijn als basis (Renkema et al., 2025).
+- **De wet** vraagt de hogeschool om de AI-geletterdheid van *medewerkers* te ondersteunen (AI-verordening, art. 4). Voor studenten is er geen wettelijke plicht. Wel vraagt het AI-addendum van NHL Stenden om AI-geletterdheid in de leerresultaten, en het beroep vraagt erom.
+- **TW heeft een voorsprong.** De kern van AI is data, statistiek, kansrekening, lineaire algebra en optimalisatie: ons vak. Een TW'er kan dus niet alleen AI *gebruiken*, maar ook uitleggen *waarom* het werkt en waar het misgaat.
+- **Voorstel:** geen apart vak, maar een leerlijn door de vier studiejaren heen, getoetst binnen de bestaande twee sporen (7.1). Hoofdstuk 4 geeft een formulering voor het leerresultaat en een leerlijn per jaar.
+:::
+
+# Wat is AI-geletterdheid?
+
+AI-geletterdheid is meer dan weten wat ChatGPT is of goede prompts kunnen schrijven. Het Npuls-project AI- en datageletterdheid heeft op basis van 31 overzichtsstudies en gesprekken met docenten en studenten uit mbo, hbo en wo het **AI-GO-raamwerk** gemaakt: AI-Geletterdheid in het Onderwijs (Renkema et al., 2025). Daarin bestaat AI-geletterdheid uit vier componenten die samen werken:
+
+| Component | Waar gaat het om? |
+|:----------|:------------------|
+| **Kennis** over AI | Weten wat AI is en niet is, hoe het werkt, en hoe het in je eigen vakgebied wordt toegepast. |
+| **Vaardigheden** met AI | Technisch met AI kunnen werken, er goed mee en over kunnen nadenken, en er goed mee kunnen communiceren. |
+| **Attituden** over AI | Je houding: vertrouwen, zelfvertrouwen, interesse, openheid. |
+| **Ethiek** met AI | Bewustzijn van gevolgen, bias, transparantie, privacy en je eigen verantwoordelijkheid. Volgens het raamwerk is dit het fundament onder de andere drie. |
+
+Drie kenmerken van het raamwerk zijn belangrijk voor een opleiding:
+
+1. **Het gaat om het samenspel.** Losse kennis zonder kritische houding, of handige prompts zonder ethisch besef, maakt iemand niet AI-geletterd.
+2. **Er zijn geen niveaus.** Het raamwerk onderscheidt geen basis- en gevorderd niveau. Hoe meer indicatoren iemand beheerst, hoe AI-geletterder.
+3. **De opleiding kiest.** Niet iedereen hoeft aan elke indicator te voldoen. Het raamwerk raadt aan dat een opleiding zelf bepaalt welke indicatoren passen bij het beroep, en daarna differentieert per studiejaar. Dat doen we in hoofdstuk 3 en 4.
+
+# Wat vraagt de wet, en wat niet?
+
+Sinds 2 februari 2025 geldt artikel 4 van de AI-verordening. Na de wijziging van 2026 is het een **inspanningsplicht**: de hogeschool neemt maatregelen om de AI-geletterdheid te ondersteunen van medewerkers en anderen die namens haar met AI-systemen werken. Een bepaald niveau per persoon hoeft niet gegarandeerd te worden. Zie [De AI-verordening in het onderwijs](ai-verordening.qmd#ai-geletterdheid-artikel-4).
+
+- **Voor docenten** is AI-geletterdheid dus een gezamenlijke opgave van team en hogeschool. De visie noemt dat in 7.4. Hoofdstuk 5 van deze pagina gaat erover.
+- **Voor studenten** geldt deze wettelijke plicht niet: zij werken niet *namens* de hogeschool. Dat AI-geletterdheid toch in de leerresultaten komt, is een keuze van de opleiding. De reden: het addendum vraagt erom (NHL Stenden, 2026, p. 4) en het werkveld verwacht het van een afgestudeerde wiskundige.
+
+In lijn met de visie maken we van AI-geletterdheid **geen extra regel** bovenop wet en beleid. Het is een leerdoel: iets wat studenten bij ons leren, net als statistiek of programmeren. Niemand wordt verplicht AI te gebruiken waar dat niet nodig is voor het leerdoel.
+
+# Het raamwerk vertaald naar Toegepaste Wiskunde
+
+Per component staan hieronder de clusters van het AI-GO-raamwerk, met wat ze bij TW betekenen. De voorbeelden laten zien waar het in de opleiding al gebeurt of kan gebeuren.
+
+## Kennis
+
+- **Feitelijke kennis over AI** (basisprincipes; data, algoritmen en statistiek; programmeren en ontwikkelen van AI). *Bij TW:* dit is ons vak. Regressie en classificatie, kansmodellen, lineaire algebra (een neuraal netwerk is een reeks matrixvermenigvuldigingen met een niet-lineaire functie ertussen), optimalisatie (gradient descent), overfitting en validatie. Een TW-student kan uitleggen dat een taalmodel het volgende woord *voorspelt* met een kansverdeling, en waarom het daardoor overtuigend kan klinken terwijl het fout is.
+- **Kennis over de toepassing van AI** (in het eigen domein; mens en AI; sterke en zwakke punten; eigen vakkennis combineren met AI-uitvoer; interdisciplinair werken). *Bij TW:* weten waar AI goed in is (uitleg in andere woorden, code-opzet, aanpakken verkennen) en waar het vaak misgaat (rekenen, stappen overslaan, verzonnen bronnen, aannames die niet kloppen). Weten hoe je AI-uitvoer combineert met eigen wiskundige kennis, en samenwerkt met opdrachtgevers uit andere vakgebieden.
+
+## Vaardigheden
+
+- **Technische AI-vaardigheden** (IT-vaardigheden; data-analyse; AI-toepassingen gebruiken; programmeren en algoritmisch denken; AI-modellen ontwikkelen). *Bij TW:* werken in R, Python of Matlab; data opschonen en analyseren; zelf een eenvoudig voorspel- of classificatiemodel bouwen, trainen en eerlijk valideren.
+- **Cognitieve AI-vaardigheden** (kritisch, computationeel, probleemoplossend, creatief en reflectief denken). *Bij TW:* dit zijn de denkvaardigheden uit hoofdstuk 4 van de visie. Kritisch denken betekent hier concreet: een afleiding of code van AI stap voor stap nalopen, randgevallen testen en uitkomsten vergelijken met een schatting (stap 3 van het vierstappenmodel).
+- **AI-interactievaardigheden** (communiceren over AI-uitvoer; erover in gesprek gaan; samenwerken; AI aansturen). *Bij TW:* gericht sparren met AI, vragen om uitleg in plaats van antwoorden (stap 2). Kunnen uitleggen wat je AI liet doen en hoe je het controleerde (stap 4). Een modeluitkomst, mét de onzekerheid, begrijpelijk uitleggen aan een opdrachtgever zonder wiskundige achtergrond.
+
+## Attituden
+
+- **Houding en emoties ten opzichte van AI** (vertrouwen in AI; vertrouwen in het eigen kunnen met AI; interesse en motivatie).
+- **Openheid en gereedheid** (je klaar voelen om AI te gebruiken; AI accepteren waar het meerwaarde heeft).
+
+*Bij TW:* we streven naar **gekalibreerd vertrouwen**: niet blind vertrouwen, maar ook niet alles afwijzen. Voor een wiskundige is dat een bekende vraag: hoe groot is de kans dat dit klopt, en hoe controleer ik dat? Een student die zelf kan nagaan of AI gelijk heeft, durft AI ook te gebruiken waar het helpt.
+
+## Ethiek
+
+- **Bewustzijn van gevolgen** voor mens, maatschappij en economie, waaronder de gevolgen voor beroepen.
+- **Eerlijkheid en rechtvaardigheid:** kunnen beoordelen of een AI-systeem discrimineert. *Bij TW:* bias is meetbaar. Met statistiek kun je laten zien of een model voor de ene groep systematisch slechter voorspelt dan voor de andere.
+- **Verantwoording en transparantie:** begrijpen hoe data in een AI-systeem worden verwerkt, en waarom uitlegbaarheid belangrijk is. *Bij TW:* het verschil kennen tussen een model dat je kunt uitleggen (regressie) en een *black box*, en dat meewegen bij de keuze voor een model.
+- **Veilig gebruik:** privacy, vertrouwelijkheid en gegevensbescherming. *Bij TW:* geen persoonsgegevens of vertrouwelijke data van een opdrachtgever in een AI-tool zonder afspraken (visie, hoofdstuk 6).
+- **Eigenaarschap:** zelf verantwoordelijk zijn voor hoe je AI wel en niet gebruikt. *Bij TW:* dit is uitgangspunt 3.2 van de visie: de student is eigenaar van het werk.
+
+# Voorstel: AI-geletterdheid in de leerresultaten
+
+Het raamwerk adviseert: kies de indicatoren die bij het beroep passen, neem ze op als leerdoel, en zorg dat onderwijs en toetsing daarop aansluiten (*constructive alignment*). Voor TW stellen we het volgende voor.
+
+## Een leerresultaat
+
+::: kader
+**Voorstel voor de formulering**
+
+*De afgestudeerde toegepast wiskundige gebruikt AI kritisch, verantwoord en effectief in het eigen werk: legt uit hoe AI-modellen werken en waar ze tekortschieten, controleert en verantwoordt AI-uitvoer, en weegt privacy, bias en eigenaarschap mee in de keuzes.*
+:::
+
+Het leerresultaat is bewust geen apart vak. Het komt terug in bestaande modules, zoals programmeren, statistiek en kritisch denken dat nu al doen.
+
+## Een leerlijn door de studiejaren
+
+| Jaar | Focus | Voorbeeld van bewijs |
+|:-----|:------|:---------------------|
+| **1** | **Verantwoord leren met AI.** Het vierstappenmodel; AI als uitleghulp, niet als antwoordmachine. Globaal weten wat een taalmodel is en waarom het rekenfouten maakt. Privacy-basisregels. | Een korte verantwoording bij opdrachten: wat liet je AI doen, hoe controleerde je het? Mondelinge check of de student het eigen werk kan uitleggen. |
+| **2** | **De wiskunde onder AI.** Regressie, classificatie, kansmodellen en validatie als basis van machine learning. Overfitting, bias en onzekerheid herkennen. | Een eenvoudig model zelf bouwen en valideren, en de uitkomst vergelijken met wat een AI-tool oplevert. Uitleggen waarom ze verschillen. |
+| **3** | **AI in projecten.** AI doelgericht inzetten bij modelleren en data-analyse (waaier-categorie 3 en 4). Uitlegbaarheid; omgaan met data van een opdrachtgever. | Projectverslag waarin AI-gebruik, controle en ethische afwegingen zijn verantwoord; verdediging in een gesprek. |
+| **4** | **Zelfstandig en professioneel.** Bij stage en afstuderen zelf bepalen of en hoe AI past, en dat verantwoorden tegenover opleiding en opdrachtgever. Ruimte voor innovatie met AI (categorie 5). | Verantwoording van AI-gebruik in het afstudeerwerk; uitleg van modeluitkomsten en onzekerheid aan de opdrachtgever. |
+
+## Toetsing
+
+- We voegen **geen extra toetsen** toe. AI-geletterdheid wordt getoetst binnen de twee sporen van de visie (7.1): wat we *beschermen*, toetsen we zonder AI; wat we *versterken*, toetsen we mét AI, met verantwoording.
+- Per module komt in de **beoordelingscriteria** waar AI-geletterdheid en kritisch denken meetellen. Dat punt kwam ook uit de toets aan de [AI-waaier](waaier-docenten.qmd) naar voren.
+- De **AI-waaier** maakt per opdracht duidelijk welk AI-gebruik is toegestaan; de leerlijn bepaalt wat de student op dat moment over AI moet laten zien.
+
+# AI-geletterdheid van docenten
+
+Hier geldt de wettelijke inspanningsplicht. Het AI-GO-raamwerk beschrijft ook wat docenten nodig hebben, de *pedagogische dimensie*:
+
+- **Kennis:** van de technologie, van de didactiek met AI, van de ethische kant, van **hoe studenten AI echt gebruiken**, en van AI-geletterdheid zelf.
+- **Vaardigheden:** leeractiviteiten met AI ontwerpen, AI inzetten waar het het leren versterkt, het curriculum aanpassen aan nieuwe ontwikkelingen, en complexe AI-onderwerpen gedoseerd aanbieden.
+- **Houding:** open en tegelijk kritisch; uitdragen dat studenten de rol van AI kritisch moeten leren beoordelen.
+- **Ethiek:** zelf verantwoord met AI werken, en studenten daarin begeleiden.
+
+**Wat stellen we voor het team voor?** Kennisdeling in het teamoverleg (wat werkt in welke module, en wat niet); elke docent vraagt studenten in de eigen module hoe ze AI gebruiken; en de leerlijn van hoofdstuk 4 wordt samen uitgewerkt, zodat iedere docent weet wat studenten in het jaar ervoor al hebben geleerd. Dat sluit aan bij 7.4 en 7.5 van de visie.
+
+# Wat is er nodig?
+
+AI-geletterdheid ontstaat niet vanzelf. Het raamwerk noemt factoren op drie niveaus: de persoon, de organisatie en het beleid. Voor TW zijn de belangrijkste:
+
+- **Tijd en ruimte** voor professionalisering, als doorlopend leertraject en niet als losse workshop.
+- **Toegang tot veilige AI-tools** voor docenten én studenten, voor iedereen gelijk, zodat AI-gebruik niet afhangt van wie een betaald abonnement heeft.
+- **Samen ontwikkelen:** de leerlijn en de beoordelingscriteria maken we met het team, en we evalueren ze met studenten.
+
+# Hoe dit aansluit bij de visie
+
+| AI-GO-component | Waar in de visie (versie 0.5) | Wat deze pagina toevoegt |
+|:----------------|:------------------------------|:-------------------------|
+| Kennis | Kritisch denken over AI-uitvoer (3.1); AI-overproductie (3.4). | Expliciet: *hoe AI werkt* als onderdeel van het vak, en een plek in jaar 2. |
+| Vaardigheden | Denkvaardigheden (hoofdstuk 4); vierstappenmodel (hoofdstuk 5). | Koppeling aan de clusters van het raamwerk; technische vaardigheden per jaar. |
+| Attituden | Niet apart uitgewerkt. | Gekalibreerd vertrouwen als doel. |
+| Ethiek | Privacy, data, eigenaarschap en ethische vragen (hoofdstuk 6; 3.2). | Bias en uitlegbaarheid als iets wat een TW'er kan meten en afwegen. |
+| Docenten | Docenten ontwikkelen zich; wettelijke plicht (7.4); eigen AI-gebruik (7.5). | De pedagogische dimensie en concrete stappen voor het team. |
+| Leerresultaten | Vervolgstap 5. | Een formulering en een leerlijn per jaar. |
+
+**Conclusie.** De visie dekt de vaardigheden en de ethiek van het AI-GO-raamwerk al goed. Deze pagina vult twee dingen aan: **kennis van hoe AI werkt**, waar TW juist sterk in kan zijn, en **houding**. De visie zelf hoeft daarvoor niet te veranderen; het hoort bij de uitwerking van vervolgstap 5.
+
+# Praat mee {.unnumbered}
+
+Welke indicatoren vind jij het belangrijkst voor een toegepast wiskundige? Is de leerlijn haalbaar, en mist er iets? Reageer via [Meedoen en discussie](meedoen.qmd).
+
+# Bronnen {.unnumbered}
+
+::: hangindent
+NHL Stenden Hogeschool (2026, 20 oktober). *AI in Design Based Education: Addendum bij het OO&I-beleid.* Dienst Onderwijs, Onderzoek & Internationalisering.
+
+Renkema, M., Van den Boom-Muilenburg, E., Friso-van den Bos, I., Theelen, H., Wopereis, I., & Schildkamp, K. (2025). *AI-GO! Een raamwerk voor AI-geletterdheid in het onderwijs (AI-GO Raamwerk).* Utrecht: Npuls AI- en Datageletterdheid. <https://npuls.nl/kennisbank/ai-go-een-raamwerk-voor-ai-geletterdheid-in-het-onderwijs>
+
+Verordening (EU) 2024/1689 (AI-verordening), artikel 4, zoals gewijzigd in 2026.
+:::
+
+::: {.callout-note appearance="simple"}
+**Licentie.** Hoofdstuk 1, 3 en 5 bevatten een samenvatting en bewerking van het AI-GO Raamwerk van Renkema et al. (2025), Npuls, gepubliceerd onder [Creative Commons Naamsvermelding-GelijkDelen 4.0 (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.nl). Deze bewerking valt onder dezelfde licentie. De koppeling aan Toegepaste Wiskunde en het voorstel zijn van de auteur van deze pagina.
+:::

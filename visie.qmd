@@ -349,7 +349,7 @@ Het addendum legt de regie bij het MT en de uitvoering bij het hele team, in afs
 2. **Advies vragen** aan de opleidingscommissie, en aan de examencommissie over hoofdstuk 7.
 3. **Vaststellen** door het MT en opnemen in het course document van de opleiding. Vanaf dat moment gelden de afspraken in 6.4.
 4. **Per module uitwerken:** in de OER en de studiewijzer van elke module, en in elk opdrachtformulier, staat welke denkvaardigheden de student zelf beheerst, welk AI-niveau (AIAS) bij welke opdracht geldt, en hoe het proces zichtbaar wordt gemaakt (5.2).
-5. **AI-geletterdheid opnemen in de beoogde leerresultaten**, zoals het addendum voor de korte termijn vraagt (NHL Stenden, 2026, p. 4).
+5. **AI-geletterdheid opnemen in de beoogde leerresultaten**, zoals het addendum voor de korte termijn vraagt (NHL Stenden, 2026, p. 4). Een voorstel daarvoor staat op de pagina [AI-geletterdheid](ai-geletterdheid.qmd).
 6. **Samen leren en evalueren:** ervaringen van docenten, studenten en werkveld doorlopend verzamelen, in het teamoverleg bespreken en de visie bijstellen wanneer dat nodig is. Zo werken we design based.
 
 # Bronnen {.unnumbered}

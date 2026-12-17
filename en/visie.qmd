@@ -349,7 +349,7 @@ The addendum places direction with the management team and implementation with t
 2. **Ask for advice** from the programme committee, and from the examination board on chapter 7.
 3. **Adoption** by the management team and inclusion in the programme's course document. From that moment the agreements in 6.4 apply.
 4. **Elaborate per module:** the OER and course guide of each module, and every assignment form, state which thinking skills the student masters independently, which AI level (AIAS) applies to which assignment, and how the process is made visible (5.2).
-5. **Include AI literacy in the intended learning outcomes**, as the addendum asks for the short term (NHL Stenden, 2026, p. 4).
+5. **Include AI literacy in the intended learning outcomes**, as the addendum asks for the short term (NHL Stenden, 2026, p. 4). A proposal is on the page [AI literacy](ai-geletterdheid.qmd).
 6. **Learn and evaluate together:** continuously collect experiences of lecturers, students and the professional field, discuss them in team meetings and adjust the vision when needed. That is how we work design based.
 
 # References {.unnumbered}

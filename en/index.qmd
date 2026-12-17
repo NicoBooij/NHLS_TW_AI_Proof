@@ -57,7 +57,7 @@ The full [AI vision (version 0.5)](visie.qmd): vision and mission, principles, t
 
 ::: kaart
 ### Dig deeper
-[The EU AI Act in education](ai-verordening.qmd): what does the law really say, and what not? [The vision checked against the AI Act](toets-ai-verordening.qmd). And the Npuls AI fan translated to our programme, [for lecturers](waaier-docenten.qmd) and [for students](waaier-studenten.qmd).
+[The EU AI Act in education](ai-verordening.qmd): what does the law really say, and what not? [The vision checked against the AI Act](toets-ai-verordening.qmd). And the Npuls AI fan translated to our programme, [for lecturers](waaier-docenten.qmd) and [for students](waaier-studenten.qmd). And [AI literacy](ai-geletterdheid.qmd): what it is, what the law requires, and a proposal for a learning pathway.
 :::
 
 ::: kaart

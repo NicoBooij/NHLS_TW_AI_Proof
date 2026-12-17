@@ -57,7 +57,7 @@ De volledige [AI-visie (versie 0.5)](visie.qmd): visie en missie, uitgangspunten
 
 ::: kaart
 ### Verdiep
-[De AI-verordening in het onderwijs](ai-verordening.qmd): wat zegt de Europese wet echt, en wat niet? [De visie getoetst aan de AI-verordening](toets-ai-verordening.qmd). En [de AI-waaier van Npuls](waaier-docenten.qmd), vertaald naar TW, [voor docenten](waaier-docenten.qmd) en [voor studenten](waaier-studenten.qmd), met een toets aan de visie.
+[De AI-verordening in het onderwijs](ai-verordening.qmd): wat zegt de Europese wet echt, en wat niet? [De visie getoetst aan de AI-verordening](toets-ai-verordening.qmd). En [de AI-waaier van Npuls](waaier-docenten.qmd), vertaald naar TW, [voor docenten](waaier-docenten.qmd) en [voor studenten](waaier-studenten.qmd), met een toets aan de visie. En [AI-geletterdheid](ai-geletterdheid.qmd): wat het is, wat de wet vraagt, en een voorstel voor een leerlijn.
 :::
 
 ::: kaart

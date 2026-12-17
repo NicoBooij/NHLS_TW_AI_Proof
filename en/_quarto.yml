@@ -8,6 +8,7 @@ project:
     - toets-ai-verordening.qmd
     - waaier-docenten.qmd
     - waaier-studenten.qmd
+    - ai-geletterdheid.qmd
     - meedoen.qmd
   resources:
     - img/
@@ -36,6 +37,8 @@ website:
             text: For lecturers
           - href: waaier-studenten.qmd
             text: For students
+      - href: ai-geletterdheid.qmd
+        text: AI literacy
       - href: meedoen.qmd
         text: Join the discussion
     right:

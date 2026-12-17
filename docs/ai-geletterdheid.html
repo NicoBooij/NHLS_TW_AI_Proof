@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl" xml:lang="nl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Nico Booij, docent Toegepaste Wiskunde">
+<meta name="dcterms.date" content="2026-12-17">
+
+<title>AI-geletterdheid bij Toegepaste Wiskunde – TW AI-proof</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="stijl.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">TW AI-proof</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Start</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./visie.html"> 
+<span class="menu-text">AI-visie (v0.5)</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-verordening" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">AI-verordening</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ai-verordening">    
+        <li>
+    <a class="dropdown-item" href="./ai-verordening.html">
+ <span class="dropdown-text">Uitleg van de wet</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./toets-ai-verordening.html">
+ <span class="dropdown-text">De visie getoetst aan de wet</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-waaier" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">AI-waaier</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ai-waaier">    
+        <li>
+    <a class="dropdown-item" href="./waaier-docenten.html">
+ <span class="dropdown-text">Voor docenten</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./waaier-studenten.html">
+ <span class="dropdown-text">Voor studenten</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link active" href="./ai-geletterdheid.html" aria-current="page"> 
+<span class="menu-text">AI-geletterdheid</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./meedoen.html"> 
+<span class="menu-text">Meedoen en discussie</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./en/index.html"> 
+<span class="menu-text">English</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/NicoBooij/NHLS_TW_AI_Proof"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Op deze pagina</h2>
+   
+  <ul>
+  <li><a href="#in-het-kort" id="toc-in-het-kort" class="nav-link active" data-scroll-target="#in-het-kort">In het kort</a></li>
+  <li><a href="#wat-is-ai-geletterdheid" id="toc-wat-is-ai-geletterdheid" class="nav-link" data-scroll-target="#wat-is-ai-geletterdheid"><span class="header-section-number">1</span> Wat is AI-geletterdheid?</a></li>
+  <li><a href="#wat-vraagt-de-wet-en-wat-niet" id="toc-wat-vraagt-de-wet-en-wat-niet" class="nav-link" data-scroll-target="#wat-vraagt-de-wet-en-wat-niet"><span class="header-section-number">2</span> Wat vraagt de wet, en wat niet?</a></li>
+  <li><a href="#het-raamwerk-vertaald-naar-toegepaste-wiskunde" id="toc-het-raamwerk-vertaald-naar-toegepaste-wiskunde" class="nav-link" data-scroll-target="#het-raamwerk-vertaald-naar-toegepaste-wiskunde"><span class="header-section-number">3</span> Het raamwerk vertaald naar Toegepaste Wiskunde</a>
+  <ul class="collapse">
+  <li><a href="#kennis" id="toc-kennis" class="nav-link" data-scroll-target="#kennis"><span class="header-section-number">3.1</span> Kennis</a></li>
+  <li><a href="#vaardigheden" id="toc-vaardigheden" class="nav-link" data-scroll-target="#vaardigheden"><span class="header-section-number">3.2</span> Vaardigheden</a></li>
+  <li><a href="#attituden" id="toc-attituden" class="nav-link" data-scroll-target="#attituden"><span class="header-section-number">3.3</span> Attituden</a></li>
+  <li><a href="#ethiek" id="toc-ethiek" class="nav-link" data-scroll-target="#ethiek"><span class="header-section-number">3.4</span> Ethiek</a></li>
+  </ul></li>
+  <li><a href="#voorstel-ai-geletterdheid-in-de-leerresultaten" id="toc-voorstel-ai-geletterdheid-in-de-leerresultaten" class="nav-link" data-scroll-target="#voorstel-ai-geletterdheid-in-de-leerresultaten"><span class="header-section-number">4</span> Voorstel: AI-geletterdheid in de leerresultaten</a>
+  <ul class="collapse">
+  <li><a href="#een-leerresultaat" id="toc-een-leerresultaat" class="nav-link" data-scroll-target="#een-leerresultaat"><span class="header-section-number">4.1</span> Een leerresultaat</a></li>
+  <li><a href="#een-leerlijn-door-de-studiejaren" id="toc-een-leerlijn-door-de-studiejaren" class="nav-link" data-scroll-target="#een-leerlijn-door-de-studiejaren"><span class="header-section-number">4.2</span> Een leerlijn door de studiejaren</a></li>
+  <li><a href="#toetsing" id="toc-toetsing" class="nav-link" data-scroll-target="#toetsing"><span class="header-section-number">4.3</span> Toetsing</a></li>
+  </ul></li>
+  <li><a href="#ai-geletterdheid-van-docenten" id="toc-ai-geletterdheid-van-docenten" class="nav-link" data-scroll-target="#ai-geletterdheid-van-docenten"><span class="header-section-number">5</span> AI-geletterdheid van docenten</a></li>
+  <li><a href="#wat-is-er-nodig" id="toc-wat-is-er-nodig" class="nav-link" data-scroll-target="#wat-is-er-nodig"><span class="header-section-number">6</span> Wat is er nodig?</a></li>
+  <li><a href="#hoe-dit-aansluit-bij-de-visie" id="toc-hoe-dit-aansluit-bij-de-visie" class="nav-link" data-scroll-target="#hoe-dit-aansluit-bij-de-visie"><span class="header-section-number">7</span> Hoe dit aansluit bij de visie</a></li>
+  <li><a href="#praat-mee" id="toc-praat-mee" class="nav-link" data-scroll-target="#praat-mee">Praat mee</a></li>
+  <li><a href="#bronnen" id="toc-bronnen" class="nav-link" data-scroll-target="#bronnen">Bronnen</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">AI-geletterdheid bij Toegepaste Wiskunde</h1>
+<p class="subtitle lead">Wat AI-geletterdheid is, wat de wet vraagt, en een voorstel voor een leerlijn: een uitwerking van vervolgstap 5 van de AI-visie</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Auteur</div>
+    <div class="quarto-title-meta-contents">
+             <p>Nico Booij, docent Toegepaste Wiskunde </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Publicatiedatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">17 december 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Voorstel ter bespreking.</strong> De <a href="./visie.html">AI-visie (versie 0.5)</a> noemt als vervolgstap 5: <em>AI-geletterdheid opnemen in de beoogde leerresultaten</em>. Deze pagina werkt dat uit, op basis van het AI-GO-raamwerk van Npuls (Renkema et al., 2025). Het is geen vastgesteld beleid. Paragraafnummers verwijzen naar de visie.</p>
+</div>
+</div>
+</div>
+<section id="in-het-kort" class="level1 unnumbered">
+<h1 class="unnumbered">In het kort</h1>
+<div class="kader">
+<p><strong>Wat je moet weten</strong></p>
+<ul>
+<li><strong>AI-geletterdheid</strong> is het samenspel van kennis, vaardigheden en houding om kritisch, verantwoord en effectief met AI om te gaan, met ethisch bewustzijn als basis (Renkema et al., 2025).</li>
+<li><strong>De wet</strong> vraagt de hogeschool om de AI-geletterdheid van <em>medewerkers</em> te ondersteunen (AI-verordening, art. 4). Voor studenten is er geen wettelijke plicht. Wel vraagt het AI-addendum van NHL Stenden om AI-geletterdheid in de leerresultaten, en het beroep vraagt erom.</li>
+<li><strong>TW heeft een voorsprong.</strong> De kern van AI is data, statistiek, kansrekening, lineaire algebra en optimalisatie: ons vak. Een TW’er kan dus niet alleen AI <em>gebruiken</em>, maar ook uitleggen <em>waarom</em> het werkt en waar het misgaat.</li>
+<li><strong>Voorstel:</strong> geen apart vak, maar een leerlijn door de vier studiejaren heen, getoetst binnen de bestaande twee sporen (7.1). Hoofdstuk 4 geeft een formulering voor het leerresultaat en een leerlijn per jaar.</li>
+</ul>
+</div>
+</section>
+<section id="wat-is-ai-geletterdheid" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Wat is AI-geletterdheid?</h1>
+<p>AI-geletterdheid is meer dan weten wat ChatGPT is of goede prompts kunnen schrijven. Het Npuls-project AI- en datageletterdheid heeft op basis van 31 overzichtsstudies en gesprekken met docenten en studenten uit mbo, hbo en wo het <strong>AI-GO-raamwerk</strong> gemaakt: AI-Geletterdheid in het Onderwijs (Renkema et al., 2025). Daarin bestaat AI-geletterdheid uit vier componenten die samen werken:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 36%">
+<col style="width: 63%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Component</th>
+<th style="text-align: left;">Waar gaat het om?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Kennis</strong> over AI</td>
+<td style="text-align: left;">Weten wat AI is en niet is, hoe het werkt, en hoe het in je eigen vakgebied wordt toegepast.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Vaardigheden</strong> met AI</td>
+<td style="text-align: left;">Technisch met AI kunnen werken, er goed mee en over kunnen nadenken, en er goed mee kunnen communiceren.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Attituden</strong> over AI</td>
+<td style="text-align: left;">Je houding: vertrouwen, zelfvertrouwen, interesse, openheid.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Ethiek</strong> met AI</td>
+<td style="text-align: left;">Bewustzijn van gevolgen, bias, transparantie, privacy en je eigen verantwoordelijkheid. Volgens het raamwerk is dit het fundament onder de andere drie.</td>
+</tr>
+</tbody>
+</table>
+<p>Drie kenmerken van het raamwerk zijn belangrijk voor een opleiding:</p>
+<ol type="1">
+<li><strong>Het gaat om het samenspel.</strong> Losse kennis zonder kritische houding, of handige prompts zonder ethisch besef, maakt iemand niet AI-geletterd.</li>
+<li><strong>Er zijn geen niveaus.</strong> Het raamwerk onderscheidt geen basis- en gevorderd niveau. Hoe meer indicatoren iemand beheerst, hoe AI-geletterder.</li>
+<li><strong>De opleiding kiest.</strong> Niet iedereen hoeft aan elke indicator te voldoen. Het raamwerk raadt aan dat een opleiding zelf bepaalt welke indicatoren passen bij het beroep, en daarna differentieert per studiejaar. Dat doen we in hoofdstuk 3 en 4.</li>
+</ol>
+</section>
+<section id="wat-vraagt-de-wet-en-wat-niet" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Wat vraagt de wet, en wat niet?</h1>
+<p>Sinds 2 februari 2025 geldt artikel 4 van de AI-verordening. Na de wijziging van 2026 is het een <strong>inspanningsplicht</strong>: de hogeschool neemt maatregelen om de AI-geletterdheid te ondersteunen van medewerkers en anderen die namens haar met AI-systemen werken. Een bepaald niveau per persoon hoeft niet gegarandeerd te worden. Zie <a href="./ai-verordening.html#ai-geletterdheid-artikel-4">De AI-verordening in het onderwijs</a>.</p>
+<ul>
+<li><strong>Voor docenten</strong> is AI-geletterdheid dus een gezamenlijke opgave van team en hogeschool. De visie noemt dat in 7.4. Hoofdstuk 5 van deze pagina gaat erover.</li>
+<li><strong>Voor studenten</strong> geldt deze wettelijke plicht niet: zij werken niet <em>namens</em> de hogeschool. Dat AI-geletterdheid toch in de leerresultaten komt, is een keuze van de opleiding. De reden: het addendum vraagt erom (NHL Stenden, 2026, p.&nbsp;4) en het werkveld verwacht het van een afgestudeerde wiskundige.</li>
+</ul>
+<p>In lijn met de visie maken we van AI-geletterdheid <strong>geen extra regel</strong> bovenop wet en beleid. Het is een leerdoel: iets wat studenten bij ons leren, net als statistiek of programmeren. Niemand wordt verplicht AI te gebruiken waar dat niet nodig is voor het leerdoel.</p>
+</section>
+<section id="het-raamwerk-vertaald-naar-toegepaste-wiskunde" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Het raamwerk vertaald naar Toegepaste Wiskunde</h1>
+<p>Per component staan hieronder de clusters van het AI-GO-raamwerk, met wat ze bij TW betekenen. De voorbeelden laten zien waar het in de opleiding al gebeurt of kan gebeuren.</p>
+<section id="kennis" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="kennis"><span class="header-section-number">3.1</span> Kennis</h2>
+<ul>
+<li><strong>Feitelijke kennis over AI</strong> (basisprincipes; data, algoritmen en statistiek; programmeren en ontwikkelen van AI). <em>Bij TW:</em> dit is ons vak. Regressie en classificatie, kansmodellen, lineaire algebra (een neuraal netwerk is een reeks matrixvermenigvuldigingen met een niet-lineaire functie ertussen), optimalisatie (gradient descent), overfitting en validatie. Een TW-student kan uitleggen dat een taalmodel het volgende woord <em>voorspelt</em> met een kansverdeling, en waarom het daardoor overtuigend kan klinken terwijl het fout is.</li>
+<li><strong>Kennis over de toepassing van AI</strong> (in het eigen domein; mens en AI; sterke en zwakke punten; eigen vakkennis combineren met AI-uitvoer; interdisciplinair werken). <em>Bij TW:</em> weten waar AI goed in is (uitleg in andere woorden, code-opzet, aanpakken verkennen) en waar het vaak misgaat (rekenen, stappen overslaan, verzonnen bronnen, aannames die niet kloppen). Weten hoe je AI-uitvoer combineert met eigen wiskundige kennis, en samenwerkt met opdrachtgevers uit andere vakgebieden.</li>
+</ul>
+</section>
+<section id="vaardigheden" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="vaardigheden"><span class="header-section-number">3.2</span> Vaardigheden</h2>
+<ul>
+<li><strong>Technische AI-vaardigheden</strong> (IT-vaardigheden; data-analyse; AI-toepassingen gebruiken; programmeren en algoritmisch denken; AI-modellen ontwikkelen). <em>Bij TW:</em> werken in R, Python of Matlab; data opschonen en analyseren; zelf een eenvoudig voorspel- of classificatiemodel bouwen, trainen en eerlijk valideren.</li>
+<li><strong>Cognitieve AI-vaardigheden</strong> (kritisch, computationeel, probleemoplossend, creatief en reflectief denken). <em>Bij TW:</em> dit zijn de denkvaardigheden uit hoofdstuk 4 van de visie. Kritisch denken betekent hier concreet: een afleiding of code van AI stap voor stap nalopen, randgevallen testen en uitkomsten vergelijken met een schatting (stap 3 van het vierstappenmodel).</li>
+<li><strong>AI-interactievaardigheden</strong> (communiceren over AI-uitvoer; erover in gesprek gaan; samenwerken; AI aansturen). <em>Bij TW:</em> gericht sparren met AI, vragen om uitleg in plaats van antwoorden (stap 2). Kunnen uitleggen wat je AI liet doen en hoe je het controleerde (stap 4). Een modeluitkomst, mét de onzekerheid, begrijpelijk uitleggen aan een opdrachtgever zonder wiskundige achtergrond.</li>
+</ul>
+</section>
+<section id="attituden" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="attituden"><span class="header-section-number">3.3</span> Attituden</h2>
+<ul>
+<li><strong>Houding en emoties ten opzichte van AI</strong> (vertrouwen in AI; vertrouwen in het eigen kunnen met AI; interesse en motivatie).</li>
+<li><strong>Openheid en gereedheid</strong> (je klaar voelen om AI te gebruiken; AI accepteren waar het meerwaarde heeft).</li>
+</ul>
+<p><em>Bij TW:</em> we streven naar <strong>gekalibreerd vertrouwen</strong>: niet blind vertrouwen, maar ook niet alles afwijzen. Voor een wiskundige is dat een bekende vraag: hoe groot is de kans dat dit klopt, en hoe controleer ik dat? Een student die zelf kan nagaan of AI gelijk heeft, durft AI ook te gebruiken waar het helpt.</p>
+</section>
+<section id="ethiek" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="ethiek"><span class="header-section-number">3.4</span> Ethiek</h2>
+<ul>
+<li><strong>Bewustzijn van gevolgen</strong> voor mens, maatschappij en economie, waaronder de gevolgen voor beroepen.</li>
+<li><strong>Eerlijkheid en rechtvaardigheid:</strong> kunnen beoordelen of een AI-systeem discrimineert. <em>Bij TW:</em> bias is meetbaar. Met statistiek kun je laten zien of een model voor de ene groep systematisch slechter voorspelt dan voor de andere.</li>
+<li><strong>Verantwoording en transparantie:</strong> begrijpen hoe data in een AI-systeem worden verwerkt, en waarom uitlegbaarheid belangrijk is. <em>Bij TW:</em> het verschil kennen tussen een model dat je kunt uitleggen (regressie) en een <em>black box</em>, en dat meewegen bij de keuze voor een model.</li>
+<li><strong>Veilig gebruik:</strong> privacy, vertrouwelijkheid en gegevensbescherming. <em>Bij TW:</em> geen persoonsgegevens of vertrouwelijke data van een opdrachtgever in een AI-tool zonder afspraken (visie, hoofdstuk 6).</li>
+<li><strong>Eigenaarschap:</strong> zelf verantwoordelijk zijn voor hoe je AI wel en niet gebruikt. <em>Bij TW:</em> dit is uitgangspunt 3.2 van de visie: de student is eigenaar van het werk.</li>
+</ul>
+</section>
+</section>
+<section id="voorstel-ai-geletterdheid-in-de-leerresultaten" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Voorstel: AI-geletterdheid in de leerresultaten</h1>
+<p>Het raamwerk adviseert: kies de indicatoren die bij het beroep passen, neem ze op als leerdoel, en zorg dat onderwijs en toetsing daarop aansluiten (<em>constructive alignment</em>). Voor TW stellen we het volgende voor.</p>
+<section id="een-leerresultaat" class="level2" data-number="4.1">
+<h2 data-number="4.1" class="anchored" data-anchor-id="een-leerresultaat"><span class="header-section-number">4.1</span> Een leerresultaat</h2>
+<div class="kader">
+<p><strong>Voorstel voor de formulering</strong></p>
+<p><em>De afgestudeerde toegepast wiskundige gebruikt AI kritisch, verantwoord en effectief in het eigen werk: legt uit hoe AI-modellen werken en waar ze tekortschieten, controleert en verantwoordt AI-uitvoer, en weegt privacy, bias en eigenaarschap mee in de keuzes.</em></p>
+</div>
+<p>Het leerresultaat is bewust geen apart vak. Het komt terug in bestaande modules, zoals programmeren, statistiek en kritisch denken dat nu al doen.</p>
+</section>
+<section id="een-leerlijn-door-de-studiejaren" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="een-leerlijn-door-de-studiejaren"><span class="header-section-number">4.2</span> Een leerlijn door de studiejaren</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 20%">
+<col style="width: 62%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Jaar</th>
+<th style="text-align: left;">Focus</th>
+<th style="text-align: left;">Voorbeeld van bewijs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1</strong></td>
+<td style="text-align: left;"><strong>Verantwoord leren met AI.</strong> Het vierstappenmodel; AI als uitleghulp, niet als antwoordmachine. Globaal weten wat een taalmodel is en waarom het rekenfouten maakt. Privacy-basisregels.</td>
+<td style="text-align: left;">Een korte verantwoording bij opdrachten: wat liet je AI doen, hoe controleerde je het? Mondelinge check of de student het eigen werk kan uitleggen.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2</strong></td>
+<td style="text-align: left;"><strong>De wiskunde onder AI.</strong> Regressie, classificatie, kansmodellen en validatie als basis van machine learning. Overfitting, bias en onzekerheid herkennen.</td>
+<td style="text-align: left;">Een eenvoudig model zelf bouwen en valideren, en de uitkomst vergelijken met wat een AI-tool oplevert. Uitleggen waarom ze verschillen.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3</strong></td>
+<td style="text-align: left;"><strong>AI in projecten.</strong> AI doelgericht inzetten bij modelleren en data-analyse (waaier-categorie 3 en 4). Uitlegbaarheid; omgaan met data van een opdrachtgever.</td>
+<td style="text-align: left;">Projectverslag waarin AI-gebruik, controle en ethische afwegingen zijn verantwoord; verdediging in een gesprek.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4</strong></td>
+<td style="text-align: left;"><strong>Zelfstandig en professioneel.</strong> Bij stage en afstuderen zelf bepalen of en hoe AI past, en dat verantwoorden tegenover opleiding en opdrachtgever. Ruimte voor innovatie met AI (categorie 5).</td>
+<td style="text-align: left;">Verantwoording van AI-gebruik in het afstudeerwerk; uitleg van modeluitkomsten en onzekerheid aan de opdrachtgever.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="toetsing" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="toetsing"><span class="header-section-number">4.3</span> Toetsing</h2>
+<ul>
+<li>We voegen <strong>geen extra toetsen</strong> toe. AI-geletterdheid wordt getoetst binnen de twee sporen van de visie (7.1): wat we <em>beschermen</em>, toetsen we zonder AI; wat we <em>versterken</em>, toetsen we mét AI, met verantwoording.</li>
+<li>Per module komt in de <strong>beoordelingscriteria</strong> waar AI-geletterdheid en kritisch denken meetellen. Dat punt kwam ook uit de toets aan de <a href="./waaier-docenten.html">AI-waaier</a> naar voren.</li>
+<li>De <strong>AI-waaier</strong> maakt per opdracht duidelijk welk AI-gebruik is toegestaan; de leerlijn bepaalt wat de student op dat moment over AI moet laten zien.</li>
+</ul>
+</section>
+</section>
+<section id="ai-geletterdheid-van-docenten" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> AI-geletterdheid van docenten</h1>
+<p>Hier geldt de wettelijke inspanningsplicht. Het AI-GO-raamwerk beschrijft ook wat docenten nodig hebben, de <em>pedagogische dimensie</em>:</p>
+<ul>
+<li><strong>Kennis:</strong> van de technologie, van de didactiek met AI, van de ethische kant, van <strong>hoe studenten AI echt gebruiken</strong>, en van AI-geletterdheid zelf.</li>
+<li><strong>Vaardigheden:</strong> leeractiviteiten met AI ontwerpen, AI inzetten waar het het leren versterkt, het curriculum aanpassen aan nieuwe ontwikkelingen, en complexe AI-onderwerpen gedoseerd aanbieden.</li>
+<li><strong>Houding:</strong> open en tegelijk kritisch; uitdragen dat studenten de rol van AI kritisch moeten leren beoordelen.</li>
+<li><strong>Ethiek:</strong> zelf verantwoord met AI werken, en studenten daarin begeleiden.</li>
+</ul>
+<p><strong>Wat stellen we voor het team voor?</strong> Kennisdeling in het teamoverleg (wat werkt in welke module, en wat niet); elke docent vraagt studenten in de eigen module hoe ze AI gebruiken; en de leerlijn van hoofdstuk 4 wordt samen uitgewerkt, zodat iedere docent weet wat studenten in het jaar ervoor al hebben geleerd. Dat sluit aan bij 7.4 en 7.5 van de visie.</p>
+</section>
+<section id="wat-is-er-nodig" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Wat is er nodig?</h1>
+<p>AI-geletterdheid ontstaat niet vanzelf. Het raamwerk noemt factoren op drie niveaus: de persoon, de organisatie en het beleid. Voor TW zijn de belangrijkste:</p>
+<ul>
+<li><strong>Tijd en ruimte</strong> voor professionalisering, als doorlopend leertraject en niet als losse workshop.</li>
+<li><strong>Toegang tot veilige AI-tools</strong> voor docenten én studenten, voor iedereen gelijk, zodat AI-gebruik niet afhangt van wie een betaald abonnement heeft.</li>
+<li><strong>Samen ontwikkelen:</strong> de leerlijn en de beoordelingscriteria maken we met het team, en we evalueren ze met studenten.</li>
+</ul>
+</section>
+<section id="hoe-dit-aansluit-bij-de-visie" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> Hoe dit aansluit bij de visie</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 41%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">AI-GO-component</th>
+<th style="text-align: left;">Waar in de visie (versie 0.5)</th>
+<th style="text-align: left;">Wat deze pagina toevoegt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Kennis</td>
+<td style="text-align: left;">Kritisch denken over AI-uitvoer (3.1); AI-overproductie (3.4).</td>
+<td style="text-align: left;">Expliciet: <em>hoe AI werkt</em> als onderdeel van het vak, en een plek in jaar 2.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vaardigheden</td>
+<td style="text-align: left;">Denkvaardigheden (hoofdstuk 4); vierstappenmodel (hoofdstuk 5).</td>
+<td style="text-align: left;">Koppeling aan de clusters van het raamwerk; technische vaardigheden per jaar.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Attituden</td>
+<td style="text-align: left;">Niet apart uitgewerkt.</td>
+<td style="text-align: left;">Gekalibreerd vertrouwen als doel.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ethiek</td>
+<td style="text-align: left;">Privacy, data, eigenaarschap en ethische vragen (hoofdstuk 6; 3.2).</td>
+<td style="text-align: left;">Bias en uitlegbaarheid als iets wat een TW’er kan meten en afwegen.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Docenten</td>
+<td style="text-align: left;">Docenten ontwikkelen zich; wettelijke plicht (7.4); eigen AI-gebruik (7.5).</td>
+<td style="text-align: left;">De pedagogische dimensie en concrete stappen voor het team.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Leerresultaten</td>
+<td style="text-align: left;">Vervolgstap 5.</td>
+<td style="text-align: left;">Een formulering en een leerlijn per jaar.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Conclusie.</strong> De visie dekt de vaardigheden en de ethiek van het AI-GO-raamwerk al goed. Deze pagina vult twee dingen aan: <strong>kennis van hoe AI werkt</strong>, waar TW juist sterk in kan zijn, en <strong>houding</strong>. De visie zelf hoeft daarvoor niet te veranderen; het hoort bij de uitwerking van vervolgstap 5.</p>
+</section>
+<section id="praat-mee" class="level1 unnumbered">
+<h1 class="unnumbered">Praat mee</h1>
+<p>Welke indicatoren vind jij het belangrijkst voor een toegepast wiskundige? Is de leerlijn haalbaar, en mist er iets? Reageer via <a href="./meedoen.html">Meedoen en discussie</a>.</p>
+</section>
+<section id="bronnen" class="level1 unnumbered">
+<h1 class="unnumbered">Bronnen</h1>
+<div class="hangindent">
+<p>NHL Stenden Hogeschool (2026, 20 oktober). <em>AI in Design Based Education: Addendum bij het OO&amp;I-beleid.</em> Dienst Onderwijs, Onderzoek &amp; Internationalisering.</p>
+<p>Renkema, M., Van den Boom-Muilenburg, E., Friso-van den Bos, I., Theelen, H., Wopereis, I., &amp; Schildkamp, K. (2025). <em>AI-GO! Een raamwerk voor AI-geletterdheid in het onderwijs (AI-GO Raamwerk).</em> Utrecht: Npuls AI- en Datageletterdheid. <a href="https://npuls.nl/kennisbank/ai-go-een-raamwerk-voor-ai-geletterdheid-in-het-onderwijs" class="uri">https://npuls.nl/kennisbank/ai-go-een-raamwerk-voor-ai-geletterdheid-in-het-onderwijs</a></p>
+<p>Verordening (EU) 2024/1689 (AI-verordening), artikel 4, zoals gewijzigd in 2026.</p>
+</div>
+<div class="callout callout-style-simple callout-note">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Licentie.</strong> Hoofdstuk 1, 3 en 5 bevatten een samenvatting en bewerking van het AI-GO Raamwerk van Renkema et al.&nbsp;(2025), Npuls, gepubliceerd onder <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl">Creative Commons Naamsvermelding-GelijkDelen 4.0 (CC BY-SA 4.0)</a>. Deze bewerking valt onder dezelfde licentie. De koppeling aan Toegepaste Wiskunde en het voorstel zijn van de auteur van deze pagina.</p>
+</div>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// Taalknop: link naar dezelfde pagina in de andere taal (zelfde bestandsnaam in / en /en/)
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('nav a.nav-link').forEach(function (a) {
+    var t = (a.textContent || '').trim();
+    if (t === 'English') { a.setAttribute('href', 'en/' + page); }
+    if (t === 'Nederlands') { a.setAttribute('href', '../' + page); }
+  });
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Concept – voorstel ter bespreking, nog niet vastgesteld. Initiatief van docenten Toegepaste Wiskunde; geen officieel standpunt van de hogeschool.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
