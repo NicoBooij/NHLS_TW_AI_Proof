@@ -1,0 +1,87 @@
+---
+title: "AI strengthens thinking – let's make it happen together"
+subtitle: "An open proposal from the Applied Mathematics programme, to read, discuss and improve"
+toc: false
+---
+
+::: hero
+[Draft · proposal for discussion]{.status}
+
+AI tools produce a worked solution, a piece of code or an entire report in seconds. Students use them, lecturers use them, industry uses them. So the question is not *whether* AI is part of our education, but **how we make sure students learn to think better with it, not less.**
+
+On this site we share the AI vision of the bachelor programme Applied Mathematics (Toegepaste Wiskunde, TW) and invite everyone to read along and think along.
+:::
+
+## Why this site?
+
+Since late 2022, AI in education has gone from curiosity to everyday tool at breakneck speed. Policies, procedures and official websites struggle to keep up. Meanwhile lecturers stand in front of a class every week and have to make choices: what is allowed with AI here, what must a student be able to do on their own, and how can you tell?
+
+Within the Applied Mathematics programme we have written those choices down in a **vision on AI in education**. It grew over a year, from a first draft in January 2026 to the current version 0.5 (December 2026), with comments from colleagues, advice from the university's information security office and a check against the European AI Act.
+
+A vision only comes to life when people read it, discuss it and put it to work. We did not want to wait until it appears on a website through official channels. So here it is: **open, readable on any device, and with room to respond.**
+
+## What do we stand for?
+
+::: kader
+**Vision.** We use AI deliberately to strengthen students' critical thinking and to speed up learning. We do not hand over to AI the thinking steps a student needs to learn.
+
+**Attitude.** Where possible we are transparent about AI use, students and lecturers alike; beyond that, we trust each other. No hunting for fraud, but good assessment design.
+:::
+
+Three principles carry the vision:
+
+1. **AI strengthens thinking, but does not take it over.** AI may explain, give feedback and check; the thinking step the student needs to learn, the student does.
+2. **The student owns the work.** With or without AI, the student can explain and defend every step.
+3. **The learning process counts, not just the end product.** Progress is made visible and discussed regularly.
+
+## What does "AI-proof" mean?
+
+For us, AI-proof does **not** mean keeping AI out, nor that anything goes with AI. It means that an Applied Mathematics degree keeps its meaning: the graduate can reason, model and decide independently, *and* can use AI critically and responsibly. You don't achieve that with a ban or with detection software, but with:
+
+- clear choices about which thinking skills we **protect** and which we **strengthen** with AI;
+- a **four-step model** for students: think first, then spar purposefully with AI, then check and understand, then share and account for your work;
+- **two-track assessment**: without AI under supervision for the core of the discipline, and *with* AI where industry uses it too;
+- **responsible use**: privacy, copyright, equal opportunities, sustainability, and always a human who decides (*human in the loop*).
+
+## A beginning, not an end
+
+The vision is a **proposal**. It has not been adopted and it is not finished. That is exactly why we share it. We believe a programme only becomes AI-proof if the conversation about it is broad: lecturers, students, industry and colleagues from other programmes and institutions. Everyone faces the same questions; let's share the answers.
+
+We hope this site becomes a place where that conversation gets going:
+
+::: kaarten
+::: kaart
+### Read
+The full [AI vision (version 0.5)](visie.qmd): vision and mission, principles, thinking skills, the four-step model, privacy and ethics, assessment, and how it fits policy and law.
+:::
+
+::: kaart
+### Dig deeper
+[The EU AI Act in education](ai-verordening.qmd): what does the law really say, and what not? [The vision checked against the AI Act](toets-ai-verordening.qmd). And the Npuls AI fan translated to our programme, [for lecturers](waaier-docenten.qmd) and [for students](waaier-studenten.qmd).
+:::
+
+::: kaart
+### Respond
+What do you find strong, what is missing, where do you disagree? The page [Join the discussion](meedoen.qmd) explains how to respond, with a few questions to get started.
+:::
+
+::: kaart
+### Share
+Do you use a good approach, assignment form or assessment method that works in the age of AI? Share it, so others can learn from it.
+:::
+:::
+
+## What's next?
+
+This site grows with the conversation. We are thinking of:
+
+- examples of assignments and assignment forms with a clear AI level (category of the AI fan);
+- experiences of students and lecturers with the four-step model;
+- new versions of the vision, incorporating the responses.
+
+::: {.callout-note appearance="simple"}
+## About this translation
+This is an English translation of the Dutch original. Where the translation and the Dutch text differ, the Dutch text prevails. Dutch legal and institutional terms are explained where they first appear (for example *OER*, the Education and Examination Regulations).
+:::
+
+*This site is an initiative of lecturers in the Applied Mathematics programme. Its content is a proposal for discussion and not an official position of the programme or the university.*

@@ -1,0 +1,45 @@
+---
+title: "Join the discussion"
+subtitle: "A vision gets better when more people think along"
+---
+
+## How can you respond?
+
+This site lives on GitHub. You can respond there in two ways; all you need is a (free) GitHub account. Responses in English are very welcome.
+
+::: kaarten
+::: kaart
+### Discussion
+For opinions, questions, experiences and ideas: start with the [welcome discussion](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions/1), or open your own topic in [Discussions](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions).
+:::
+
+::: kaart
+### Concrete proposal
+Spotted an error, an unclear sentence or a concrete improvement to the text? Open an [Issue](https://github.com/NicoBooij/NHLS_TW_AI_Proof/issues) and mention the section (for example "5.2").
+:::
+:::
+
+No GitHub account? Just talk to a lecturer of the Applied Mathematics programme. Every response counts.
+
+## Questions to get started
+
+Not sure where to begin? Pick one of these questions.
+
+1. **Protect or strengthen?** Which thinking skills must a student in your course master on their own, without AI? And where may AI help? ([chapter 4](visie.qmd#thinking-skills-what-do-we-protect-what-do-we-strengthen))
+2. **Making the learning process visible.** How can you tell a student understands the work themselves, without a lot of extra marking? ([section 5.2](visie.qmd#how-do-we-make-it-concrete))
+3. **Trust instead of control.** Is "transparent where possible, trust beyond that" enough? What do you do if you doubt a student's own contribution? ([section 2.3](visie.qmd#what-the-vision-is-not))
+4. **Equal opportunities.** A paid AI subscription gives an advantage. How do you design assignments that work just as well with free tools? ([section 6.3](visie.qmd#ethical-questions))
+5. **The lecturer as role model.** How do you use AI as a lecturer, and do you tell your students? ([section 7.5](visie.qmd#how-lecturers-use-ai-themselves))
+6. **Industry.** What does industry expect from a graduate who works with AI? What must they really be able to do themselves?
+7. **Students speak.** Does the four-step model help you learn, or does it feel like an extra obligation? ([section 5.1](visie.qmd#the-four-steps))
+
+## Ground rules
+
+- **Respectful and to the point.** We discuss ideas, not people.
+- **No personal data.** Do not name students or colleagues, and do not post student work, grades or confidential company data.
+- **Experiences are welcome.** A concrete example from class often says more than a general opinion.
+- **Criticism is welcome.** Disagree with something? That is exactly when we want to hear from you, preferably with an alternative.
+
+## What happens to the responses?
+
+We read and collect all responses. In a next version of the vision we incorporate what makes it stronger, and we show in an overview what we did with the responses, as we did with earlier versions.

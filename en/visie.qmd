@@ -1,0 +1,480 @@
+---
+title: "Vision on AI in education"
+subtitle: "Applied Mathematics programme – AI strengthens critical thinking, but does not take it over"
+author: "Nico Booij, lecturer in Applied Mathematics"
+date: 2026-12-14
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-warning appearance="simple"}
+## Status: proposal for discussion
+This is version 0.5 (14 December 2026) of a **proposal** for the vision of the Applied Mathematics programme (Academy of Technology & Design). The vision has not yet been adopted. Responses are welcome: see [Join the discussion](meedoen.qmd). This is a translation of the [Dutch original](../visie.html); where they differ, the Dutch text prevails.
+:::
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Version history
+
+| Version | Date | Change |
+|:-----|:-------|:--------------------------|
+| 0.1 | 30-01-2026 | First draft: vision and mission, overview of thinking skills, step-by-step plans for beginners and advanced students. |
+| 0.2 | 22-10-2026 | Rewritten vision: strengthening thinking instead of outsourcing it, intellectual ownership, process before product, four-step model, consequences for assessment. |
+| 0.3 | 09-12-2026 | Comments from the programme coordinator processed: plainer language and a glossary, examples from different educational contexts, new chapter on responsible AI use (privacy, data, ethics). Alignment with the AI addendum to the university's education policy added. |
+| 0.4 | 10-12-2026 | Checked against the AI Act (appendix C) and advice from the university's information security office processed: sovereignty, high risk in assessment and feedback, no emotion recognition, AI only to prepare marking with the score set by the examiner, AI literacy, transparency under Art. 50. |
+| 0.5 | 14-12-2026 | Conversation with a colleague processed: critical thinking defined, sources added, no fraud hunting ("transparent where possible, trust beyond that"), making concrete how we work and what we expect from students, AI use by lecturers (*human in the loop*) and support for students, AI overproduction, equal opportunities with paid AI. The table of thinking skills moved to appendix D. |
+:::
+
+# Summary {.unnumbered}
+
+AI tools such as chatbots produce a worked solution, a piece of code or an entire report in a few seconds. That offers opportunities for learning, but also a big risk: a student can leave the thinking to the computer and learn nothing themselves. This already happens often, among students and lecturers alike. This vision describes how the Applied Mathematics programme deals with it.
+
+::: kader
+**Vision and mission in brief**
+
+Vision: we use AI deliberately to strengthen students' critical thinking and to speed up learning. We do not hand over to AI the thinking steps a student needs to learn.
+
+Mission: we teach students to use AI as a critical sparring partner in mathematical reasoning, modelling, programming and data analysis. The student remains full owner of their own work and shows the learning process step by step.
+
+Attitude: where possible we are transparent about AI use, students *and* lecturers; beyond that, we trust each other.
+:::
+
+**Three principles** (chapter 3):
+
+1. **AI strengthens thinking, but does not take it over.** AI may help with explanation, feedback and checking; the thinking step the student needs to learn, the student does.
+2. **The student owns the work.** With or without AI, the student can explain and defend every step, and checks what AI produces.
+3. **The learning process counts, not just the end product.** Progress is made visible and discussed regularly.
+
+**What does this mean in practice?**
+
+- **Critical thinking** is central: judging assumptions, reasoning and outcomes, including those of AI. We protect the thinking skills at the core of the discipline and strengthen others with AI (chapters 2 and 4).
+- Students work with a **four-step model**: think first, then spar purposefully with AI, then check and understand, and finally share and account for the work. Chapter 5 shows how we make this concrete in every module and every assignment.
+- **No fraud hunting.** AI detectors don't work and almost everyone uses AI. The question is not *whether* a student used AI, but whether the student owns the work (chapters 2 and 7).
+- **Responsible use** comes first: personal data and confidential company data never go into tools the university has rejected, and are anonymised first where possible; respect for copyright, attention to bias, equal opportunities and sustainability. AI never makes a decision about students: there is always a human overseeing it (*human in the loop*), and the lecturer is ultimately responsible (chapter 6). We follow the law and university policy, without adding rules of our own. The vision has been checked against the European AI Act (appendix C).
+- In **assessment** we combine supervised tests without AI with assignments where AI is allowed, and we look more at the process: intermediate products, conversations and oral explanations. What we expect from students is set out in the Education and Examination Regulations (*OER*) and the course guide of each module and in every assignment form (chapter 7).
+- **Lecturers** use AI themselves like a new colleague: handy, but everything is checked. They are open about it, as an example to students, and they support students in every course in using AI well (chapter 7).
+- The vision aligns with the **AI addendum to the university's education policy** (NHL Stenden, 2026) and with the expectations of the NVAO, the Dutch-Flemish accreditation organisation (chapter 8).
+
+Difficult terms are explained in the glossary (appendix A).
+
+# Introduction
+
+## Background
+
+Artificial intelligence (AI), and especially generative AI that produces text, code and calculations, has quickly become part of the daily lives of students and of the professional field. For a programme centred on reasoning, modelling, calculating and programming, that is a major change. Many of the tasks our students practise can be carried out by an AI tool in seconds, convincingly and increasingly also correctly. How well depends strongly on the AI tool used.
+
+In the addendum *AI in Design Based Education* (20-10-2026), NHL Stenden asks every programme to recalibrate its vision on learning, assessment and education and to integrate AI thoughtfully into the curriculum (NHL Stenden, 2026, pp. 3–4 and 7–10). The NVAO also expects programmes to "make conscious and proportionate choices in dealing with GenAI" and takes those choices into account in accreditation (NHL Stenden, 2026, pp. 4–5). With the Applied Mathematics accreditation in 2027 in view, a worked-out vision is also necessary.
+
+## Purpose and status of this document
+
+This document is a **proposal** for the vision of the Applied Mathematics programme on the use of AI in education. It grew out of everyday teaching practice in mathematics, statistics and programming (R and Python) and has been discussed with the coordinator and with colleagues. The proposal is intended as a starting point for the discussion in the programme team; it has not yet been adopted. Chapter 9 describes the proposed next steps.
+
+## Audience
+
+The document is written for lecturers and students of the programme, and for the programme committee, the examination board, management and partners in the professional field. It is deliberately written in plain language, so that readers without a background in educational science or AI can follow it.
+
+## Reading guide
+
+- Chapter 2 gives the vision and mission, explained in plain words, and what we mean by critical thinking.
+- Chapter 3 describes the three principles and one point of attention: AI overproduction.
+- Chapter 4 shows which thinking skills we protect and which we strengthen with AI.
+- Chapter 5 describes the four-step model and how we make it concrete in modules and assignments.
+- Chapter 6 is about responsible AI use: privacy, data protection, data ownership and ethics.
+- Chapter 7 describes the consequences for teaching and assessment, the role of the lecturer, AI use by lecturers and support for students.
+- Chapter 8 shows how the vision aligns with NHL Stenden policy; chapter 9 gives the next steps.
+- Appendix A contains a glossary, appendix B a guide for students, appendix C the check against the AI Act and appendix D an extended table of thinking skills.
+
+# Vision and mission
+
+## Vision
+
+::: kader
+**Vision**
+
+We use AI deliberately to strengthen students' critical thinking and to speed up learning. We do not hand over to AI the thinking steps a student needs to learn.
+:::
+
+**In plain words:** for us, AI is a tool for learning to think better, not a machine that replaces the student's thinking. AI may explain, give feedback, show alternatives and help find errors. But the understanding, choosing and reasoning are done by the student, because that is exactly what an applied mathematician must be able to do in the professional field.
+
+**What do we mean by critical thinking?** Critical thinking is reasonable, reflective thinking focused on deciding what to believe or do (Ennis, 2011). For an applied mathematician this means:
+
+- recognising assumptions and checking whether they hold;
+- checking a line of reasoning, derivation or calculation step by step;
+- judging whether an outcome is plausible, for example with an estimate or an edge case;
+- deliberately choosing which method or model fits a question, and being able to justify that choice.
+
+Precisely this ability is needed to judge the output of AI. That is why the addendum names critical thinking as one of the thinking processes a programme can protect (NHL Stenden, 2026, pp. 8–9).
+
+**What do we mean by "the thinking steps a student needs to learn"?** That is the thinking that is the learning goal of an assignment: in an exercise on limits, determining the limit itself; in a statistics assignment, choosing the right test and interpreting the result; in a modelling assignment, translating the practical question into a model. Other work, such as looking up an error message or formatting a text, may be taken over by AI.
+
+## Mission
+
+::: kader
+**Mission**
+
+We teach students to use AI as a critical sparring partner in mathematical reasoning, modelling, programming and data analysis. The student remains full owner of their own work and shows the learning process step by step.
+:::
+
+**In plain words:** a sparring partner is someone you exchange ideas with and who keeps you sharp, but who does not do the work for you. At the same time we know: AI *can* do the work, and often does. That is precisely why how you use AI is a deliberate choice. Students learn to use AI this way: as a conversation partner that answers questions and asks questions back, and whose output they check critically themselves. They regularly show how their work comes about, so that lecturers and fellow students can look along and think along.
+
+## What the vision is not
+
+- **Not a ban.** We do not ban AI where the professional field uses it; students should learn to work with it well.
+- **Not a free pass.** The intention is not that AI does the work and the student copies the answer without understanding it.
+- **Not a fraud hunt.** We spend no time detecting AI use: AI detectors are unreliable and almost everyone uses AI. The question is not *whether* a student used AI, but whether the student owns the work: can the student explain and defend it? The addendum also says the solution lies not in more control and fraud detection, but in good assessment design (NHL Stenden, 2026, p. 9). Our starting point: **transparent where possible, and trust beyond that.**
+- **Not mathematics without effort.** Learning still takes effort; AI can make learning faster and richer, not unnecessary.
+- **Not a replacement for the lecturer.** The lecturer remains the expert, coach and assessor, and is ultimately responsible. AI can make mistakes; when in doubt, the student discusses it with the lecturer.
+
+# Three principles
+
+## AI strengthens thinking, but does not take it over
+
+The biggest risk of AI in education is not fraud, but **outsourcing thinking steps** (known in the literature as *cognitive offloading*; Risko & Gilbert, 2016). By this we mean that a student leaves a thinking step they should learn themselves to AI without thinking. The result looks good, but the student did not come up with it and often does not understand it. This creates an illusion of understanding, while the student's own skills actually decline.
+
+Research shows this risk is real, especially in mathematics. In a field experiment with nearly a thousand high-school students, students with a standard chatbot did much better on the practice exercises, but on the test without AI they scored worse than students who had no chatbot. With a chatbot set up to give hints and explanations instead of answers, that disadvantage largely disappeared (Bastani et al., 2025). In a study of 666 participants, heavy AI use was also associated with less critical thinking, through the outsourcing of thinking steps (Gerlich, 2025).
+
+Not all outsourcing is bad. A calculator or a statistics package also takes over work, leaving the student time for the real thinking. The NHL Stenden addendum also notes this: those who let AI support simple tasks have more room for critical and creative thinking (NHL Stenden, 2026, pp. 20–21). It goes wrong when the student outsources precisely the thinking step that is the goal of the assignment.
+
+Used well, AI does the opposite and strengthens learning:
+
+- **Faster feedback:** the student gets an immediate response to a line of reasoning, a calculation or a piece of code, and does not have to wait until the next class.
+- **More depth:** the student can quickly compare different solution methods side by side.
+- **Better thinking about one's own thinking:** by asking AI to justify a solution step by step, and checking for themselves whether that reasoning holds, the student learns to monitor their own thinking process (*metacognition*).
+
+## The student owns the work
+
+For all assignments, code and analyses one clear agreement applies: **the student owns one hundred percent of the end product**. It does not matter whether a line of code, a formula or a piece of text was produced with or without AI. This means:
+
+- **Being able to explain.** If a student cannot explain why a model was chosen, what a piece of code does or which assumptions underlie a calculation, the student does not (yet) master the material.
+- **Checking critically.** AI can make mistakes that sound very convincing; this is called *hallucinating*. Not every error can be found by a student, but the student is aware of this risk and does not accept an outcome without checking.
+- **Being open about use.** The student states which AI tool was used, for what, and how the outcome was checked (see 5.2 and chapter 6).
+
+## The learning process counts, not just the end product
+
+With today's AI tools, a student can do nothing for weeks and have an acceptable-looking report produced the night before the deadline. As lecturers we therefore cannot and will not assess only the final report. The focus shifts from the **end product** to the **learning process**:
+
+1. **Regularly visible work.** No big deliveries out of nowhere, but progress built up step by step and shown regularly: code, data explorations, mathematical derivations. The work is improved in repeated rounds (*iterative* work).
+2. **Sharing experiences in the group.** Students discuss not only *what* they did, but also *how*: what did they let AI do, what did they do themselves, and how did they check it? Which question to AI brought clarity? How did fellow students approach a similar problem?
+3. **Feedback during learning.** The conversation in class, the working sessions and the oral explanations give the best picture of what a student can do. These *formative* moments do not count towards the grade, but help the student move forward.
+
+## A point of attention: AI overproduction
+
+AI makes it very easy to produce a lot: long reports, extra exercises, extensive feedback, entire readers. This happens a lot in practice, among students *and* lecturers. But more text is not more learning. The reader, whether a lecturer, a student or a client, has limited time, and a long AI text can hide the absence of one's own thinking. That is why we choose **quality over quantity**:
+
+- Assignments ask for the essence: a maximum length, a short conclusion, a one-page advice.
+- Students learn to cut AI output down to what really matters.
+- Lecturers who use AI to make teaching materials or feedback consciously choose what students really need.
+
+# Thinking skills: what do we protect, what do we strengthen?
+
+Thinking skills (also called *cognitive skills*) are the skills we use to process information, solve problems, make decisions and learn. The addendum explicitly asks every programme: which thinking processes do we want to **protect**, and which can actually be **strengthened** with AI (NHL Stenden, 2026, pp. 8–9)? This chapter gives our answer for Applied Mathematics. That answer is not without consequences: what we protect, we assess without AI under supervision (track 1, section 7.1); what we strengthen, we practise and assess *with* AI (track 2).
+
+::: kader
+**Protect: the student must be able to do this, also without AI**
+
+- **Logical reasoning:** building up a derivation or calculation and checking it step by step.
+- **Critical thinking:** judging assumptions and outcomes, including those of AI (see 2.1).
+- **Modelling:** translating a practical question into a mathematical or statistical model.
+- **Deciding:** choosing a method or model and justifying that choice.
+- **Reflecting:** knowing what you do and do not understand (*metacognition*).
+
+**Strengthen: here AI may help**
+
+- **Processing information:** having difficult theory explained in a different way.
+- **Solving problems:** quickly exploring and comparing different approaches.
+- **Creative thinking:** having other angles and applications suggested.
+- **Programming:** understanding error messages, improving code, looking up documentation.
+- **Processing feedback:** getting immediate feedback on one's own reasoning, code or text.
+:::
+
+The classification is based on the thinking processes named in the addendum (analytical, creative and critical thinking, reflection, professional conduct and processing feedback; NHL Stenden, 2026, p. 9) and on the first version of this vision. For each module, the lecturer decides which of these skills are central (see 5.2). Appendix D gives a more extensive explanation per thinking skill: what it is, how AI can help and what the pitfall is with passive use.
+
+# Working with AI: the four-step model
+
+## The four steps
+
+To put the principles into practice, students work in four steps. The model is simple enough for a first-year student and remains useful up to graduation.
+
+| Step | What does the student do? | Question to ask yourself |
+|:--------|:----------------------|:----------|
+| **1. Think first** | Before asking AI anything, the student puts the problem on paper: what is given, what is asked, which quantities and constraints are there, what outcome do I expect? | What do I already know, and where exactly am I stuck? |
+| **2. Spar purposefully** | The student uses AI to clarify concepts, find errors in code or test assumptions. The student asks for explanation, not for a ready-made solution. | Am I learning from this, or am I letting it do the work? |
+| **3. Check and understand** | The student goes through every step and knows exactly what each line of code or each calculation step does. The student tests edge cases and compares with the course material. | Could I now explain this without AI? |
+| **4. Share and account** | The student regularly shares findings with fellow students and the lecturer: what did the student let AI do, what did the student do themselves, and how was it checked? | Can I show how I arrived at this result? |
+
+**Example of a good question to AI.** A first-year student who still finds limits difficult does not ask "what is the answer?", but: "I'm a first-year student and don't understand how to determine the limit of (3x² + 2)/(x² − 1) as x goes to infinity. Can you explain the approach step by step, without giving the answer?" The student then works a similar exercise on their own and checks it with the rules from the course material.
+
+**Where does the model come from?** The four-step model was developed within the programme, from its own teaching practice (version 0.1 of this vision, January 2026). It is not an externally validated model. It does fit research: AI helps learning when it gives explanations and hints instead of answers, and harms learning when used as a crutch (Bastani et al., 2025). The addendum also calls for a conscious balance between tasks with and without AI (NHL Stenden, 2026, p. 21). We evaluate the model together with students and adjust it where needed (chapter 9).
+
+Appendix B contains a more extensive guide for students, for beginners and for advanced students.
+
+## How do we make it concrete?
+
+A vision only works if it is clear what happens in each module and each assignment. The table shows how we put the thinking skills (chapter 4), the four-step model and the agreements (6.4) into practice, and how we can see that it works. The principle: transparent where possible, and trust beyond that. It is about making learning visible, not about checking whether someone used AI.
+
+| Element | How we do it | How we see that it works |
+|:-----------|:----------------------|:-----------------|
+| **Thinking skills** (chapter 4) | For each module, the OER and the course guide state which thinking skills the student must master independently. | Assessment without AI under supervision (track 1) and oral explanation. |
+| **Four-step model** | Every assignment form states the AI level (AIAS) and which steps must be visible, for example an own first attempt (step 1) and a short account (step 4). | The own attempt and the account are discussed in class; in case of doubt a short conversation follows. |
+| **Agreements** (6.4) | In the first class of each module, the lecturer discusses the AI level and the agreements. | Students can explain what is allowed with AI in the course. |
+| **Accounting for AI use** | For every assignment with AI, the student answers three questions: *which tool, for what? what did I do myself? how did I check it?* | The answers are short and are discussed, not penalised. |
+
+**Beyond mathematics too.** The pattern is the same in every course: **think first, then spar, then check, then share**. For any course, including project work, writing assignments, internships and graduation, a lecturer can ask the same three questions: what thinking must the student learn in this course? Where may AI help? And how can I see that the student masters it? The answers go into the course guide or, for internships and graduation, into the graduation manual; the NVAO asks for this too (NHL Stenden, 2026, p. 5).
+
+# Responsible AI use: privacy, data and ethics
+
+Using AI well is not only about learning. It is also about protecting people and data, about fairness, and about what we do and do not want to leave to technology. This matters in education, but certainly also in the professional field: applied mathematicians often work with sensitive data, and their models influence decisions about people. Responsible AI use is therefore both a **condition** in our teaching and a **learning goal** for our students.
+
+NHL Stenden works from three principles – human-centred, sustainable and design based – and the public values of humanity, justice and autonomy (NHL Stenden, 2026, pp. 7–8). In addition, the law applies (the European AI Act and the GDPR) as well as the university's AI Compliance Policy (AI Compliance Team, 2025). This chapter translates that to our programme.
+
+## Privacy and data protection
+
+- **Personal data: anonymise first, never in rejected tools.** Names, student numbers, grades, photos and other data that identify someone are not entered into tools the university has rejected. There is no list of approved tools (yet); where possible we therefore make data unidentifiable first. This follows from the GDPR and the NHL Stenden AI Compliance Policy, and applies to students *and* lecturers.
+- **Anonymise data.** When students work with real data (for example from healthcare or insurance), this is done only with anonymised data and with the owner's permission.
+- **Be aware of storage.** What you enter into an AI tool may be stored by the provider and sometimes used to further train the model. So assume that entered data is no longer entirely yours.
+- **Mind where data ends up (sovereignty).** Many AI tools come from American companies. They fall under American law, which allows government agencies to compel access to data, even if the servers are in Europe. We therefore anonymise personal and confidential data first, and never enter it into tools the university has rejected (GDPR).
+
+## Ownership of data and work
+
+- **Company data remains the client's.** Confidential information from a client or internship company does not go into an AI tool without permission. Confidentiality agreements apply to AI as well.
+- **Respect copyright.** Protected material (books, articles, other people's teaching materials) is not entered without permission (NHL Stenden, 2026, p. 27).
+- **The student's work belongs to the student.** AI never assesses student work independently. A lecturer may use AI to prepare marking or to check their own assessment, always with anonymised work. The examiner checks every outcome and sets the score and the grade themselves. A score is therefore always the lecturer's own judgement, which they can also explain without AI. There is no legal obligation to inform students about this in advance: the GDPR does not apply to anonymised work, and the information duty of the AI Act (Art. 26) applies only to high-risk systems, such as a tool that assesses independently (6.3). Still, as a programme we are open about it: lecturers tell students how they use AI in marking (see 7.5).
+- **Responsible for the outcome.** Whoever uses AI output remains responsible for its correctness and checks sources, because AI can also invent non-existent sources.
+
+## Ethical questions
+
+- **Bias.** AI learns from existing data, and that data can be one-sided. As a result, outcomes can be unfair to certain groups. For applied mathematicians this is also subject matter: recognising bias in data and models is part of the discipline.
+- **Transparency.** In assignments and tests, students account for their AI use: which tool, for what, and how the outcome was checked. That is part of assessment, because the lecturer must be able to see what the student can do (chapter 7). For the programme and lecturers, the transparency rules of the AI Act (Art. 50) apply: a chatbot offered by the programme makes clear that it is AI, and images, audio or video that realistically resemble existing persons (a *deepfake*) are labelled as artificial. Teaching materials a lecturer makes with AI and checks themselves, such as readers, exercises, worked solutions and presentations, do not fall under this; there is no legal disclosure duty for them. The lecturer remains responsible for the content. Still, lecturers are open about it: those who ask transparency of students set the right example (7.5).
+- **Equal opportunities.** Assignments must be feasible for all students. Not every student has a paid AI subscription (about €20 a month); those who do can work with stronger models and may gain an advantage. Assignments must therefore also be feasible with free AI tools or with tools the university provides. Lecturers take equal opportunities into account, as NHL Stenden policy asks (NHL Stenden, 2026, p. 16).
+- **Sustainability.** AI use costs energy. We use AI where it really adds something, not for everything (NHL Stenden, 2026, p. 27). To put it in perspective: a short question to a chatbot is estimated to use 0.2 to 0.3 watt-hours (Google, 2025). Streaming an hour of video uses about 80 watt-hours (IEA, 2020). One hour of Netflix therefore equals a few hundred short questions. Long tasks, such as having an entire report or code written, do use more.
+- **The human decides.** AI never makes a decision about a student, such as a grade, an admission or a study progress decision. There is always a human who looks along and can intervene (*human in the loop*), and the lecturer is ultimately responsible. Under the AI Act, AI systems that evaluate learning outcomes are high-risk (Annex III, point 3; NHL Stenden, 2026, p. 24), even if they only give feedback to steer the learning process. That is why we distinguish:
+    - A student who asks an AI tool for feedback on their own initiative uses AI as a learning aid; the agreements in 6.4 apply.
+    - If a lecturer uses AI to prepare or check marking, the conditions in 6.2 apply: anonymised work, and the examiner sets the score.
+    - If the programme wants to deploy an AI tool that independently assesses student work or gives feedback, this happens only after review by the AI Compliance Team, with human oversight by the lecturer and with clear information to students.
+- **No emotion recognition; AI proctoring only under conditions.** AI systems that recognise students' emotions are prohibited in education (AI Act, Art. 5). AI systems that detect fraud during tests, such as online proctoring, are high-risk. They may only be used if all requirements of the AI Act are met (from 2 December 2027). AI detectors, which claim to indicate whether a text was written with AI, are unreliable; a result is not in itself proof of fraud, and we do not use them to track down students (2.3). When in doubt about a student's own contribution, we have a conversation with the student (chapter 7).
+- **Own thinking capacity and freedom of choice.** Students learn to use AI in such a way that their own ability to think independently and critically does not decline (see chapter 3).
+
+## Agreements in brief
+
+::: kader
+**Seven agreements for students and lecturers** (based on Annex I of the addendum)
+
+1. You remain responsible for what you enter and for the quality of what you use.
+2. In assignments and tests you state which AI tool you used, for what, and how you checked the outcome.
+3. You do not enter personal data, confidential company data or non-anonymised research data into tools the university has rejected; where possible, you anonymise first.
+4. You do not enter copyright-protected material without permission.
+5. You consciously choose which tasks you leave to AI and which not.
+6. You use AI only where it adds something, also with a view to sustainability.
+7. AI never makes a decision about a student; the lecturer always oversees and is ultimately responsible.
+
+*These agreements apply from the adoption of this vision by the management team (date: to be filled in).*
+:::
+
+# Consequences for teaching and assessment
+
+## Two tracks: assessment with and without AI
+
+We follow the **two-track approach** from the addendum (NHL Stenden, 2026, pp. 15–16; Liu & Bridgeman, 2023):
+
+- **Track 1 – without AI, supervised.** For basic mathematical knowledge and the thinking skills we protect (chapter 4), for example a written exam.
+- **Track 2 – with AI.** For assignments where the professional field also uses AI, such as projects and practicals. Here we give clear instructions on what is allowed, ask for openness about use, and keep sight of the process.
+
+## More kinds of evidence of learning
+
+A report written at home, without insight into the process, says little about what a student can do. The addendum speaks of *proxies*: indirect evidence of learning, in four kinds (NHL Stenden, 2026, pp. 14–18). We use a mix of them:
+
+| Kind | Examples in our programme |
+|:-----|:-----------------------------------|
+| **Product** | Exam, report, model, program code, advice to a client. |
+| **Performance** | Oral explanation, code review, presentation, defence, demonstration. |
+| **Process** | Regular intermediate versions, logbook, derivations, account of AI use, peer feedback. |
+| **Practice** | Internship, working on a real question from a client. |
+
+## Clear instructions with every assignment
+
+- **What we expect from students is on paper**: in the OER and the course guide of each module, and in every assignment form. It states what is allowed with AI, which thinking steps the student does themselves and how the student accounts for AI use (5.2).
+- For the AI level we use the five levels of the *AI Assessment Scale* (AIAS), from "no AI" to "AI fully integrated" (NHL Stenden, 2026, p. 18).
+- The student **accounts** briefly for AI use, with the three questions from 5.2.
+- The lecturer **discusses** the instructions in class, so students know what is expected (NHL Stenden, 2026, p. 18).
+- In case of doubt about the student's own contribution, a **short conversation** follows in which the student shows they understand the work. This is not a fraud investigation: the question is whether the student owns the work.
+
+## The role of the lecturer
+
+- The lecturer is a **coach**: discusses with students how they use AI and what that does to their learning.
+- The lecturer is an **examiner**: chooses the track and kinds of evidence for each test, and decides personally, based on multiple pieces of evidence.
+- Lecturers **calibrate** with colleagues on borderline cases in assessment.
+- Lecturers **develop themselves**: AI literacy and assessment competence in the age of AI are a joint task of the team and the university (NHL Stenden, 2026, pp. 18–19 and 23–24). This is also a legal duty: the university must take measures to support the AI literacy of staff who work with AI (AI Act, Art. 4).
+
+## How lecturers use AI themselves
+
+Lecturers also use AI, for example to make teaching materials and practice exercises, check worked solutions, prepare marking or calibrate their own assessment. The same applies to them as to students:
+
+- **AI as a new colleague.** Treat AI like a new colleague: fast and often good, but you check the work before using it. The lecturer oversees (*human in the loop*) and is ultimately responsible for everything that reaches students, from an exercise to a grade.
+- **Transparent as an example.** Lecturers tell students how they use AI: in making teaching materials, in feedback and in preparing marking. This is not a legal duty (6.2 and 6.3), but our attitude: those who ask openness of students set the right example.
+- **No more than necessary.** For lecturers too: quality over quantity (3.4).
+
+## How we support students
+
+Students do not learn good AI use by themselves. The addendum therefore explicitly names targeted guidance on responsible AI use as a task of the programme (NHL Stenden, 2026, p. 21). We support students as follows:
+
+- **In every course.** In the first class, the lecturer discusses what is allowed with AI and shows how AI works well in that course, for example how to ask a good question about an R error message or a limit (5.1). Because what good AI use is differs per course.
+- **Demonstrating.** Lecturers show in class how they work with AI themselves, including checking the outcome.
+- **Building up through the programme.** In the first year the emphasis is on doing it yourself first and asking targeted questions; later on AI as a sparring partner in modelling, projects and graduation (appendix B).
+- **Learning together.** Students share in the group what works and what does not (3.3).
+- **Equal access.** Assignments can be done with free AI tools or with tools the university provides (6.3).
+
+# Alignment with NHL Stenden policy
+
+The table shows how this vision aligns with the addendum *AI in Design Based Education* (NHL Stenden, 2026) and with the expectations of the NVAO as described in the addendum. Page numbers refer to the addendum.
+
+| Policy or framework | Where in this vision |
+|:------------------|:--------------------|
+| Three principles: human-centred, sustainable, design based (pp. 7–8) | Chapters 2 and 3 (the human thinks and decides), 6.3 (sustainability), 9 (developing and evaluating together). |
+| Protect essential skills; which thinking processes to strengthen (pp. 8–9) | Chapter 4: what we protect and what we strengthen; 2.1: critical thinking. |
+| Knowledge and metacognition are needed to judge AI (pp. 9, 21) | Sections 3.1 and 3.2: being able to explain and check critically. |
+| AI literacy in the learning outcomes (pp. 9, 12–13) | Chapters 5, 6 and 9: working with AI as a learning goal; elaboration in learning outcomes as a next step. |
+| Assessment: not more control and fraud detection, but good assessment design (p. 9) | 2.3 (no fraud hunting) and chapter 7. |
+| Assessment: variety of evidence, two-track approach, AIAS (pp. 14–18) | Chapter 7. |
+| Public values and equal access (pp. 7, 16) | 6.3 and 7.6. |
+| Role of lecturers and their professional development (pp. 18–19) | 7.4 and 7.5. |
+| Targeted coaching on responsible AI use (p. 21) | 7.6. |
+| Guidelines for responsible AI use (Annex I, p. 27) | 6.4. |
+| AI Act (EU) 2024/1689: AI literacy, prohibited practices, high risk in education, transparency | Chapter 6 and 7.4; check in appendix C. |
+| NVAO, standards 1–4 (pp. 4–5) | Standard 1: this vision. Standard 2: chapters 5 and 7. Standard 3: chapter 7. Standard 4: section 5.2 (internship and graduation). |
+
+# Proposed next steps
+
+The addendum places direction with the management team and implementation with the whole team, in consultation with the programme committee; the examination board has its own role in assessment (NHL Stenden, 2026, p. 4). We therefore propose the following steps:
+
+1. **Discuss in the programme team** and sharpen the vision where needed.
+2. **Ask for advice** from the programme committee, and from the examination board on chapter 7.
+3. **Adoption** by the management team and inclusion in the programme's course document. From that moment the agreements in 6.4 apply.
+4. **Elaborate per module:** the OER and course guide of each module, and every assignment form, state which thinking skills the student masters independently, which AI level (AIAS) applies to which assignment, and how the process is made visible (5.2).
+5. **Include AI literacy in the intended learning outcomes**, as the addendum asks for the short term (NHL Stenden, 2026, p. 4).
+6. **Learn and evaluate together:** continuously collect experiences of lecturers, students and the professional field, discuss them in team meetings and adjust the vision when needed. That is how we work design based.
+
+# References {.unnumbered}
+
+::: {.hangindent}
+AI Assessment Scale (AIAS). <https://aiassessmentscale.com/>
+
+AI Compliance Team (2025, 16 December). *AI Compliance Beleid NHL Stenden: Governance, kaders en richtlijnen voor verantwoord gebruik van AI.* NHL Stenden University of Applied Sciences.
+
+Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>
+
+Elsworth, C., et al. (2025). *Measuring the environmental impact of delivering AI at Google scale.* Google (technical report, August 2025).
+
+Ennis, R. H. (2011). *The nature of critical thinking: An outline of critical thinking dispositions and abilities.* University of Illinois.
+
+Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. *Societies, 15*(1), 6. <https://doi.org/10.3390/soc15010006>
+
+IEA – Kamiya, G. (2020, 11 December). *The carbon footprint of streaming video: fact-checking the headlines.* International Energy Agency. <https://www.iea.org/commentaries/the-carbon-footprint-of-streaming-video-fact-checking-the-headlines>
+
+Liu, D., & Bridgeman, A. (2023). *What to do about assessments if we can't out-design or out-run AI?* Teaching\@Sydney. <https://educational-innovation.sydney.edu.au/teaching@sydney/what-to-do-about-assessments-if-we-cant-out-design-or-out-run-ai/>
+
+NHL Stenden University of Applied Sciences (2025). *Beleid Onderwijs, Onderzoek & Internationalisering 2025–2030.*
+
+NHL Stenden University of Applied Sciences (2026, 20 October). *AI in Design Based Education: Addendum bij het OO&I-beleid.* Dienst Onderwijs, Onderzoek & Internationalisering.
+
+Renkema, M., Van den Boom-Muilenburg, E., Friso-van den Bos, I., Theelen, H., Wopereis, I., & Schildkamp, K. (2025). *AI-GO! Een raamwerk voor AI-geletterdheid in het onderwijs.* Npuls. <https://npuls.nl/kennisbank/ai-go-een-raamwerk-voor-ai-geletterdheid-in-het-onderwijs>
+
+Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. *Trends in Cognitive Sciences, 20*(9), 676–688. <https://doi.org/10.1016/j.tics.2016.07.002>
+
+SURF & Kennisnet (2025). *WaardenWijzer voor digitalisering in onderwijs en onderzoek.* SURF.
+
+Regulation (EU) 2016/679 (General Data Protection Regulation, GDPR). *Official Journal of the European Union.*
+
+Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). *Official Journal of the European Union.*
+:::
+
+# Appendix A  Glossary {.unnumbered}
+
+| Term | Explanation |
+|:-----------|:------------------------------|
+| **AI (artificial intelligence)** | Technologies that enable computers to perform tasks that normally require human intelligence (NHL Stenden, 2026, p. 3). |
+| **Generative AI** | AI that creates new content, such as text, images and code. The outcome is based on probability and can differ each time (NHL Stenden, 2026, p. 3). |
+| **Language model (LLM)** | The type of generative AI behind chatbots: a model trained on large amounts of text that predicts text. |
+| **Prompt** | The question or instruction you give an AI tool. |
+| **AI literacy** | The knowledge, skills and attitude to use AI critically, responsibly and effectively. |
+| **AI overproduction** | Making more than needed because AI makes it so easy: long reports, extra material or extensive feedback that does not help the reader. |
+| **AIAS (AI Assessment Scale)** | A scale with five levels indicating how much AI use is allowed in an assignment or test. |
+| **GDPR** | General Data Protection Regulation: the European privacy law (in Dutch: AVG). |
+| **AI Act** | European law with rules for the development and use of AI, classified by risk (in Dutch: AI-verordening). |
+| **Deployer** | In the AI Act: the organisation that uses an AI system under its own authority in a professional capacity, such as the university. The *provider* is the company that makes the system. |
+| **High-risk system** | An AI system for which the AI Act sets strict requirements. In education: AI for admission, assessing learning outcomes, determining a student's level and proctoring tests. |
+| **Human in the loop** | There is always a human who looks along, checks and can intervene; AI does not decide on its own. |
+| **(Digital) sovereignty** | The extent to which an organisation retains control over its data and systems, including towards foreign companies and governments. |
+| **Bias** | A skew in data or in a model that can make outcomes unfair. |
+| **Thinking skills (cognitive skills)** | The skills with which we process information, solve problems, decide and learn, such as analysing and critical thinking. |
+| **Cognitive offloading** | Leaving a thinking step you need to learn to AI without thinking. It seems as if you understand something, while you cannot do it yourself. |
+| **Critical thinking** | Reasonable, reflective thinking focused on deciding what to believe or do: judging assumptions, reasoning and outcomes, including those of AI (Ennis, 2011). |
+| **Formative assessment** | Assessment during learning, to give feedback; does not count towards the grade. |
+| **Summative assessment** | Assessment at the end, on which a decision is based, for example a grade. |
+| **Hallucinating** | AI gives an answer that sounds convincing but is incorrect or invented, for example a non-existent source. |
+| **Intellectual ownership** | The student is fully responsible for their own work and can explain every step, even if AI was used. |
+| **Iterative work** | Working in repeated rounds: make, get feedback, improve, repeat. |
+| **Metacognition** | Thinking about your own thinking: knowing what you do and do not understand and adapting your learning process accordingly. |
+| **OER** | *Onderwijs- en examenregeling*: the Education and Examination Regulations of a programme. |
+| **Proxy (evidence of learning)** | Indirect evidence of what a student has learned, such as a product, a performance, the process or work in practice. |
+| **Chain-of-thought** | Having AI (or yourself) justify a solution step by step, so that each step can be checked. |
+| **Two-track approach** | Assessment in two tracks: without AI under supervision, and with AI with clear instructions and insight into the process. |
+| **Validity** | The extent to which a test really measures what it is supposed to measure. |
+
+# Appendix B  Guide for students {.unnumbered}
+
+This guide elaborates the four-step model from chapter 5. Start each study session with the question: *what do I want to understand better today?* End with: *what can I do now that I couldn't before?*
+
+## B.1  For beginners {.unnumbered}
+
+1. **Start with yourself.** Write the problem down in your own words. Note what you already know and where exactly you are stuck.
+2. **Ask a good question.** Say what you study, what your prior knowledge is and what you don't understand. Ask for explanation, not for the answer.
+3. **Choose the kind of help:** explanation of a concept, a step-by-step approach, or a similar example with different numbers.
+4. **Follow actively.** Stop at every step and check whether you understand it. Keep asking: "why is this step needed?"
+5. **Check and compare.** Then solve the problem yourself without AI, and compare with the explanation and the course material.
+6. **Reflect.** What do you understand better now? Which questions do you take to your lecturer?
+
+**Safety rules:** keep thinking and checking for yourself; work from simple to difficult; AI can make mistakes, so discuss doubts with your lecturer.
+
+## B.2  For advanced students {.unnumbered}
+
+- **From using to collaborating.** Don't just ask for solutions, ask for ways of thinking: "show your reasoning for this integral step by step."
+- **Look critically.** Ask for the underlying theorem, look for alternative approaches, and test the limits: "when does this method not work?"
+- **Devil's advocate.** Let AI attack your own solution and look for the weak spots in your reasoning.
+- **Find the errors.** Give your own worked solution and ask which errors it contains and why.
+- **Make connections.** Ask how a topic relates to other mathematics and to applications in engineering or healthcare.
+- **Your own practice material.** Have exercises made that target exactly your weak points.
+
+**Critical questions to ask yourself:** am I getting better at mathematical thinking, or only better at using AI? Can I now explain the material without AI? Do I solve similar problems faster and better? Tip: plan a study session without AI now and then to test what you really can do.
+
+# Appendix C  Check against the AI Act {.unnumbered}
+
+Version 0.3 was checked against the European AI Act (Regulation (EU) 2024/1689). This is not legal advice; the conclusions are submitted to the NHL Stenden AI Compliance Team. How the check was done and what it changed in the vision is described on the page [The vision checked against the AI Act](toets-ai-verordening.qmd). The section numbers in the table follow version 0.5.
+
+| Provision | What the law requires | How this vision handles it |
+|:-------------|:-------------------|:-------------------|
+| **Art. 4** AI literacy (since 2-2-2025; amended in 2026) | The university takes measures to support the AI literacy of staff who work with AI. | 7.4: named as a legal duty. |
+| **Art. 5** Prohibited practices (since 2-2-2025) | Emotion recognition in educational institutions is prohibited. | 6.3: no emotion recognition. |
+| **Annex III, point 3** High risk in education | Admission, evaluation of learning outcomes (also as feedback), determining the level, proctoring tests. | 6.3: the human decides; distinction between a student's own use and a tool deployed by the programme; AI proctoring only if all requirements are met; an AI detector is not in itself proof. |
+| **Art. 6(3)** Exception | Not high-risk if AI only performs a preparatory task or checks a human assessment, without replacing it. | 6.2: AI may only prepare or check marking, with anonymised work; the examiner checks every outcome and sets the score. |
+| **Art. 26, 27 and 86** Obligations for high risk | Human oversight, logs, informing, fundamental rights impact assessment, right to explanation. | 6.3: an own AI assessment tool only after review by the AI Compliance Team. |
+| **Art. 50** Transparency | A chatbot discloses that it is AI; deepfakes and AI text informing the public on matters of public interest are labelled as artificial. | 6.3: follows Art. 50. Teaching materials the lecturer makes with AI and checks are not covered; lecturers are open about it nonetheless (7.5). |
+| **GDPR, Art. 22** | No decision based solely on automated processing. | 6.3 and agreement 7. |
+| **Sovereignty** (advice of information security) | American providers fall under American law. | 6.1: anonymise personal and confidential data first and never enter it into tools the university has rejected (GDPR). |
+
+**Note.** The AI Act was amended in 2026 by Regulation (EU) 2026/1744 (the *digital omnibus on AI*). As a result, the rules for high-risk systems in education apply from 2 December 2027 instead of 2 August 2026, and the AI literacy obligation has become a duty of effort. The principles in this vision do not change. A detailed explanation is given in the supporting document [*The EU AI Act in education – spirit and letter of the law*](ai-verordening.qmd) (11 December 2026).
+
+# Appendix D  Thinking skills and AI {.unnumbered}
+
+This table belongs to chapter 4. For each thinking skill it shows what it involves, how AI can help and what goes wrong when a student uses AI passively. The classification is based on the thinking processes named in the addendum (NHL Stenden, 2026, pp. 8–9) and on version 0.1 of this vision. The last column states whether we mainly protect the skill (the student must be able to do it, also without AI) or strengthen it with AI.
+
+| Thinking skill | What it is | How AI can help | Pitfall with passive use | Choice |
+|:----------|:------------|:------------|:------------|:--------|
+| **Logical reasoning** | Reasoning step by step; drawing conclusions from data. | Immediate feedback on one's own reasoning or derivation. | Following a line of reasoning that seems right but contains an error. | Protect |
+| **Critical thinking** | Judging information, reasoning and assumptions. | Having counterexamples generated; looking critically at AI's own assumptions. | Accepting plausible-sounding assumptions without checking. | Protect |
+| **Analysing and modelling** | Splitting a complex problem into parts; translating a practical question into a model. | Breaking a problem into sub-problems together. | Copying code or solutions without understanding their structure. | Protect |
+| **Deciding** | Weighing alternatives and making a well-founded choice. | Putting pros and cons of model choices side by side. | Leaving the choice blindly to AI. | Protect |
+| **Reflecting** | Thinking about one's own thinking and learning. | Asking questions that prompt reflection. | Letting AI write the reflection. | Protect |
+| **Solving problems** | Recognising a problem and devising and choosing an approach. | Quickly making a first version and exploring other approaches. | Accepting the first AI solution that comes along. | Strengthen |
+| **Creative thinking** | Coming up with new ideas and solutions. | Suggesting other angles and applications. | Only using AI's ideas, no ideas of one's own. | Strengthen |
+| **Processing information** | Understanding new material and explaining it in one's own words. | Having difficult theory explained in a different way. | Confusing recognition with real understanding. | Strengthen |
+| **Programming** | Turning a calculation or model into working code. | Explaining error messages, improving code, looking up documentation. | Copying code you cannot explain. | Strengthen |
+| **Processing feedback** | Understanding feedback and using it to improve the work. | Immediate feedback on reasoning, code or text. | Adopting feedback without understanding why. | Strengthen |

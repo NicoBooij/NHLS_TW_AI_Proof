@@ -5,6 +5,7 @@ project:
     - index.qmd
     - visie.qmd
     - ai-verordening.qmd
+    - toets-ai-verordening.qmd
     - waaier-docenten.qmd
     - waaier-studenten.qmd
     - meedoen.qmd
@@ -23,8 +24,12 @@ website:
         text: Start
       - href: visie.qmd
         text: AI-visie (v0.5)
-      - href: ai-verordening.qmd
-        text: AI-verordening
+      - text: AI-verordening
+        menu:
+          - href: ai-verordening.qmd
+            text: Uitleg van de wet
+          - href: toets-ai-verordening.qmd
+            text: De visie getoetst aan de wet
       - text: AI-waaier
         menu:
           - href: waaier-docenten.qmd
@@ -34,6 +39,9 @@ website:
       - href: meedoen.qmd
         text: Meedoen en discussie
     right:
+      - text: "English"
+        href: en/index.html
+        aria-label: "English version"
       - icon: github
         href: https://github.com/NicoBooij/NHLS_TW_AI_Proof
         aria-label: GitHub
@@ -44,6 +52,7 @@ format:
   html:
     theme: cosmo
     css: stijl.css
+    include-after-body: taalknop.html
     toc: true
     toc-title: "Op deze pagina"
     toc-depth: 3

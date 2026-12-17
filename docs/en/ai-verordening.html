@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Nico Booij, lecturer in Applied Mathematics">
+<meta name="dcterms.date" content="2026-12-11">
+
+<title>The EU AI Act in education – Applied Mathematics: AI-proof</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="stijl.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Applied Mathematics: AI-proof</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./visie.html"> 
+<span class="menu-text">AI vision (v0.5)</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-eu-ai-act" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">EU AI Act</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-eu-ai-act">    
+        <li>
+    <a class="dropdown-item" href="./ai-verordening.html">
+ <span class="dropdown-text">The law explained</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./toets-ai-verordening.html">
+ <span class="dropdown-text">The vision checked against the law</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-fan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">AI fan</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ai-fan">    
+        <li>
+    <a class="dropdown-item" href="./waaier-docenten.html">
+ <span class="dropdown-text">For lecturers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./waaier-studenten.html">
+ <span class="dropdown-text">For students</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./meedoen.html"> 
+<span class="menu-text">Join the discussion</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./../index.html"> 
+<span class="menu-text">Nederlands</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/NicoBooij/NHLS_TW_AI_Proof"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#in-brief" id="toc-in-brief" class="nav-link active" data-scroll-target="#in-brief">In brief</a></li>
+  <li><a href="#why-this-document" id="toc-why-this-document" class="nav-link" data-scroll-target="#why-this-document"><span class="header-section-number">1</span> Why this document</a></li>
+  <li><a href="#the-spirit-of-the-law" id="toc-the-spirit-of-the-law" class="nav-link" data-scroll-target="#the-spirit-of-the-law"><span class="header-section-number">2</span> The spirit of the law</a>
+  <ul class="collapse">
+  <li><a href="#the-goal-ai-that-serves-people" id="toc-the-goal-ai-that-serves-people" class="nav-link" data-scroll-target="#the-goal-ai-that-serves-people"><span class="header-section-number">2.1</span> The goal: AI that serves people</a></li>
+  <li><a href="#rules-by-risk" id="toc-rules-by-risk" class="nav-link" data-scroll-target="#rules-by-risk"><span class="header-section-number">2.2</span> Rules by risk</a></li>
+  <li><a href="#why-education-is-a-sensitive-area" id="toc-why-education-is-a-sensitive-area" class="nav-link" data-scroll-target="#why-education-is-a-sensitive-area"><span class="header-section-number">2.3</span> Why education is a sensitive area</a></li>
+  <li><a href="#the-common-thread-humans-stay-in-control" id="toc-the-common-thread-humans-stay-in-control" class="nav-link" data-scroll-target="#the-common-thread-humans-stay-in-control"><span class="header-section-number">2.4</span> The common thread: humans stay in control</a></li>
+  <li><a href="#what-the-law-does-not-regulate" id="toc-what-the-law-does-not-regulate" class="nav-link" data-scroll-target="#what-the-law-does-not-regulate"><span class="header-section-number">2.5</span> What the law does not regulate</a></li>
+  </ul></li>
+  <li><a href="#who-is-who" id="toc-who-is-who" class="nav-link" data-scroll-target="#who-is-who"><span class="header-section-number">3</span> Who is who</a>
+  <ul class="collapse">
+  <li><a href="#definitions" id="toc-definitions" class="nav-link" data-scroll-target="#definitions"><span class="header-section-number">3.1</span> Definitions</a></li>
+  <li><a href="#when-do-you-become-a-provider-yourself" id="toc-when-do-you-become-a-provider-yourself" class="nav-link" data-scroll-target="#when-do-you-become-a-provider-yourself"><span class="header-section-number">3.2</span> When do you become a provider yourself?</a></li>
+  </ul></li>
+  <li><a href="#timeline" id="toc-timeline" class="nav-link" data-scroll-target="#timeline"><span class="header-section-number">4</span> Timeline</a></li>
+  <li><a href="#the-letter-of-the-law-what-is-not-allowed" id="toc-the-letter-of-the-law-what-is-not-allowed" class="nav-link" data-scroll-target="#the-letter-of-the-law-what-is-not-allowed"><span class="header-section-number">5</span> The letter of the law: what is not allowed</a>
+  <ul class="collapse">
+  <li><a href="#the-prohibitions-article-5" id="toc-the-prohibitions-article-5" class="nav-link" data-scroll-target="#the-prohibitions-article-5"><span class="header-section-number">5.1</span> The prohibitions (Article 5)</a></li>
+  <li><a href="#penalties" id="toc-penalties" class="nav-link" data-scroll-target="#penalties"><span class="header-section-number">5.2</span> Penalties</a></li>
+  </ul></li>
+  <li><a href="#the-letter-of-the-law-high-risk-in-education" id="toc-the-letter-of-the-law-high-risk-in-education" class="nav-link" data-scroll-target="#the-letter-of-the-law-high-risk-in-education"><span class="header-section-number">6</span> The letter of the law: high risk in education</a>
+  <ul class="collapse">
+  <li><a href="#which-systems-annex-iii-point-3" id="toc-which-systems-annex-iii-point-3" class="nav-link" data-scroll-target="#which-systems-annex-iii-point-3"><span class="header-section-number">6.1</span> Which systems (Annex III, point 3)</a></li>
+  <li><a href="#the-exception-article-63" id="toc-the-exception-article-63" class="nav-link" data-scroll-target="#the-exception-article-63"><span class="header-section-number">6.2</span> The exception (Article 6(3))</a></li>
+  <li><a href="#obligations-of-the-deployer-article-26" id="toc-obligations-of-the-deployer-article-26" class="nav-link" data-scroll-target="#obligations-of-the-deployer-article-26"><span class="header-section-number">6.3</span> Obligations of the deployer (Article 26)</a></li>
+  </ul></li>
+  <li><a href="#the-letter-of-the-law-what-always-applies" id="toc-the-letter-of-the-law-what-always-applies" class="nav-link" data-scroll-target="#the-letter-of-the-law-what-always-applies"><span class="header-section-number">7</span> The letter of the law: what always applies</a>
+  <ul class="collapse">
+  <li><a href="#ai-literacy-article-4" id="toc-ai-literacy-article-4" class="nav-link" data-scroll-target="#ai-literacy-article-4"><span class="header-section-number">7.1</span> AI literacy (Article 4)</a></li>
+  <li><a href="#transparency-article-50" id="toc-transparency-article-50" class="nav-link" data-scroll-target="#transparency-article-50"><span class="header-section-number">7.2</span> Transparency (Article 50)</a></li>
+  </ul></li>
+  <li><a href="#the-ai-act-and-the-gdpr" id="toc-the-ai-act-and-the-gdpr" class="nav-link" data-scroll-target="#the-ai-act-and-the-gdpr"><span class="header-section-number">8</span> The AI Act and the GDPR</a></li>
+  <li><a href="#general-purpose-ai-models" id="toc-general-purpose-ai-models" class="nav-link" data-scroll-target="#general-purpose-ai-models"><span class="header-section-number">9</span> General-purpose AI models</a></li>
+  <li><a href="#what-is-and-isnt-allowed-situations-from-our-teaching" id="toc-what-is-and-isnt-allowed-situations-from-our-teaching" class="nav-link" data-scroll-target="#what-is-and-isnt-allowed-situations-from-our-teaching"><span class="header-section-number">10</span> What is and isn’t allowed: situations from our teaching</a></li>
+  <li><a href="#the-applied-mathematics-vision-next-to-the-law" id="toc-the-applied-mathematics-vision-next-to-the-law" class="nav-link" data-scroll-target="#the-applied-mathematics-vision-next-to-the-law"><span class="header-section-number">11</span> The Applied Mathematics vision next to the law</a></li>
+  <li><a href="#frequently-asked-questions" id="toc-frequently-asked-questions" class="nav-link" data-scroll-target="#frequently-asked-questions"><span class="header-section-number">12</span> Frequently asked questions</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">The EU AI Act in education</h1>
+<p class="subtitle lead">Spirit and letter of the law – supporting document to the AI vision of Applied Mathematics</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Nico Booij, lecturer in Applied Mathematics </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">11 December 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Explanation by a lecturer, not legal advice
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Legal status: Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 (<em>digital omnibus on AI</em>, in force since 27 July 2026). In case of doubt, the university’s AI Compliance Team or data protection officer decides. References to sections of the vision follow <a href="./visie.html">version 0.5</a>. This is a translation of the <a href="../ai-verordening.html">Dutch original</a>; where they differ, the Dutch text prevails.</p>
+</div>
+</div>
+<section id="in-brief" class="level1 unnumbered">
+<h1 class="unnumbered">In brief</h1>
+<div class="kader">
+<p><strong>The AI Act in five sentences</strong></p>
+<ol type="1">
+<li>The law does not ban AI, but regulates AI <strong>by risk</strong>: the greater the potential harm to people, the stricter the rules.</li>
+<li>In education, AI is <strong>high-risk</strong> as soon as it co-decides on a student’s future: admission, assessment of learning outcomes, a student’s level, or proctoring tests.</li>
+<li><strong>Emotion recognition</strong> of students is <strong>prohibited</strong> in education.</li>
+<li>Ordinary use of chatbots for explanation, practice or making teaching materials falls under <strong>minimal risk</strong>: the law sets hardly any requirements for it, apart from AI literacy and openness in a few specific cases (chatbots and deepfakes).</li>
+<li>The common thread: <strong>the human decides</strong> and the human oversees, especially where AI decides about people.</li>
+</ol>
+</div>
+<p><strong>What applies now, and what later?</strong></p>
+<ul>
+<li>Since <strong>2 February 2025</strong>: the prohibitions (such as emotion recognition) and the duty to work on AI literacy.</li>
+<li>Since <strong>2 August 2026</strong>: the transparency rules (for example: telling people they are talking to a chatbot).</li>
+<li>From <strong>2 December 2027</strong>: the rules for high-risk AI in education. This date was postponed by the <em>digital omnibus</em> (2026); the original date was 2 August 2026.</li>
+</ul>
+<p><strong>What does this mean for the Applied Mathematics vision?</strong> The vision follows the law and imposes no extra rules. Where the vision says more than the law, it concerns education: how we use AI for learning and how we assess. Chapter 11 shows where the <a href="./visie.html">vision</a> and the law meet.</p>
+<p><strong>Important to know:</strong> the AI Act says nothing about which brand of AI tool a university may use. Whether a lecturer may use Copilot, ChatGPT or Claude is a question of <strong>data protection, contracts and information security</strong> (GDPR and university policy), not of the AI Act.</p>
+</section>
+<section id="why-this-document" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Why this document</h1>
+<p>The Applied Mathematics AI vision refers to the European AI Act in several places. Colleagues, students and managers will ask questions about it: what exactly is allowed? Is this or that prohibited? This document provides the background.</p>
+<p>The document distinguishes two ways of reading:</p>
+<ul>
+<li><strong>The spirit of the law</strong> (chapter 2): why does this law exist, and what idea lies behind it? That helps in situations the law does not literally mention.</li>
+<li><strong>The letter of the law</strong> (chapters 3 to 9): what exactly does it say, with article numbers, so anyone can look it up.</li>
+</ul>
+<p>Chapter 10 translates the law into concrete situations in our teaching. Chapter 12 contains frequently asked questions with a short answer.</p>
+<p><strong>About the sources.</strong> The official text is Regulation (EU) 2024/1689. It was amended on several points in 2026 by Regulation (EU) 2026/1744 (the <em>digital omnibus on AI</em>). Where this document mentions an article, it means the text as it currently applies. The <em>recitals</em> (the numbered explanation before the articles) are not rules, but show what the legislator intended.</p>
+</section>
+<section id="the-spirit-of-the-law" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> The spirit of the law</h1>
+<section id="the-goal-ai-that-serves-people" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="the-goal-ai-that-serves-people"><span class="header-section-number">2.1</span> The goal: AI that serves people</h2>
+<p>Article 1 states the purpose of the regulation. In short: the EU wants AI to be <strong>human-centric and trustworthy</strong>. AI may strengthen the European market and innovation, but not at the expense of people’s health, safety and <strong>fundamental rights</strong>, as laid down in the Charter of Fundamental Rights of the EU. These include democracy, the rule of law and the environment.</p>
+<p>Two ideas are central:</p>
+<ol type="1">
+<li><strong>Trust.</strong> People must be able to trust that AI systems deciding about them are safe and fair. Without that trust, AI will not be accepted.</li>
+<li><strong>One European standard.</strong> All member states follow the same rules, so an AI system allowed in the Netherlands is also allowed in Germany, and vice versa.</li>
+</ol>
+</section>
+<section id="rules-by-risk" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="rules-by-risk"><span class="header-section-number">2.2</span> Rules by risk</h2>
+<p>The regulation does not regulate <em>the technology</em>, but <em>its use</em>. The same language model can be harmless (a student asks for an explanation of an integral) or have major consequences (a system assigns grades). The law therefore looks at <strong>what the system does and for what purpose</strong>. This yields four levels:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 26%">
+<col style="width: 33%">
+<col style="width: 40%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Level</th>
+<th style="text-align: left;">What it means</th>
+<th style="text-align: left;">Example in education</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Unacceptable risk</strong></td>
+<td style="text-align: left;">Prohibited (Art. 5).</td>
+<td style="text-align: left;">Emotion recognition of students during a class or test.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>High risk</strong></td>
+<td style="text-align: left;">Allowed under strict conditions (Art. 6 and Annex III).</td>
+<td style="text-align: left;">A system that marks exams independently or selects students.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Transparency risk</strong></td>
+<td style="text-align: left;">Allowed, but people must know it is AI (Art. 50).</td>
+<td style="text-align: left;">A chatbot answering students’ questions.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Minimal risk</strong></td>
+<td style="text-align: left;">No specific requirements.</td>
+<td style="text-align: left;">A student asking a chatbot for an explanation; a lecturer having practice exercises generated.</td>
+</tr>
+</tbody>
+</table>
+<p>In addition there are separate rules for <strong>general-purpose AI models</strong>: the large language models behind ChatGPT, Copilot, Gemini and Claude. Those rules apply to the makers of those models, not to the university (chapter 9).</p>
+</section>
+<section id="why-education-is-a-sensitive-area" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="why-education-is-a-sensitive-area"><span class="header-section-number">2.3</span> Why education is a sensitive area</h2>
+<p>In recital 56 the legislator explains why AI in education is often high-risk. The core:</p>
+<ul>
+<li><strong>Education determines life chances.</strong> AI that co-decides on admission, assessment or level affects someone’s educational career and thus their later work and income.</li>
+<li><strong>The right to education and the prohibition of discrimination</strong> are fundamental rights. A poorly designed or trained system can reinforce existing inequality, for example between groups by origin, gender, age or disability.</li>
+<li><strong>Students are in a weaker position</strong> than the institution. They find it hard to check or challenge a system’s decision.</li>
+</ul>
+<p>On emotion recognition the legislator says (recital 44) that the scientific basis is weak: emotions are expressed differently per person and per culture, and the systems are unreliable. In a situation with a power imbalance, such as between an educational institution and a student, this can lead to unfair treatment. That is why it is prohibited.</p>
+</section>
+<section id="the-common-thread-humans-stay-in-control" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="the-common-thread-humans-stay-in-control"><span class="header-section-number">2.4</span> The common thread: humans stay in control</h2>
+<p>Behind the regulation lie the <em>Ethics Guidelines for Trustworthy AI</em> of a European expert group from 2019 (recital 27). They name seven requirements: human agency and oversight; technical robustness and safety; privacy and data governance; transparency; diversity, non-discrimination and fairness; societal and environmental well-being; and accountability.</p>
+<p>Translated to education, it comes down to three questions you can ask about any AI use:</p>
+<ol type="1">
+<li><strong>Who decides?</strong> For decisions about students, that must be a human who genuinely forms the judgement.</li>
+<li><strong>Does the student know what is happening?</strong> Students may know when AI plays a role in decisions about them, such as their assessment.</li>
+<li><strong>Can it turn out fair for everyone?</strong> A system that works worse for some groups is not acceptable.</li>
+</ol>
+</section>
+<section id="what-the-law-does-not-regulate" class="level2" data-number="2.5">
+<h2 data-number="2.5" class="anchored" data-anchor-id="what-the-law-does-not-regulate"><span class="header-section-number">2.5</span> What the law does not regulate</h2>
+<p>To avoid misunderstandings:</p>
+<ul>
+<li>The law <strong>does not ban AI</strong> in education, nor does it prescribe didactics.</li>
+<li>The law says <strong>nothing about fraud</strong> or about whether students may use AI in an assignment. That is regulated by the programme, the Education and Examination Regulations (OER) and the examination board.</li>
+<li>The law says <strong>nothing about which supplier</strong> you may choose. That is a matter of GDPR, contracts and information security.</li>
+<li>The law <strong>does not replace the GDPR</strong>. If you work with personal data, both laws apply at the same time (chapter 8).</li>
+</ul>
+</section>
+</section>
+<section id="who-is-who" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Who is who</h1>
+<section id="definitions" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="definitions"><span class="header-section-number">3.1</span> Definitions</h2>
+<ul>
+<li><strong>AI system</strong> (Art. 3, point 1): a machine-based system that operates with some autonomy and infers from input how to generate output, such as predictions, content, recommendations or decisions. An ordinary formula in Excel is not an AI system; a language model is.</li>
+<li><strong>Provider</strong> (Art. 3, point 3): whoever develops an AI system (or has it developed) and places it on the market or puts it into service under its own name. For example OpenAI, Microsoft or Anthropic, but also a university that builds its own AI tool.</li>
+<li><strong>Deployer</strong> (Art. 3, point 4): whoever uses an AI system under its own authority. NHL Stenden is a deployer when the university or a lecturer uses an AI system in their work. <strong>Personal, non-professional use</strong> is excluded: a student who uses a chatbot at home is not a deployer.</li>
+</ul>
+</section>
+<section id="when-do-you-become-a-provider-yourself" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="when-do-you-become-a-provider-yourself"><span class="header-section-number">3.2</span> When do you become a provider yourself?</h2>
+<p>This is important for <strong>self-built tools</strong>. Under Article 25, a deployer becomes a provider of a high-risk system, with all the obligations that entails, if they:</p>
+<ul>
+<li>put their own name or trademark on a high-risk system;</li>
+<li>substantially modify a high-risk system; or</li>
+<li><strong>change the purpose of a system so that it becomes high-risk.</strong> For example: you take a general chatbot and build a tool around it that independently assesses student work.</li>
+</ul>
+<p>Whoever builds an AI tool for assessment, admission or placement therefore bears the heavy obligations of a provider: a risk management system, technical documentation, quality management, a conformity assessment, CE marking and registration (Art. 16). For a programme that is not feasible in practice. For supporting tools without an assessing function, these obligations do not apply.</p>
+</section>
+</section>
+<section id="timeline" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Timeline</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 64%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Date</th>
+<th style="text-align: left;">What starts to apply</th>
+<th style="text-align: left;">Articles</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1 August 2024</td>
+<td style="text-align: left;">The regulation enters into force.</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2 February 2025</td>
+<td style="text-align: left;">Prohibited AI practices; duty to work on AI literacy.</td>
+<td style="text-align: left;">Art. 4 and 5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2 August 2025</td>
+<td style="text-align: left;">Rules for general-purpose AI models; penalties; supervision.</td>
+<td style="text-align: left;">Chapters V, VII, XII</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">27 July 2026</td>
+<td style="text-align: left;">The digital omnibus (Regulation (EU) 2026/1744) enters into force.</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2 August 2026</td>
+<td style="text-align: left;">Transparency rules.</td>
+<td style="text-align: left;">Art. 50</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2 December 2026</td>
+<td style="text-align: left;">End of the transition period for marking (watermarking) AI content by systems already on the market.</td>
+<td style="text-align: left;">Art. 50(2)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>2 December 2027</strong></td>
+<td style="text-align: left;"><strong>High-risk systems from Annex III, including education.</strong></td>
+<td style="text-align: left;">Art. 6(2), 8–27</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2 August 2028</td>
+<td style="text-align: left;">High-risk systems in products (Annex I).</td>
+<td style="text-align: left;">Art. 6(1)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Postponed is not cancelled.</strong> The digital omnibus did not abolish the high-risk rules, it only made them apply later. A university that acquires or builds a system now that assesses students must take into account that it has to meet all requirements in December 2027.</p>
+<p><strong>Supervision in the Netherlands.</strong> The Netherlands opts for a system of several existing supervisory authorities, coordinated by the Dutch Data Protection Authority (AP) and the Dutch Authority for Digital Infrastructure (RDI). The Dutch implementation act for the AI Act was still in preparation in 2026. Which authority will be competent for education has not yet been settled.</p>
+</section>
+<section id="the-letter-of-the-law-what-is-not-allowed" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> The letter of the law: what is not allowed</h1>
+<section id="the-prohibitions-article-5" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="the-prohibitions-article-5"><span class="header-section-number">5.1</span> The prohibitions (Article 5)</h2>
+<p>Since 2 February 2025 the following AI applications have been prohibited throughout the EU. The ones in bold are most relevant to education.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 39%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Para.</th>
+<th style="text-align: left;">Prohibited</th>
+<th style="text-align: left;">Meaning for education</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1a</td>
+<td style="text-align: left;"><strong>Manipulation</strong> using subliminal or deceptive techniques that materially distort behaviour and cause harm.</td>
+<td style="text-align: left;">No AI that covertly steers students into choices that harm them.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1b</td>
+<td style="text-align: left;"><strong>Exploiting vulnerabilities</strong> due to age, disability or socio-economic situation.</td>
+<td style="text-align: left;">Extra care with young or vulnerable students.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1c</td>
+<td style="text-align: left;"><strong>Social scoring</strong>: evaluating people based on behaviour or personal characteristics, leading to detrimental treatment in another context or out of proportion.</td>
+<td style="text-align: left;">No “student score” based on behaviour that leads to disadvantage elsewhere.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1d</td>
+<td style="text-align: left;">Predicting criminal offences based on profiling.</td>
+<td style="text-align: left;">Not applicable.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1e</td>
+<td style="text-align: left;">Untargeted scraping of facial images from the internet or CCTV for facial recognition databases.</td>
+<td style="text-align: left;">Not applicable.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1f</td>
+<td style="text-align: left;"><strong>Emotion recognition in the workplace and in educational institutions</strong>, except for medical or safety reasons.</td>
+<td style="text-align: left;">No systems that infer students’ emotions, attention or “engagement” from face, voice or body language, not even in online proctoring. Also applies to staff.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">1g</td>
+<td style="text-align: left;"><strong>Biometric categorisation</strong> to infer origin, political opinions, religion, sexual orientation etc.</td>
+<td style="text-align: left;">Don’t.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1h</td>
+<td style="text-align: left;">Real-time remote biometric identification in public spaces for law enforcement.</td>
+<td style="text-align: left;">Not applicable.</td>
+</tr>
+</tbody>
+</table>
+<p>In February 2025 the European Commission published guidelines on these prohibitions, with examples. They show, among other things, that the ban on emotion recognition concerns <strong>inferring emotions or intentions from biometric data</strong> (face, voice, posture). A lecturer asking “how did you find the class?” or a student satisfaction survey is of course not covered.</p>
+</section>
+<section id="penalties" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="penalties"><span class="header-section-number">5.2</span> Penalties</h2>
+<p>Violating a prohibition can lead to a fine of up to 35 million euros or 7% of worldwide annual turnover (Art. 99). For other violations the maximum is lower. Member states decide whether and how public institutions can be fined.</p>
+</section>
+</section>
+<section id="the-letter-of-the-law-high-risk-in-education" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> The letter of the law: high risk in education</h1>
+<section id="which-systems-annex-iii-point-3" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="which-systems-annex-iii-point-3"><span class="header-section-number">6.1</span> Which systems (Annex III, point 3)</h2>
+<p>An AI system in education or vocational training is high-risk if it is <strong>intended</strong> for:</p>
+<ol type="a">
+<li>determining <strong>access or admission</strong>, or assigning persons to educational institutions or programmes;</li>
+<li><strong>evaluating learning outcomes</strong>, including when those outcomes are used to steer the learning process;</li>
+<li>assessing the <strong>appropriate level of education</strong> a person will receive or can access;</li>
+<li><strong>monitoring and detecting prohibited behaviour</strong> of students during tests.</li>
+</ol>
+<p>Note two things:</p>
+<ul>
+<li><strong>“Intended for”</strong>: it concerns the purpose for which the system is made or deployed. A general chatbot is not “intended” for assessment. But if the programme does deploy it for that, that changes (see 3.2 on self-built tools).</li>
+<li><strong>Point b goes beyond grades.</strong> A system that evaluates student work in order to give feedback or choose the next assignment is also covered.</li>
+</ul>
+</section>
+<section id="the-exception-article-63" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="the-exception-article-63"><span class="header-section-number">6.2</span> The exception (Article 6(3))</h2>
+<p>A system from Annex III is <strong>nevertheless not high-risk</strong> if it poses no significant risk, because it does not materially influence the outcome of a decision. That is the case if the system only:</p>
+<ol type="a">
+<li>performs a <strong>narrow procedural task</strong> (for example sorting or anonymising documents);</li>
+<li><strong>improves the result of a previously completed human activity</strong> (for example improving the language of feedback a lecturer has already written);</li>
+<li><strong>detects patterns or deviations</strong> in prior decisions, without replacing the human judgement or without that judgement being properly reviewed (for example: flagging that a lecturer assesses an item differently than for other students);</li>
+<li>performs a <strong>preparatory task</strong> for an assessment.</li>
+</ol>
+<p>But: a system that performs <strong>profiling</strong> of persons (analysing or predicting personal characteristics, such as study performance or behaviour) is always high-risk. And whoever relies on the exception must <strong>document that assessment beforehand</strong> and be able to show it to the supervisory authority (Art. 6(4)).</p>
+<p><strong>What does this mean for marking with AI?</strong> If AI only prepares or checks the marking and the examiner assesses every outcome and sets the score, there is a sound basis for the exception (under b, c or d). The larger AI’s share in the judgement, the weaker that basis. The condition “the examiner checks every outcome” in the vision (6.2) is therefore essential.</p>
+</section>
+<section id="obligations-of-the-deployer-article-26" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="obligations-of-the-deployer-article-26"><span class="header-section-number">6.3</span> Obligations of the deployer (Article 26)</h2>
+<p>If the university deploys a high-risk system, it must (from 2 December 2027):</p>
+<ol type="1">
+<li>use the system <strong>in accordance with the instructions</strong> of the provider;</li>
+<li>assign <strong>human oversight</strong> to people who are competent, trained and authorised for it;</li>
+<li>ensure that the <strong>input data</strong> is relevant and sufficiently representative, to the extent the university controls it;</li>
+<li><strong>monitor</strong> operation, and in case of risks or serious incidents inform the provider and the authority and stop use if necessary;</li>
+<li>keep the <strong>logs</strong> the system generates automatically for at least six months;</li>
+<li>inform <strong>staff</strong> before a high-risk system is deployed in the workplace;</li>
+<li><strong>inform students</strong> that a high-risk system is used in decisions about them (para. 11);</li>
+<li>carry out a <strong>data protection impact assessment</strong> (DPIA) under the GDPR where necessary.</li>
+</ol>
+<p>In addition:</p>
+<ul>
+<li><strong>Fundamental rights impact assessment (Art. 27).</strong> Public bodies and private bodies providing public services must assess, before first use, what the system means for the fundamental rights of those affected. Education counts as a public service; a university must therefore assume this applies to it.</li>
+<li><strong>Right to explanation (Art. 86).</strong> Anyone affected by a decision based in part on a high-risk system from Annex III has the right to a clear explanation of the role of the system and the main elements of the decision.</li>
+<li><strong>Complaint (Art. 85).</strong> Anyone can lodge a complaint with the market surveillance authority.</li>
+</ul>
+</section>
+</section>
+<section id="the-letter-of-the-law-what-always-applies" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> The letter of the law: what always applies</h1>
+<section id="ai-literacy-article-4" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="ai-literacy-article-4"><span class="header-section-number">7.1</span> AI literacy (Article 4)</h2>
+<p>Providers and deployers take <strong>measures to support the development of AI literacy</strong> among their staff and others who deal with AI systems on their behalf. They take into account the knowledge, experience and training of those people and the context in which the systems are used.</p>
+<p>This text was amended in 2026 by the digital omnibus. Originally the organisation had to <em>ensure a sufficient level</em> of AI literacy. Now it is a duty of effort: the organisation must demonstrably work on it, but does not have to guarantee a certain level per person. The Commission and member states support organisations in this.</p>
+<p><strong>For a university this means:</strong> work on training and knowledge sharing about AI for lecturers and support staff. Students do not fall under this duty (they do not work <em>on behalf of</em> the university), but including AI literacy in the learning outcomes is obvious for a programme and is also asked for by the NHL Stenden AI addendum.</p>
+</section>
+<section id="transparency-article-50" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="transparency-article-50"><span class="header-section-number">7.2</span> Transparency (Article 50)</h2>
+<p>Since 2 August 2026 these rules apply:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 36%">
+<col style="width: 55%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Para.</th>
+<th style="text-align: left;">Who</th>
+<th style="text-align: left;">What</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Provider</td>
+<td style="text-align: left;">An AI system that interacts with people (such as a chatbot) makes clear that it is AI, unless this is already obvious.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Provider</td>
+<td style="text-align: left;">AI-generated audio, images, video and text are marked in a machine-readable way (such as a watermark).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Deployer</td>
+<td style="text-align: left;">Whoever uses emotion recognition or biometric categorisation informs those affected. (In education, emotion recognition is prohibited.)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">Deployer</td>
+<td style="text-align: left;">Whoever creates a <strong>deepfake</strong> (image, audio or video resembling existing persons, places or events that could appear authentic) discloses that it is artificial. Whoever <strong>publishes AI text to inform the public on matters of public interest</strong> also discloses this, unless a human has reviewed the text and takes editorial responsibility for it.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>For lecturers:</strong></p>
+<ul>
+<li>A chatbot the programme offers to students must disclose that it is a chatbot.</li>
+<li>A presentation with a <strong>synthetic voice</strong> that does not resemble an existing person is not a deepfake. A voice or video resembling a real lecturer (for example a <em>cloned</em> voice of yourself) is: state that it is artificial.</li>
+<li>Teaching materials a lecturer makes with AI, such as readers, exercises, worked solutions and presentations, do <strong>not</strong> fall under paragraph 4. They are not a publication to inform the public on matters of public interest, and the lecturer reviews them and is editorially responsible for them. So there is <strong>no disclosure duty</strong>. Making readers with AI is allowed; the lecturer remains responsible for the correctness of the content.</li>
+</ul>
+</section>
+</section>
+<section id="the-ai-act-and-the-gdpr" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> The AI Act and the GDPR</h1>
+<p>The AI Act and the General Data Protection Regulation (GDPR) apply <strong>side by side</strong>. For education, these GDPR points matter most:</p>
+<ul>
+<li><strong>Legal basis and purpose limitation.</strong> Students’ personal data may only be processed with a valid legal basis and for a clear purpose. Entering it into an AI tool without agreements with the supplier usually does not fit.</li>
+<li><strong>Data processing agreement.</strong> If a supplier processes personal data on behalf of the university, a data processing agreement is needed. This is an important reason why a university does or does not approve tools.</li>
+<li><strong>Automated decisions (GDPR Art. 22).</strong> A person has the right not to be subject to a decision based solely on automated processing that significantly affects them. A grade determined entirely by AI conflicts with this.</li>
+<li><strong>Transfers outside the EU.</strong> Many AI providers are American. Transfer of personal data to the US is allowed under conditions (such as the EU-US Data Privacy Framework), but American companies fall under American law, which allows American government agencies to compel access to data under certain circumstances. This is the background of the advice on <strong>sovereignty</strong> in the vision (6.1).</li>
+</ul>
+<p><strong>Practical rule of thumb:</strong> for personal data, only use tools the university has approved for that purpose. If you work with another tool, do not use personal data or anonymise first. Then the GDPR hardly comes into play, and only the AI Act remains.</p>
+</section>
+<section id="general-purpose-ai-models" class="level1" data-number="9">
+<h1 data-number="9"><span class="header-section-number">9</span> General-purpose AI models</h1>
+<p>ChatGPT, Copilot, Gemini and Claude run on <strong>general-purpose AI models</strong> (GPAI). Since 2 August 2025 the makers of those models must, among other things, keep technical documentation, provide information to those who use the model in their own system, have a policy to respect copyright, and publish a summary of the training data (Art. 53). For the largest models, extra requirements for safety and risk management apply (Art. 55).</p>
+<p><strong>For the university and lecturers:</strong> these obligations lie with the makers, not with the users. Using such a chatbot for ordinary teaching tasks falls under minimal risk. That changes only if the chatbot is deployed for a high-risk purpose, such as independent assessment (chapter 6 and 3.2).</p>
+</section>
+<section id="what-is-and-isnt-allowed-situations-from-our-teaching" class="level1" data-number="10">
+<h1 data-number="10"><span class="header-section-number">10</span> What is and isn’t allowed: situations from our teaching</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 32%">
+<col style="width: 17%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Situation</th>
+<th style="text-align: left;">Risk level</th>
+<th style="text-align: left;">Allowed? What do we watch out for?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A student asks a chatbot for explanation or practice exercises.</td>
+<td style="text-align: left;">Minimal (personal use)</td>
+<td style="text-align: left;">Yes. The AI Act sets no requirements. Fraud and permitted use are regulated by the programme (OER, course guide).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A lecturer makes teaching materials, exercises or presentations with AI.</td>
+<td style="text-align: left;">Minimal</td>
+<td style="text-align: left;">Yes. Don’t enter personal data; check the material yourself. No disclosure duty.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">A presentation with a synthetic voice.</td>
+<td style="text-align: left;">Minimal / transparency</td>
+<td style="text-align: left;">Yes. If the voice resembles an existing person, state that it is artificial (Art. 50(4)).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The programme offers students an AI chatbot for questions about a course.</td>
+<td style="text-align: left;">Transparency</td>
+<td style="text-align: left;">Yes. Make clear it is a chatbot (Art. 50(1)); GDPR agreements with the supplier.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AI gives students feedback on their own initiative (the student pastes their own work into a chatbot).</td>
+<td style="text-align: left;">Minimal (personal use)</td>
+<td style="text-align: left;">Yes. Remind students: no personal data of others, check it yourself.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The programme deploys a tool that evaluates student work and gives feedback or follow-up assignments.</td>
+<td style="text-align: left;"><strong>High</strong> (Annex III, 3b)</td>
+<td style="text-align: left;">Only with full compliance with Art. 26–27 (from 2 December 2027) and after review by the AI Compliance Team.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AI prepares the marking or checks the assessment afterwards; the examiner assesses every outcome and sets the score.</td>
+<td style="text-align: left;">Annex III, but probably exception Art. 6(3)</td>
+<td style="text-align: left;">Yes, provided the work is anonymised (or in an approved tool) and the examiner genuinely forms the judgement. No information duty for anonymised work.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AI assigns grades independently.</td>
+<td style="text-align: left;"><strong>High</strong> + GDPR Art. 22</td>
+<td style="text-align: left;">No, not without full compliance. In practice: don’t.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">An adaptive learning platform determines a student’s level or route.</td>
+<td style="text-align: left;"><strong>High</strong> (Annex III, 3b/3c)</td>
+<td style="text-align: left;">Only with full compliance; also watch out for profiling.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A system predicts which students will drop out.</td>
+<td style="text-align: left;">Profiling; <strong>high</strong> if it affects access or level</td>
+<td style="text-align: left;">Very cautious. Always GDPR (profiling, DPIA). A human decides on follow-up steps.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AI proctoring in an online test.</td>
+<td style="text-align: left;"><strong>High</strong> (Annex III, 3d)</td>
+<td style="text-align: left;">Only with full compliance. With emotion or attention recognition: <strong>prohibited</strong>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">An AI detector to determine whether a report was written with AI.</td>
+<td style="text-align: left;">Possibly high (3b/3d)</td>
+<td style="text-align: left;">The law does not prohibit it. But detectors are unreliable and can disadvantage certain groups: a result is not in itself proof. When in doubt, a conversation with the student.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cameras or software measuring students’ attention or emotion in class.</td>
+<td style="text-align: left;"><strong>Prohibited</strong> (Art. 5(1)(f))</td>
+<td style="text-align: left;">No.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Selection at admission with AI.</td>
+<td style="text-align: left;"><strong>High</strong> (Annex III, 3a)</td>
+<td style="text-align: left;">Only with full compliance.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Building your own AI tool that calculates or proposes internship assessments or grades.</td>
+<td style="text-align: left;"><strong>High</strong>, and the programme becomes a <strong>provider</strong> (Art. 25)</td>
+<td style="text-align: left;">Not feasible in practice. A tool without AI (fixed calculation rules) is not covered by the AI Act.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="the-applied-mathematics-vision-next-to-the-law" class="level1" data-number="11">
+<h1 data-number="11"><span class="header-section-number">11</span> The Applied Mathematics vision next to the law</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 31%">
+<col style="width: 34%">
+<col style="width: 34%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Topic in the vision</th>
+<th style="text-align: left;">What the law requires</th>
+<th style="text-align: left;">Does the vision go further?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">The human decides (6.3, agreement 7)</td>
+<td style="text-align: left;">High risk in assessment; GDPR Art. 22.</td>
+<td style="text-align: left;">Yes: the vision rules out decisions by AI entirely, even where the law would allow them under strict requirements.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Marking with AI only as preparation or check (6.2)</td>
+<td style="text-align: left;">Exception Art. 6(3), provided the human judgement remains leading.</td>
+<td style="text-align: left;">No, aligns with the law.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Emotion recognition, proctoring and AI detectors (6.3)</td>
+<td style="text-align: left;">Emotion recognition prohibited; proctoring high-risk.</td>
+<td style="text-align: left;">No: follows the law. On AI detectors, the vision only states that a result is not proof.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Transparency (6.3)</td>
+<td style="text-align: left;">Art. 50: chatbots and deepfakes.</td>
+<td style="text-align: left;">No: follows Art. 50; no disclosure duty for teaching materials. That students account for their AI use in assignments is part of assessment (OER), not of the AI Act.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AI literacy (7.4, next step 5)</td>
+<td style="text-align: left;">Art. 4: duty of effort for staff.</td>
+<td style="text-align: left;">Yes: also for students, as a learning goal.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Anonymise personal data first and never use rejected tools; sovereignty (6.1)</td>
+<td style="text-align: left;">GDPR; not in the AI Act.</td>
+<td style="text-align: left;">No: follows the GDPR and university policy.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sustainability, equal opportunities (6.3)</td>
+<td style="text-align: left;">General objectives (Art. 1, recitals).</td>
+<td style="text-align: left;">No: follows NHL Stenden policy (AI addendum).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="frequently-asked-questions" class="level1" data-number="12">
+<h1 data-number="12"><span class="header-section-number">12</span> Frequently asked questions</h1>
+<p><strong>Does the AI Act allow us to use Claude (or ChatGPT)?</strong> The AI Act does not ban brands or suppliers. Ordinary use for explanation, practice or teaching materials is minimal risk. Whether a tool is allowed within NHL Stenden is a question of GDPR, contracts and information security. The university decides on that (executive board, CIO office, CISO).</p>
+<p><strong>Is Copilot “AI-proof” then?</strong> For the AI Act it makes no difference: Copilot, ChatGPT and Claude are all AI systems based on a general-purpose model. The difference lies in the agreements with the supplier (data processing agreement, data storage), not in the AI Act.</p>
+<p><strong>May we make readers and other teaching materials with AI?</strong> Yes. Making teaching materials with AI is minimal risk. There is no disclosure duty: teaching materials are not a publication on matters of public interest, and the lecturer reviews them (Art. 50(4)). The lecturer does remain responsible for correctness, and copyright still applies: don’t copy protected material from others. A disclosure duty applies only to images, audio or video that realistically resemble an existing person.</p>
+<p><strong>May AI mark an exam?</strong> Not independently. AI may prepare or check marking if the examiner assesses every outcome and sets the score. Then there is a sound basis that it is not high-risk (Art. 6(3)). Anonymise the work, or use a tool the university has approved for this. For anonymised work there is no duty to inform students; of course you may.</p>
+<p><strong>Is AI feedback on student work high-risk?</strong> That depends on who deploys the system and for what. A student who asks a chatbot for feedback: no. A system the programme deploys to evaluate student work and steer the learning process: yes (Annex III, 3b).</p>
+<p><strong>Does all this already apply?</strong> The prohibitions and the duty to work on AI literacy have applied since February 2025, the transparency rules since August 2026. The high-risk rules for education apply from 2 December 2027.</p>
+<p><strong>May students use AI in an exam or assignment?</strong> The AI Act says nothing about that. The programme regulates it in the OER and the course guide, with the examination board. The Applied Mathematics vision uses the two-track approach and the AI Assessment Scale for this (chapter 7 of the vision).</p>
+<p><strong>May we use an AI detector to detect fraud?</strong> The law does not explicitly prohibit it, but such a system can be high-risk. Moreover, detectors are unreliable and can disadvantage, for example, students writing in a second language. The vision therefore opts for a conversation with the student when in doubt.</p>
+<p><strong>What if a student disagrees with an assessment in which AI was used?</strong> The normal route remains: inspection, a conversation with the examiner, objection or appeal to the examination board. With a high-risk system, the student also has a right to explanation (Art. 86). Because in the vision the examiner always decides, they can also explain the assessment without AI.</p>
+<p><strong>Who is liable if things go wrong?</strong> The provider is responsible for the system, the deployer (the university) for its use. For a student’s assessment the examiner remains responsible, with or without AI.</p>
+<p><strong>Who supervises?</strong> In the Netherlands supervision is divided among existing authorities, coordinated by the Dutch Data Protection Authority and the RDI. The Dutch implementation act was still in preparation in 2026.</p>
+</section>
+<section id="references" class="level1 unnumbered">
+<h1 class="unnumbered">References</h1>
+<div class="hangindent">
+<p>European Commission (2025, 4 February). <em>Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689.</em> C(2025) 884.</p>
+<p>European Commission (2025, 6 February). <em>Guidelines on the definition of an artificial intelligence system established by Regulation (EU) 2024/1689.</em> C(2025) 924.</p>
+<p>High-Level Expert Group on AI (2019). <em>Ethics guidelines for trustworthy AI.</em> European Commission.</p>
+<p>Rijksoverheid (2026, 20 April). <em>Kabinet zet stap met toezicht op Europese AI-regels</em> (consultation on the Dutch AI Act implementation act). <a href="https://www.rijksoverheid.nl/actueel/nieuws/2026/04/20/kabinet-zet-stap-met-toezicht-op-europese-ai-regels" class="uri">https://www.rijksoverheid.nl/actueel/nieuws/2026/04/20/kabinet-zet-stap-met-toezicht-op-europese-ai-regels</a></p>
+<p>Regulation (EU) 2016/679 (General Data Protection Regulation, GDPR). <em>Official Journal of the European Union</em>, L 119.</p>
+<p>Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). <em>Official Journal of the European Union</em>, L, 12 July 2024. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" class="uri">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a></p>
+<p>Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689 (digital omnibus on AI). <em>Official Journal of the European Union</em>, 24 July 2026. <a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj" class="uri">https://eur-lex.europa.eu/eli/reg/2026/1744/oj</a></p>
+<p>NHL Stenden University of Applied Sciences (2026, 20 October). <em>AI in Design Based Education: Addendum bij het OO&amp;I-beleid.</em></p>
+<p>Booij, N. (2026, 14 December). <em>Visie op AI in het onderwijs – Opleiding Toegepaste Wiskunde</em>, version 0.5 (proposal for discussion). NHL Stenden University of Applied Sciences.</p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// Taalknop: link naar dezelfde pagina in de andere taal (zelfde bestandsnaam in / en /en/)
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('nav a.nav-link').forEach(function (a) {
+    var t = (a.textContent || '').trim();
+    if (t === 'English') { a.setAttribute('href', 'en/' + page); }
+    if (t === 'Nederlands') { a.setAttribute('href', '../' + page); }
+  });
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Draft – proposal for discussion, not yet adopted. An initiative of lecturers in Applied Mathematics; not an official position of the university. Translated from the Dutch original.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

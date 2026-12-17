@@ -1,0 +1,340 @@
+---
+title: "The EU AI Act in education"
+subtitle: "Spirit and letter of the law – supporting document to the AI vision of Applied Mathematics"
+author: "Nico Booij, lecturer in Applied Mathematics"
+date: 2026-12-11
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-important appearance="simple"}
+## Explanation by a lecturer, not legal advice
+Legal status: Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744 (*digital omnibus on AI*, in force since 27 July 2026). In case of doubt, the university's AI Compliance Team or data protection officer decides. References to sections of the vision follow [version 0.5](visie.qmd). This is a translation of the [Dutch original](../ai-verordening.html); where they differ, the Dutch text prevails.
+:::
+
+# In brief {.unnumbered}
+
+::: kader
+**The AI Act in five sentences**
+
+1. The law does not ban AI, but regulates AI **by risk**: the greater the potential harm to people, the stricter the rules.
+2. In education, AI is **high-risk** as soon as it co-decides on a student's future: admission, assessment of learning outcomes, a student's level, or proctoring tests.
+3. **Emotion recognition** of students is **prohibited** in education.
+4. Ordinary use of chatbots for explanation, practice or making teaching materials falls under **minimal risk**: the law sets hardly any requirements for it, apart from AI literacy and openness in a few specific cases (chatbots and deepfakes).
+5. The common thread: **the human decides** and the human oversees, especially where AI decides about people.
+:::
+
+**What applies now, and what later?**
+
+- Since **2 February 2025**: the prohibitions (such as emotion recognition) and the duty to work on AI literacy.
+- Since **2 August 2026**: the transparency rules (for example: telling people they are talking to a chatbot).
+- From **2 December 2027**: the rules for high-risk AI in education. This date was postponed by the *digital omnibus* (2026); the original date was 2 August 2026.
+
+**What does this mean for the Applied Mathematics vision?** The vision follows the law and imposes no extra rules. Where the vision says more than the law, it concerns education: how we use AI for learning and how we assess. Chapter 11 shows where the [vision](visie.qmd) and the law meet.
+
+**Important to know:** the AI Act says nothing about which brand of AI tool a university may use. Whether a lecturer may use Copilot, ChatGPT or Claude is a question of **data protection, contracts and information security** (GDPR and university policy), not of the AI Act.
+
+# Why this document
+
+The Applied Mathematics AI vision refers to the European AI Act in several places. Colleagues, students and managers will ask questions about it: what exactly is allowed? Is this or that prohibited? This document provides the background.
+
+The document distinguishes two ways of reading:
+
+- **The spirit of the law** (chapter 2): why does this law exist, and what idea lies behind it? That helps in situations the law does not literally mention.
+- **The letter of the law** (chapters 3 to 9): what exactly does it say, with article numbers, so anyone can look it up.
+
+Chapter 10 translates the law into concrete situations in our teaching. Chapter 12 contains frequently asked questions with a short answer.
+
+**About the sources.** The official text is Regulation (EU) 2024/1689. It was amended on several points in 2026 by Regulation (EU) 2026/1744 (the *digital omnibus on AI*). Where this document mentions an article, it means the text as it currently applies. The *recitals* (the numbered explanation before the articles) are not rules, but show what the legislator intended.
+
+# The spirit of the law
+
+## The goal: AI that serves people
+
+Article 1 states the purpose of the regulation. In short: the EU wants AI to be **human-centric and trustworthy**. AI may strengthen the European market and innovation, but not at the expense of people's health, safety and **fundamental rights**, as laid down in the Charter of Fundamental Rights of the EU. These include democracy, the rule of law and the environment.
+
+Two ideas are central:
+
+1. **Trust.** People must be able to trust that AI systems deciding about them are safe and fair. Without that trust, AI will not be accepted.
+2. **One European standard.** All member states follow the same rules, so an AI system allowed in the Netherlands is also allowed in Germany, and vice versa.
+
+## Rules by risk
+
+The regulation does not regulate *the technology*, but *its use*. The same language model can be harmless (a student asks for an explanation of an integral) or have major consequences (a system assigns grades). The law therefore looks at **what the system does and for what purpose**. This yields four levels:
+
+| Level | What it means | Example in education |
+|:--------------|:------------------|:----------------------|
+| **Unacceptable risk** | Prohibited (Art. 5). | Emotion recognition of students during a class or test. |
+| **High risk** | Allowed under strict conditions (Art. 6 and Annex III). | A system that marks exams independently or selects students. |
+| **Transparency risk** | Allowed, but people must know it is AI (Art. 50). | A chatbot answering students' questions. |
+| **Minimal risk** | No specific requirements. | A student asking a chatbot for an explanation; a lecturer having practice exercises generated. |
+
+In addition there are separate rules for **general-purpose AI models**: the large language models behind ChatGPT, Copilot, Gemini and Claude. Those rules apply to the makers of those models, not to the university (chapter 9).
+
+## Why education is a sensitive area
+
+In recital 56 the legislator explains why AI in education is often high-risk. The core:
+
+- **Education determines life chances.** AI that co-decides on admission, assessment or level affects someone's educational career and thus their later work and income.
+- **The right to education and the prohibition of discrimination** are fundamental rights. A poorly designed or trained system can reinforce existing inequality, for example between groups by origin, gender, age or disability.
+- **Students are in a weaker position** than the institution. They find it hard to check or challenge a system's decision.
+
+On emotion recognition the legislator says (recital 44) that the scientific basis is weak: emotions are expressed differently per person and per culture, and the systems are unreliable. In a situation with a power imbalance, such as between an educational institution and a student, this can lead to unfair treatment. That is why it is prohibited.
+
+## The common thread: humans stay in control
+
+Behind the regulation lie the *Ethics Guidelines for Trustworthy AI* of a European expert group from 2019 (recital 27). They name seven requirements: human agency and oversight; technical robustness and safety; privacy and data governance; transparency; diversity, non-discrimination and fairness; societal and environmental well-being; and accountability.
+
+Translated to education, it comes down to three questions you can ask about any AI use:
+
+1. **Who decides?** For decisions about students, that must be a human who genuinely forms the judgement.
+2. **Does the student know what is happening?** Students may know when AI plays a role in decisions about them, such as their assessment.
+3. **Can it turn out fair for everyone?** A system that works worse for some groups is not acceptable.
+
+## What the law does not regulate
+
+To avoid misunderstandings:
+
+- The law **does not ban AI** in education, nor does it prescribe didactics.
+- The law says **nothing about fraud** or about whether students may use AI in an assignment. That is regulated by the programme, the Education and Examination Regulations (OER) and the examination board.
+- The law says **nothing about which supplier** you may choose. That is a matter of GDPR, contracts and information security.
+- The law **does not replace the GDPR**. If you work with personal data, both laws apply at the same time (chapter 8).
+
+# Who is who
+
+## Definitions
+
+- **AI system** (Art. 3, point 1): a machine-based system that operates with some autonomy and infers from input how to generate output, such as predictions, content, recommendations or decisions. An ordinary formula in Excel is not an AI system; a language model is.
+- **Provider** (Art. 3, point 3): whoever develops an AI system (or has it developed) and places it on the market or puts it into service under its own name. For example OpenAI, Microsoft or Anthropic, but also a university that builds its own AI tool.
+- **Deployer** (Art. 3, point 4): whoever uses an AI system under its own authority. NHL Stenden is a deployer when the university or a lecturer uses an AI system in their work. **Personal, non-professional use** is excluded: a student who uses a chatbot at home is not a deployer.
+
+## When do you become a provider yourself?
+
+This is important for **self-built tools**. Under Article 25, a deployer becomes a provider of a high-risk system, with all the obligations that entails, if they:
+
+- put their own name or trademark on a high-risk system;
+- substantially modify a high-risk system; or
+- **change the purpose of a system so that it becomes high-risk.** For example: you take a general chatbot and build a tool around it that independently assesses student work.
+
+Whoever builds an AI tool for assessment, admission or placement therefore bears the heavy obligations of a provider: a risk management system, technical documentation, quality management, a conformity assessment, CE marking and registration (Art. 16). For a programme that is not feasible in practice. For supporting tools without an assessing function, these obligations do not apply.
+
+# Timeline
+
+| Date | What starts to apply | Articles |
+|:------|:-------------------------------|:----------|
+| 1 August 2024 | The regulation enters into force. | – |
+| 2 February 2025 | Prohibited AI practices; duty to work on AI literacy. | Art. 4 and 5 |
+| 2 August 2025 | Rules for general-purpose AI models; penalties; supervision. | Chapters V, VII, XII |
+| 27 July 2026 | The digital omnibus (Regulation (EU) 2026/1744) enters into force. | – |
+| 2 August 2026 | Transparency rules. | Art. 50 |
+| 2 December 2026 | End of the transition period for marking (watermarking) AI content by systems already on the market. | Art. 50(2) |
+| **2 December 2027** | **High-risk systems from Annex III, including education.** | Art. 6(2), 8–27 |
+| 2 August 2028 | High-risk systems in products (Annex I). | Art. 6(1) |
+
+**Postponed is not cancelled.** The digital omnibus did not abolish the high-risk rules, it only made them apply later. A university that acquires or builds a system now that assesses students must take into account that it has to meet all requirements in December 2027.
+
+**Supervision in the Netherlands.** The Netherlands opts for a system of several existing supervisory authorities, coordinated by the Dutch Data Protection Authority (AP) and the Dutch Authority for Digital Infrastructure (RDI). The Dutch implementation act for the AI Act was still in preparation in 2026. Which authority will be competent for education has not yet been settled.
+
+# The letter of the law: what is not allowed
+
+## The prohibitions (Article 5)
+
+Since 2 February 2025 the following AI applications have been prohibited throughout the EU. The ones in bold are most relevant to education.
+
+| Para. | Prohibited | Meaning for education |
+|:----|:-------------------|:-------------------------|
+| 1a | **Manipulation** using subliminal or deceptive techniques that materially distort behaviour and cause harm. | No AI that covertly steers students into choices that harm them. |
+| 1b | **Exploiting vulnerabilities** due to age, disability or socio-economic situation. | Extra care with young or vulnerable students. |
+| 1c | **Social scoring**: evaluating people based on behaviour or personal characteristics, leading to detrimental treatment in another context or out of proportion. | No "student score" based on behaviour that leads to disadvantage elsewhere. |
+| 1d | Predicting criminal offences based on profiling. | Not applicable. |
+| 1e | Untargeted scraping of facial images from the internet or CCTV for facial recognition databases. | Not applicable. |
+| 1f | **Emotion recognition in the workplace and in educational institutions**, except for medical or safety reasons. | No systems that infer students' emotions, attention or "engagement" from face, voice or body language, not even in online proctoring. Also applies to staff. |
+| 1g | **Biometric categorisation** to infer origin, political opinions, religion, sexual orientation etc. | Don't. |
+| 1h | Real-time remote biometric identification in public spaces for law enforcement. | Not applicable. |
+
+In February 2025 the European Commission published guidelines on these prohibitions, with examples. They show, among other things, that the ban on emotion recognition concerns **inferring emotions or intentions from biometric data** (face, voice, posture). A lecturer asking "how did you find the class?" or a student satisfaction survey is of course not covered.
+
+## Penalties
+
+Violating a prohibition can lead to a fine of up to 35 million euros or 7% of worldwide annual turnover (Art. 99). For other violations the maximum is lower. Member states decide whether and how public institutions can be fined.
+
+# The letter of the law: high risk in education
+
+## Which systems (Annex III, point 3)
+
+An AI system in education or vocational training is high-risk if it is **intended** for:
+
+a. determining **access or admission**, or assigning persons to educational institutions or programmes;
+b. **evaluating learning outcomes**, including when those outcomes are used to steer the learning process;
+c. assessing the **appropriate level of education** a person will receive or can access;
+d. **monitoring and detecting prohibited behaviour** of students during tests.
+
+Note two things:
+
+- **"Intended for"**: it concerns the purpose for which the system is made or deployed. A general chatbot is not "intended" for assessment. But if the programme does deploy it for that, that changes (see 3.2 on self-built tools).
+- **Point b goes beyond grades.** A system that evaluates student work in order to give feedback or choose the next assignment is also covered.
+
+## The exception (Article 6(3))
+
+A system from Annex III is **nevertheless not high-risk** if it poses no significant risk, because it does not materially influence the outcome of a decision. That is the case if the system only:
+
+a. performs a **narrow procedural task** (for example sorting or anonymising documents);
+b. **improves the result of a previously completed human activity** (for example improving the language of feedback a lecturer has already written);
+c. **detects patterns or deviations** in prior decisions, without replacing the human judgement or without that judgement being properly reviewed (for example: flagging that a lecturer assesses an item differently than for other students);
+d. performs a **preparatory task** for an assessment.
+
+But: a system that performs **profiling** of persons (analysing or predicting personal characteristics, such as study performance or behaviour) is always high-risk. And whoever relies on the exception must **document that assessment beforehand** and be able to show it to the supervisory authority (Art. 6(4)).
+
+**What does this mean for marking with AI?** If AI only prepares or checks the marking and the examiner assesses every outcome and sets the score, there is a sound basis for the exception (under b, c or d). The larger AI's share in the judgement, the weaker that basis. The condition "the examiner checks every outcome" in the vision (6.2) is therefore essential.
+
+## Obligations of the deployer (Article 26)
+
+If the university deploys a high-risk system, it must (from 2 December 2027):
+
+1. use the system **in accordance with the instructions** of the provider;
+2. assign **human oversight** to people who are competent, trained and authorised for it;
+3. ensure that the **input data** is relevant and sufficiently representative, to the extent the university controls it;
+4. **monitor** operation, and in case of risks or serious incidents inform the provider and the authority and stop use if necessary;
+5. keep the **logs** the system generates automatically for at least six months;
+6. inform **staff** before a high-risk system is deployed in the workplace;
+7. **inform students** that a high-risk system is used in decisions about them (para. 11);
+8. carry out a **data protection impact assessment** (DPIA) under the GDPR where necessary.
+
+In addition:
+
+- **Fundamental rights impact assessment (Art. 27).** Public bodies and private bodies providing public services must assess, before first use, what the system means for the fundamental rights of those affected. Education counts as a public service; a university must therefore assume this applies to it.
+- **Right to explanation (Art. 86).** Anyone affected by a decision based in part on a high-risk system from Annex III has the right to a clear explanation of the role of the system and the main elements of the decision.
+- **Complaint (Art. 85).** Anyone can lodge a complaint with the market surveillance authority.
+
+# The letter of the law: what always applies
+
+## AI literacy (Article 4)
+
+Providers and deployers take **measures to support the development of AI literacy** among their staff and others who deal with AI systems on their behalf. They take into account the knowledge, experience and training of those people and the context in which the systems are used.
+
+This text was amended in 2026 by the digital omnibus. Originally the organisation had to *ensure a sufficient level* of AI literacy. Now it is a duty of effort: the organisation must demonstrably work on it, but does not have to guarantee a certain level per person. The Commission and member states support organisations in this.
+
+**For a university this means:** work on training and knowledge sharing about AI for lecturers and support staff. Students do not fall under this duty (they do not work *on behalf of* the university), but including AI literacy in the learning outcomes is obvious for a programme and is also asked for by the NHL Stenden AI addendum.
+
+## Transparency (Article 50)
+
+Since 2 August 2026 these rules apply:
+
+| Para. | Who | What |
+|:---|:-----------------|:--------------------------|
+| 1 | Provider | An AI system that interacts with people (such as a chatbot) makes clear that it is AI, unless this is already obvious. |
+| 2 | Provider | AI-generated audio, images, video and text are marked in a machine-readable way (such as a watermark). |
+| 3 | Deployer | Whoever uses emotion recognition or biometric categorisation informs those affected. (In education, emotion recognition is prohibited.) |
+| 4 | Deployer | Whoever creates a **deepfake** (image, audio or video resembling existing persons, places or events that could appear authentic) discloses that it is artificial. Whoever **publishes AI text to inform the public on matters of public interest** also discloses this, unless a human has reviewed the text and takes editorial responsibility for it. |
+
+**For lecturers:**
+
+- A chatbot the programme offers to students must disclose that it is a chatbot.
+- A presentation with a **synthetic voice** that does not resemble an existing person is not a deepfake. A voice or video resembling a real lecturer (for example a *cloned* voice of yourself) is: state that it is artificial.
+- Teaching materials a lecturer makes with AI, such as readers, exercises, worked solutions and presentations, do **not** fall under paragraph 4. They are not a publication to inform the public on matters of public interest, and the lecturer reviews them and is editorially responsible for them. So there is **no disclosure duty**. Making readers with AI is allowed; the lecturer remains responsible for the correctness of the content.
+
+# The AI Act and the GDPR
+
+The AI Act and the General Data Protection Regulation (GDPR) apply **side by side**. For education, these GDPR points matter most:
+
+- **Legal basis and purpose limitation.** Students' personal data may only be processed with a valid legal basis and for a clear purpose. Entering it into an AI tool without agreements with the supplier usually does not fit.
+- **Data processing agreement.** If a supplier processes personal data on behalf of the university, a data processing agreement is needed. This is an important reason why a university does or does not approve tools.
+- **Automated decisions (GDPR Art. 22).** A person has the right not to be subject to a decision based solely on automated processing that significantly affects them. A grade determined entirely by AI conflicts with this.
+- **Transfers outside the EU.** Many AI providers are American. Transfer of personal data to the US is allowed under conditions (such as the EU-US Data Privacy Framework), but American companies fall under American law, which allows American government agencies to compel access to data under certain circumstances. This is the background of the advice on **sovereignty** in the vision (6.1).
+
+**Practical rule of thumb:** for personal data, only use tools the university has approved for that purpose. If you work with another tool, do not use personal data or anonymise first. Then the GDPR hardly comes into play, and only the AI Act remains.
+
+# General-purpose AI models
+
+ChatGPT, Copilot, Gemini and Claude run on **general-purpose AI models** (GPAI). Since 2 August 2025 the makers of those models must, among other things, keep technical documentation, provide information to those who use the model in their own system, have a policy to respect copyright, and publish a summary of the training data (Art. 53). For the largest models, extra requirements for safety and risk management apply (Art. 55).
+
+**For the university and lecturers:** these obligations lie with the makers, not with the users. Using such a chatbot for ordinary teaching tasks falls under minimal risk. That changes only if the chatbot is deployed for a high-risk purpose, such as independent assessment (chapter 6 and 3.2).
+
+# What is and isn't allowed: situations from our teaching
+
+| Situation | Risk level | Allowed? What do we watch out for? |
+|:-------------------|:----------|:------------------------------|
+| A student asks a chatbot for explanation or practice exercises. | Minimal (personal use) | Yes. The AI Act sets no requirements. Fraud and permitted use are regulated by the programme (OER, course guide). |
+| A lecturer makes teaching materials, exercises or presentations with AI. | Minimal | Yes. Don't enter personal data; check the material yourself. No disclosure duty. |
+| A presentation with a synthetic voice. | Minimal / transparency | Yes. If the voice resembles an existing person, state that it is artificial (Art. 50(4)). |
+| The programme offers students an AI chatbot for questions about a course. | Transparency | Yes. Make clear it is a chatbot (Art. 50(1)); GDPR agreements with the supplier. |
+| AI gives students feedback on their own initiative (the student pastes their own work into a chatbot). | Minimal (personal use) | Yes. Remind students: no personal data of others, check it yourself. |
+| The programme deploys a tool that evaluates student work and gives feedback or follow-up assignments. | **High** (Annex III, 3b) | Only with full compliance with Art. 26–27 (from 2 December 2027) and after review by the AI Compliance Team. |
+| AI prepares the marking or checks the assessment afterwards; the examiner assesses every outcome and sets the score. | Annex III, but probably exception Art. 6(3) | Yes, provided the work is anonymised (or in an approved tool) and the examiner genuinely forms the judgement. No information duty for anonymised work. |
+| AI assigns grades independently. | **High** + GDPR Art. 22 | No, not without full compliance. In practice: don't. |
+| An adaptive learning platform determines a student's level or route. | **High** (Annex III, 3b/3c) | Only with full compliance; also watch out for profiling. |
+| A system predicts which students will drop out. | Profiling; **high** if it affects access or level | Very cautious. Always GDPR (profiling, DPIA). A human decides on follow-up steps. |
+| AI proctoring in an online test. | **High** (Annex III, 3d) | Only with full compliance. With emotion or attention recognition: **prohibited**. |
+| An AI detector to determine whether a report was written with AI. | Possibly high (3b/3d) | The law does not prohibit it. But detectors are unreliable and can disadvantage certain groups: a result is not in itself proof. When in doubt, a conversation with the student. |
+| Cameras or software measuring students' attention or emotion in class. | **Prohibited** (Art. 5(1)(f)) | No. |
+| Selection at admission with AI. | **High** (Annex III, 3a) | Only with full compliance. |
+| Building your own AI tool that calculates or proposes internship assessments or grades. | **High**, and the programme becomes a **provider** (Art. 25) | Not feasible in practice. A tool without AI (fixed calculation rules) is not covered by the AI Act. |
+
+# The Applied Mathematics vision next to the law
+
+| Topic in the vision | What the law requires | Does the vision go further? |
+|:-------------------|:---------------------|:---------------------|
+| The human decides (6.3, agreement 7) | High risk in assessment; GDPR Art. 22. | Yes: the vision rules out decisions by AI entirely, even where the law would allow them under strict requirements. |
+| Marking with AI only as preparation or check (6.2) | Exception Art. 6(3), provided the human judgement remains leading. | No, aligns with the law. |
+| Emotion recognition, proctoring and AI detectors (6.3) | Emotion recognition prohibited; proctoring high-risk. | No: follows the law. On AI detectors, the vision only states that a result is not proof. |
+| Transparency (6.3) | Art. 50: chatbots and deepfakes. | No: follows Art. 50; no disclosure duty for teaching materials. That students account for their AI use in assignments is part of assessment (OER), not of the AI Act. |
+| AI literacy (7.4, next step 5) | Art. 4: duty of effort for staff. | Yes: also for students, as a learning goal. |
+| Anonymise personal data first and never use rejected tools; sovereignty (6.1) | GDPR; not in the AI Act. | No: follows the GDPR and university policy. |
+| Sustainability, equal opportunities (6.3) | General objectives (Art. 1, recitals). | No: follows NHL Stenden policy (AI addendum). |
+
+# Frequently asked questions
+
+**Does the AI Act allow us to use Claude (or ChatGPT)?**
+The AI Act does not ban brands or suppliers. Ordinary use for explanation, practice or teaching materials is minimal risk. Whether a tool is allowed within NHL Stenden is a question of GDPR, contracts and information security. The university decides on that (executive board, CIO office, CISO).
+
+**Is Copilot "AI-proof" then?**
+For the AI Act it makes no difference: Copilot, ChatGPT and Claude are all AI systems based on a general-purpose model. The difference lies in the agreements with the supplier (data processing agreement, data storage), not in the AI Act.
+
+**May we make readers and other teaching materials with AI?**
+Yes. Making teaching materials with AI is minimal risk. There is no disclosure duty: teaching materials are not a publication on matters of public interest, and the lecturer reviews them (Art. 50(4)). The lecturer does remain responsible for correctness, and copyright still applies: don't copy protected material from others. A disclosure duty applies only to images, audio or video that realistically resemble an existing person.
+
+**May AI mark an exam?**
+Not independently. AI may prepare or check marking if the examiner assesses every outcome and sets the score. Then there is a sound basis that it is not high-risk (Art. 6(3)). Anonymise the work, or use a tool the university has approved for this. For anonymised work there is no duty to inform students; of course you may.
+
+**Is AI feedback on student work high-risk?**
+That depends on who deploys the system and for what. A student who asks a chatbot for feedback: no. A system the programme deploys to evaluate student work and steer the learning process: yes (Annex III, 3b).
+
+**Does all this already apply?**
+The prohibitions and the duty to work on AI literacy have applied since February 2025, the transparency rules since August 2026. The high-risk rules for education apply from 2 December 2027.
+
+**May students use AI in an exam or assignment?**
+The AI Act says nothing about that. The programme regulates it in the OER and the course guide, with the examination board. The Applied Mathematics vision uses the two-track approach and the AI Assessment Scale for this (chapter 7 of the vision).
+
+**May we use an AI detector to detect fraud?**
+The law does not explicitly prohibit it, but such a system can be high-risk. Moreover, detectors are unreliable and can disadvantage, for example, students writing in a second language. The vision therefore opts for a conversation with the student when in doubt.
+
+**What if a student disagrees with an assessment in which AI was used?**
+The normal route remains: inspection, a conversation with the examiner, objection or appeal to the examination board. With a high-risk system, the student also has a right to explanation (Art. 86). Because in the vision the examiner always decides, they can also explain the assessment without AI.
+
+**Who is liable if things go wrong?**
+The provider is responsible for the system, the deployer (the university) for its use. For a student's assessment the examiner remains responsible, with or without AI.
+
+**Who supervises?**
+In the Netherlands supervision is divided among existing authorities, coordinated by the Dutch Data Protection Authority and the RDI. The Dutch implementation act was still in preparation in 2026.
+
+# References {.unnumbered}
+
+::: {.hangindent}
+European Commission (2025, 4 February). *Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689.* C(2025) 884.
+
+European Commission (2025, 6 February). *Guidelines on the definition of an artificial intelligence system established by Regulation (EU) 2024/1689.* C(2025) 924.
+
+High-Level Expert Group on AI (2019). *Ethics guidelines for trustworthy AI.* European Commission.
+
+Rijksoverheid (2026, 20 April). *Kabinet zet stap met toezicht op Europese AI-regels* (consultation on the Dutch AI Act implementation act). <https://www.rijksoverheid.nl/actueel/nieuws/2026/04/20/kabinet-zet-stap-met-toezicht-op-europese-ai-regels>
+
+Regulation (EU) 2016/679 (General Data Protection Regulation, GDPR). *Official Journal of the European Union*, L 119.
+
+Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). *Official Journal of the European Union*, L, 12 July 2024. <https://eur-lex.europa.eu/eli/reg/2024/1689/oj>
+
+Regulation (EU) 2026/1744 amending Regulation (EU) 2024/1689 (digital omnibus on AI). *Official Journal of the European Union*, 24 July 2026. <https://eur-lex.europa.eu/eli/reg/2026/1744/oj>
+
+NHL Stenden University of Applied Sciences (2026, 20 October). *AI in Design Based Education: Addendum bij het OO&I-beleid.*
+
+Booij, N. (2026, 14 December). *Visie op AI in het onderwijs – Opleiding Toegepaste Wiskunde*, version 0.5 (proposal for discussion). NHL Stenden University of Applied Sciences.
+:::

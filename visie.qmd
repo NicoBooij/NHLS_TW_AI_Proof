@@ -446,7 +446,7 @@ Deze handreiking is een uitwerking van het vierstappenmodel uit hoofdstuk 5. Beg
 
 # Bijlage C  Toetsing aan de AI-verordening {.unnumbered}
 
-Versie 0.3 is getoetst aan de Europese AI-verordening (Verordening (EU) 2024/1689). Dit is geen juridisch advies; de conclusies worden voorgelegd aan het AI Compliance Team van NHL Stenden. De paragraafnummers in de tabel volgen versie 0.5.
+Versie 0.3 is getoetst aan de Europese AI-verordening (Verordening (EU) 2024/1689). Dit is geen juridisch advies; de conclusies worden voorgelegd aan het AI Compliance Team van NHL Stenden. Hoe de toetsing is gedaan en wat die aan de visie veranderde, staat op de pagina [De visie getoetst aan de AI-verordening](toets-ai-verordening.qmd). De paragraafnummers in de tabel volgen versie 0.5.
 
 | Bepaling | Wat de wet vraagt | Verwerking in deze visie |
 |:-------------|:-------------------|:-------------------|

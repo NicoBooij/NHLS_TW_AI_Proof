@@ -104,10 +104,21 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./visie.html"> 
 <span class="menu-text">AI-visie (v0.5)</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./ai-verordening.html"> 
-<span class="menu-text">AI-verordening</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-verordening" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">AI-verordening</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ai-verordening">    
+        <li>
+    <a class="dropdown-item" href="./ai-verordening.html">
+ <span class="dropdown-text">Uitleg van de wet</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./toets-ai-verordening.html">
+ <span class="dropdown-text">De visie getoetst aan de wet</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-waaier" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">AI-waaier</span>
@@ -129,6 +140,10 @@ ul.task-list li input[type="checkbox"] {
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./en/index.html"> 
+<span class="menu-text">English</span></a>
+  </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/NicoBooij/NHLS_TW_AI_Proof"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
@@ -214,7 +229,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="verdiep" class="level3 kaart">
 <h3 class="anchored" data-anchor-id="verdiep">Verdiep</h3>
-<p><a href="./ai-verordening.html">De AI-verordening in het onderwijs</a>: wat zegt de Europese wet echt, en wat niet? En <a href="./waaier-docenten.html">de AI-waaier van Npuls</a>, vertaald naar TW, <a href="./waaier-docenten.html">voor docenten</a> en <a href="./waaier-studenten.html">voor studenten</a>, met een toets aan de visie.</p>
+<p><a href="./ai-verordening.html">De AI-verordening in het onderwijs</a>: wat zegt de Europese wet echt, en wat niet? <a href="./toets-ai-verordening.html">De visie getoetst aan de AI-verordening</a>. En <a href="./waaier-docenten.html">de AI-waaier van Npuls</a>, vertaald naar TW, <a href="./waaier-docenten.html">voor docenten</a> en <a href="./waaier-studenten.html">voor studenten</a>, met een toets aan de visie.</p>
 </section>
 <section id="reageer" class="level3 kaart">
 <h3 class="anchored" data-anchor-id="reageer">Reageer</h3>
@@ -256,6 +271,17 @@ ul.task-list li input[type="checkbox"] {
 </section>
 
 </main> <!-- /main -->
+<script>
+// Taalknop: link naar dezelfde pagina in de andere taal (zelfde bestandsnaam in / en /en/)
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('nav a.nav-link').forEach(function (a) {
+    var t = (a.textContent || '').trim();
+    if (t === 'English') { a.setAttribute('href', 'en/' + page); }
+    if (t === 'Nederlands') { a.setAttribute('href', '../' + page); }
+  });
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

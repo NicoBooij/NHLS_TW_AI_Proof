@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Nico Booij, lecturer in Applied Mathematics">
+<meta name="dcterms.date" content="2026-12-14">
+
+<title>Vision on AI in education – Applied Mathematics: AI-proof</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="stijl.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Applied Mathematics: AI-proof</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./visie.html" aria-current="page"> 
+<span class="menu-text">AI vision (v0.5)</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-eu-ai-act" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">EU AI Act</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-eu-ai-act">    
+        <li>
+    <a class="dropdown-item" href="./ai-verordening.html">
+ <span class="dropdown-text">The law explained</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./toets-ai-verordening.html">
+ <span class="dropdown-text">The vision checked against the law</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-fan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">AI fan</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ai-fan">    
+        <li>
+    <a class="dropdown-item" href="./waaier-docenten.html">
+ <span class="dropdown-text">For lecturers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./waaier-studenten.html">
+ <span class="dropdown-text">For students</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./meedoen.html"> 
+<span class="menu-text">Join the discussion</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./../index.html"> 
+<span class="menu-text">Nederlands</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/NicoBooij/NHLS_TW_AI_Proof"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#summary" id="toc-summary" class="nav-link active" data-scroll-target="#summary">Summary</a></li>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction"><span class="header-section-number">1</span> Introduction</a>
+  <ul class="collapse">
+  <li><a href="#background" id="toc-background" class="nav-link" data-scroll-target="#background"><span class="header-section-number">1.1</span> Background</a></li>
+  <li><a href="#purpose-and-status-of-this-document" id="toc-purpose-and-status-of-this-document" class="nav-link" data-scroll-target="#purpose-and-status-of-this-document"><span class="header-section-number">1.2</span> Purpose and status of this document</a></li>
+  <li><a href="#audience" id="toc-audience" class="nav-link" data-scroll-target="#audience"><span class="header-section-number">1.3</span> Audience</a></li>
+  <li><a href="#reading-guide" id="toc-reading-guide" class="nav-link" data-scroll-target="#reading-guide"><span class="header-section-number">1.4</span> Reading guide</a></li>
+  </ul></li>
+  <li><a href="#vision-and-mission" id="toc-vision-and-mission" class="nav-link" data-scroll-target="#vision-and-mission"><span class="header-section-number">2</span> Vision and mission</a>
+  <ul class="collapse">
+  <li><a href="#vision" id="toc-vision" class="nav-link" data-scroll-target="#vision"><span class="header-section-number">2.1</span> Vision</a></li>
+  <li><a href="#mission" id="toc-mission" class="nav-link" data-scroll-target="#mission"><span class="header-section-number">2.2</span> Mission</a></li>
+  <li><a href="#what-the-vision-is-not" id="toc-what-the-vision-is-not" class="nav-link" data-scroll-target="#what-the-vision-is-not"><span class="header-section-number">2.3</span> What the vision is not</a></li>
+  </ul></li>
+  <li><a href="#three-principles" id="toc-three-principles" class="nav-link" data-scroll-target="#three-principles"><span class="header-section-number">3</span> Three principles</a>
+  <ul class="collapse">
+  <li><a href="#ai-strengthens-thinking-but-does-not-take-it-over" id="toc-ai-strengthens-thinking-but-does-not-take-it-over" class="nav-link" data-scroll-target="#ai-strengthens-thinking-but-does-not-take-it-over"><span class="header-section-number">3.1</span> AI strengthens thinking, but does not take it over</a></li>
+  <li><a href="#the-student-owns-the-work" id="toc-the-student-owns-the-work" class="nav-link" data-scroll-target="#the-student-owns-the-work"><span class="header-section-number">3.2</span> The student owns the work</a></li>
+  <li><a href="#the-learning-process-counts-not-just-the-end-product" id="toc-the-learning-process-counts-not-just-the-end-product" class="nav-link" data-scroll-target="#the-learning-process-counts-not-just-the-end-product"><span class="header-section-number">3.3</span> The learning process counts, not just the end product</a></li>
+  <li><a href="#a-point-of-attention-ai-overproduction" id="toc-a-point-of-attention-ai-overproduction" class="nav-link" data-scroll-target="#a-point-of-attention-ai-overproduction"><span class="header-section-number">3.4</span> A point of attention: AI overproduction</a></li>
+  </ul></li>
+  <li><a href="#thinking-skills-what-do-we-protect-what-do-we-strengthen" id="toc-thinking-skills-what-do-we-protect-what-do-we-strengthen" class="nav-link" data-scroll-target="#thinking-skills-what-do-we-protect-what-do-we-strengthen"><span class="header-section-number">4</span> Thinking skills: what do we protect, what do we strengthen?</a></li>
+  <li><a href="#working-with-ai-the-four-step-model" id="toc-working-with-ai-the-four-step-model" class="nav-link" data-scroll-target="#working-with-ai-the-four-step-model"><span class="header-section-number">5</span> Working with AI: the four-step model</a>
+  <ul class="collapse">
+  <li><a href="#the-four-steps" id="toc-the-four-steps" class="nav-link" data-scroll-target="#the-four-steps"><span class="header-section-number">5.1</span> The four steps</a></li>
+  <li><a href="#how-do-we-make-it-concrete" id="toc-how-do-we-make-it-concrete" class="nav-link" data-scroll-target="#how-do-we-make-it-concrete"><span class="header-section-number">5.2</span> How do we make it concrete?</a></li>
+  </ul></li>
+  <li><a href="#responsible-ai-use-privacy-data-and-ethics" id="toc-responsible-ai-use-privacy-data-and-ethics" class="nav-link" data-scroll-target="#responsible-ai-use-privacy-data-and-ethics"><span class="header-section-number">6</span> Responsible AI use: privacy, data and ethics</a>
+  <ul class="collapse">
+  <li><a href="#privacy-and-data-protection" id="toc-privacy-and-data-protection" class="nav-link" data-scroll-target="#privacy-and-data-protection"><span class="header-section-number">6.1</span> Privacy and data protection</a></li>
+  <li><a href="#ownership-of-data-and-work" id="toc-ownership-of-data-and-work" class="nav-link" data-scroll-target="#ownership-of-data-and-work"><span class="header-section-number">6.2</span> Ownership of data and work</a></li>
+  <li><a href="#ethical-questions" id="toc-ethical-questions" class="nav-link" data-scroll-target="#ethical-questions"><span class="header-section-number">6.3</span> Ethical questions</a></li>
+  <li><a href="#agreements-in-brief" id="toc-agreements-in-brief" class="nav-link" data-scroll-target="#agreements-in-brief"><span class="header-section-number">6.4</span> Agreements in brief</a></li>
+  </ul></li>
+  <li><a href="#consequences-for-teaching-and-assessment" id="toc-consequences-for-teaching-and-assessment" class="nav-link" data-scroll-target="#consequences-for-teaching-and-assessment"><span class="header-section-number">7</span> Consequences for teaching and assessment</a>
+  <ul class="collapse">
+  <li><a href="#two-tracks-assessment-with-and-without-ai" id="toc-two-tracks-assessment-with-and-without-ai" class="nav-link" data-scroll-target="#two-tracks-assessment-with-and-without-ai"><span class="header-section-number">7.1</span> Two tracks: assessment with and without AI</a></li>
+  <li><a href="#more-kinds-of-evidence-of-learning" id="toc-more-kinds-of-evidence-of-learning" class="nav-link" data-scroll-target="#more-kinds-of-evidence-of-learning"><span class="header-section-number">7.2</span> More kinds of evidence of learning</a></li>
+  <li><a href="#clear-instructions-with-every-assignment" id="toc-clear-instructions-with-every-assignment" class="nav-link" data-scroll-target="#clear-instructions-with-every-assignment"><span class="header-section-number">7.3</span> Clear instructions with every assignment</a></li>
+  <li><a href="#the-role-of-the-lecturer" id="toc-the-role-of-the-lecturer" class="nav-link" data-scroll-target="#the-role-of-the-lecturer"><span class="header-section-number">7.4</span> The role of the lecturer</a></li>
+  <li><a href="#how-lecturers-use-ai-themselves" id="toc-how-lecturers-use-ai-themselves" class="nav-link" data-scroll-target="#how-lecturers-use-ai-themselves"><span class="header-section-number">7.5</span> How lecturers use AI themselves</a></li>
+  <li><a href="#how-we-support-students" id="toc-how-we-support-students" class="nav-link" data-scroll-target="#how-we-support-students"><span class="header-section-number">7.6</span> How we support students</a></li>
+  </ul></li>
+  <li><a href="#alignment-with-nhl-stenden-policy" id="toc-alignment-with-nhl-stenden-policy" class="nav-link" data-scroll-target="#alignment-with-nhl-stenden-policy"><span class="header-section-number">8</span> Alignment with NHL Stenden policy</a></li>
+  <li><a href="#proposed-next-steps" id="toc-proposed-next-steps" class="nav-link" data-scroll-target="#proposed-next-steps"><span class="header-section-number">9</span> Proposed next steps</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#appendix-a-glossary" id="toc-appendix-a-glossary" class="nav-link" data-scroll-target="#appendix-a-glossary">Appendix A Glossary</a></li>
+  <li><a href="#appendix-b-guide-for-students" id="toc-appendix-b-guide-for-students" class="nav-link" data-scroll-target="#appendix-b-guide-for-students">Appendix B Guide for students</a>
+  <ul class="collapse">
+  <li><a href="#b.1-for-beginners" id="toc-b.1-for-beginners" class="nav-link" data-scroll-target="#b.1-for-beginners">B.1 For beginners</a></li>
+  <li><a href="#b.2-for-advanced-students" id="toc-b.2-for-advanced-students" class="nav-link" data-scroll-target="#b.2-for-advanced-students">B.2 For advanced students</a></li>
+  </ul></li>
+  <li><a href="#appendix-c-check-against-the-ai-act" id="toc-appendix-c-check-against-the-ai-act" class="nav-link" data-scroll-target="#appendix-c-check-against-the-ai-act">Appendix C Check against the AI Act</a></li>
+  <li><a href="#appendix-d-thinking-skills-and-ai" id="toc-appendix-d-thinking-skills-and-ai" class="nav-link" data-scroll-target="#appendix-d-thinking-skills-and-ai">Appendix D Thinking skills and AI</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Vision on AI in education</h1>
+<p class="subtitle lead">Applied Mathematics programme – AI strengthens critical thinking, but does not take it over</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Nico Booij, lecturer in Applied Mathematics </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">14 December 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Warning</span>Status: proposal for discussion
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This is version 0.5 (14 December 2026) of a <strong>proposal</strong> for the vision of the Applied Mathematics programme (Academy of Technology &amp; Design). The vision has not yet been adopted. Responses are welcome: see <a href="./meedoen.html">Join the discussion</a>. This is a translation of the <a href="../visie.html">Dutch original</a>; where they differ, the Dutch text prevails.</p>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Version history
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 19%">
+<col style="width: 65%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Version</th>
+<th style="text-align: left;">Date</th>
+<th style="text-align: left;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0.1</td>
+<td style="text-align: left;">30-01-2026</td>
+<td style="text-align: left;">First draft: vision and mission, overview of thinking skills, step-by-step plans for beginners and advanced students.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.2</td>
+<td style="text-align: left;">22-10-2026</td>
+<td style="text-align: left;">Rewritten vision: strengthening thinking instead of outsourcing it, intellectual ownership, process before product, four-step model, consequences for assessment.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0.3</td>
+<td style="text-align: left;">09-12-2026</td>
+<td style="text-align: left;">Comments from the programme coordinator processed: plainer language and a glossary, examples from different educational contexts, new chapter on responsible AI use (privacy, data, ethics). Alignment with the AI addendum to the university’s education policy added.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">0.4</td>
+<td style="text-align: left;">10-12-2026</td>
+<td style="text-align: left;">Checked against the AI Act (appendix C) and advice from the university’s information security office processed: sovereignty, high risk in assessment and feedback, no emotion recognition, AI only to prepare marking with the score set by the examiner, AI literacy, transparency under Art. 50.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">0.5</td>
+<td style="text-align: left;">14-12-2026</td>
+<td style="text-align: left;">Conversation with a colleague processed: critical thinking defined, sources added, no fraud hunting (“transparent where possible, trust beyond that”), making concrete how we work and what we expect from students, AI use by lecturers (<em>human in the loop</em>) and support for students, AI overproduction, equal opportunities with paid AI. The table of thinking skills moved to appendix D.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<section id="summary" class="level1 unnumbered">
+<h1 class="unnumbered">Summary</h1>
+<p>AI tools such as chatbots produce a worked solution, a piece of code or an entire report in a few seconds. That offers opportunities for learning, but also a big risk: a student can leave the thinking to the computer and learn nothing themselves. This already happens often, among students and lecturers alike. This vision describes how the Applied Mathematics programme deals with it.</p>
+<div class="kader">
+<p><strong>Vision and mission in brief</strong></p>
+<p>Vision: we use AI deliberately to strengthen students’ critical thinking and to speed up learning. We do not hand over to AI the thinking steps a student needs to learn.</p>
+<p>Mission: we teach students to use AI as a critical sparring partner in mathematical reasoning, modelling, programming and data analysis. The student remains full owner of their own work and shows the learning process step by step.</p>
+<p>Attitude: where possible we are transparent about AI use, students <em>and</em> lecturers; beyond that, we trust each other.</p>
+</div>
+<p><strong>Three principles</strong> (chapter 3):</p>
+<ol type="1">
+<li><strong>AI strengthens thinking, but does not take it over.</strong> AI may help with explanation, feedback and checking; the thinking step the student needs to learn, the student does.</li>
+<li><strong>The student owns the work.</strong> With or without AI, the student can explain and defend every step, and checks what AI produces.</li>
+<li><strong>The learning process counts, not just the end product.</strong> Progress is made visible and discussed regularly.</li>
+</ol>
+<p><strong>What does this mean in practice?</strong></p>
+<ul>
+<li><strong>Critical thinking</strong> is central: judging assumptions, reasoning and outcomes, including those of AI. We protect the thinking skills at the core of the discipline and strengthen others with AI (chapters 2 and 4).</li>
+<li>Students work with a <strong>four-step model</strong>: think first, then spar purposefully with AI, then check and understand, and finally share and account for the work. Chapter 5 shows how we make this concrete in every module and every assignment.</li>
+<li><strong>No fraud hunting.</strong> AI detectors don’t work and almost everyone uses AI. The question is not <em>whether</em> a student used AI, but whether the student owns the work (chapters 2 and 7).</li>
+<li><strong>Responsible use</strong> comes first: personal data and confidential company data never go into tools the university has rejected, and are anonymised first where possible; respect for copyright, attention to bias, equal opportunities and sustainability. AI never makes a decision about students: there is always a human overseeing it (<em>human in the loop</em>), and the lecturer is ultimately responsible (chapter 6). We follow the law and university policy, without adding rules of our own. The vision has been checked against the European AI Act (appendix C).</li>
+<li>In <strong>assessment</strong> we combine supervised tests without AI with assignments where AI is allowed, and we look more at the process: intermediate products, conversations and oral explanations. What we expect from students is set out in the Education and Examination Regulations (<em>OER</em>) and the course guide of each module and in every assignment form (chapter 7).</li>
+<li><strong>Lecturers</strong> use AI themselves like a new colleague: handy, but everything is checked. They are open about it, as an example to students, and they support students in every course in using AI well (chapter 7).</li>
+<li>The vision aligns with the <strong>AI addendum to the university’s education policy</strong> (NHL Stenden, 2026) and with the expectations of the NVAO, the Dutch-Flemish accreditation organisation (chapter 8).</li>
+</ul>
+<p>Difficult terms are explained in the glossary (appendix A).</p>
+</section>
+<section id="introduction" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> Introduction</h1>
+<section id="background" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="background"><span class="header-section-number">1.1</span> Background</h2>
+<p>Artificial intelligence (AI), and especially generative AI that produces text, code and calculations, has quickly become part of the daily lives of students and of the professional field. For a programme centred on reasoning, modelling, calculating and programming, that is a major change. Many of the tasks our students practise can be carried out by an AI tool in seconds, convincingly and increasingly also correctly. How well depends strongly on the AI tool used.</p>
+<p>In the addendum <em>AI in Design Based Education</em> (20-10-2026), NHL Stenden asks every programme to recalibrate its vision on learning, assessment and education and to integrate AI thoughtfully into the curriculum (NHL Stenden, 2026, pp.&nbsp;3–4 and 7–10). The NVAO also expects programmes to “make conscious and proportionate choices in dealing with GenAI” and takes those choices into account in accreditation (NHL Stenden, 2026, pp.&nbsp;4–5). With the Applied Mathematics accreditation in 2027 in view, a worked-out vision is also necessary.</p>
+</section>
+<section id="purpose-and-status-of-this-document" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="purpose-and-status-of-this-document"><span class="header-section-number">1.2</span> Purpose and status of this document</h2>
+<p>This document is a <strong>proposal</strong> for the vision of the Applied Mathematics programme on the use of AI in education. It grew out of everyday teaching practice in mathematics, statistics and programming (R and Python) and has been discussed with the coordinator and with colleagues. The proposal is intended as a starting point for the discussion in the programme team; it has not yet been adopted. Chapter 9 describes the proposed next steps.</p>
+</section>
+<section id="audience" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="audience"><span class="header-section-number">1.3</span> Audience</h2>
+<p>The document is written for lecturers and students of the programme, and for the programme committee, the examination board, management and partners in the professional field. It is deliberately written in plain language, so that readers without a background in educational science or AI can follow it.</p>
+</section>
+<section id="reading-guide" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="reading-guide"><span class="header-section-number">1.4</span> Reading guide</h2>
+<ul>
+<li>Chapter 2 gives the vision and mission, explained in plain words, and what we mean by critical thinking.</li>
+<li>Chapter 3 describes the three principles and one point of attention: AI overproduction.</li>
+<li>Chapter 4 shows which thinking skills we protect and which we strengthen with AI.</li>
+<li>Chapter 5 describes the four-step model and how we make it concrete in modules and assignments.</li>
+<li>Chapter 6 is about responsible AI use: privacy, data protection, data ownership and ethics.</li>
+<li>Chapter 7 describes the consequences for teaching and assessment, the role of the lecturer, AI use by lecturers and support for students.</li>
+<li>Chapter 8 shows how the vision aligns with NHL Stenden policy; chapter 9 gives the next steps.</li>
+<li>Appendix A contains a glossary, appendix B a guide for students, appendix C the check against the AI Act and appendix D an extended table of thinking skills.</li>
+</ul>
+</section>
+</section>
+<section id="vision-and-mission" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Vision and mission</h1>
+<section id="vision" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="vision"><span class="header-section-number">2.1</span> Vision</h2>
+<div class="kader">
+<p><strong>Vision</strong></p>
+<p>We use AI deliberately to strengthen students’ critical thinking and to speed up learning. We do not hand over to AI the thinking steps a student needs to learn.</p>
+</div>
+<p><strong>In plain words:</strong> for us, AI is a tool for learning to think better, not a machine that replaces the student’s thinking. AI may explain, give feedback, show alternatives and help find errors. But the understanding, choosing and reasoning are done by the student, because that is exactly what an applied mathematician must be able to do in the professional field.</p>
+<p><strong>What do we mean by critical thinking?</strong> Critical thinking is reasonable, reflective thinking focused on deciding what to believe or do (Ennis, 2011). For an applied mathematician this means:</p>
+<ul>
+<li>recognising assumptions and checking whether they hold;</li>
+<li>checking a line of reasoning, derivation or calculation step by step;</li>
+<li>judging whether an outcome is plausible, for example with an estimate or an edge case;</li>
+<li>deliberately choosing which method or model fits a question, and being able to justify that choice.</li>
+</ul>
+<p>Precisely this ability is needed to judge the output of AI. That is why the addendum names critical thinking as one of the thinking processes a programme can protect (NHL Stenden, 2026, pp.&nbsp;8–9).</p>
+<p><strong>What do we mean by “the thinking steps a student needs to learn”?</strong> That is the thinking that is the learning goal of an assignment: in an exercise on limits, determining the limit itself; in a statistics assignment, choosing the right test and interpreting the result; in a modelling assignment, translating the practical question into a model. Other work, such as looking up an error message or formatting a text, may be taken over by AI.</p>
+</section>
+<section id="mission" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="mission"><span class="header-section-number">2.2</span> Mission</h2>
+<div class="kader">
+<p><strong>Mission</strong></p>
+<p>We teach students to use AI as a critical sparring partner in mathematical reasoning, modelling, programming and data analysis. The student remains full owner of their own work and shows the learning process step by step.</p>
+</div>
+<p><strong>In plain words:</strong> a sparring partner is someone you exchange ideas with and who keeps you sharp, but who does not do the work for you. At the same time we know: AI <em>can</em> do the work, and often does. That is precisely why how you use AI is a deliberate choice. Students learn to use AI this way: as a conversation partner that answers questions and asks questions back, and whose output they check critically themselves. They regularly show how their work comes about, so that lecturers and fellow students can look along and think along.</p>
+</section>
+<section id="what-the-vision-is-not" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="what-the-vision-is-not"><span class="header-section-number">2.3</span> What the vision is not</h2>
+<ul>
+<li><strong>Not a ban.</strong> We do not ban AI where the professional field uses it; students should learn to work with it well.</li>
+<li><strong>Not a free pass.</strong> The intention is not that AI does the work and the student copies the answer without understanding it.</li>
+<li><strong>Not a fraud hunt.</strong> We spend no time detecting AI use: AI detectors are unreliable and almost everyone uses AI. The question is not <em>whether</em> a student used AI, but whether the student owns the work: can the student explain and defend it? The addendum also says the solution lies not in more control and fraud detection, but in good assessment design (NHL Stenden, 2026, p.&nbsp;9). Our starting point: <strong>transparent where possible, and trust beyond that.</strong></li>
+<li><strong>Not mathematics without effort.</strong> Learning still takes effort; AI can make learning faster and richer, not unnecessary.</li>
+<li><strong>Not a replacement for the lecturer.</strong> The lecturer remains the expert, coach and assessor, and is ultimately responsible. AI can make mistakes; when in doubt, the student discusses it with the lecturer.</li>
+</ul>
+</section>
+</section>
+<section id="three-principles" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Three principles</h1>
+<section id="ai-strengthens-thinking-but-does-not-take-it-over" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="ai-strengthens-thinking-but-does-not-take-it-over"><span class="header-section-number">3.1</span> AI strengthens thinking, but does not take it over</h2>
+<p>The biggest risk of AI in education is not fraud, but <strong>outsourcing thinking steps</strong> (known in the literature as <em>cognitive offloading</em>; Risko &amp; Gilbert, 2016). By this we mean that a student leaves a thinking step they should learn themselves to AI without thinking. The result looks good, but the student did not come up with it and often does not understand it. This creates an illusion of understanding, while the student’s own skills actually decline.</p>
+<p>Research shows this risk is real, especially in mathematics. In a field experiment with nearly a thousand high-school students, students with a standard chatbot did much better on the practice exercises, but on the test without AI they scored worse than students who had no chatbot. With a chatbot set up to give hints and explanations instead of answers, that disadvantage largely disappeared (Bastani et al., 2025). In a study of 666 participants, heavy AI use was also associated with less critical thinking, through the outsourcing of thinking steps (Gerlich, 2025).</p>
+<p>Not all outsourcing is bad. A calculator or a statistics package also takes over work, leaving the student time for the real thinking. The NHL Stenden addendum also notes this: those who let AI support simple tasks have more room for critical and creative thinking (NHL Stenden, 2026, pp.&nbsp;20–21). It goes wrong when the student outsources precisely the thinking step that is the goal of the assignment.</p>
+<p>Used well, AI does the opposite and strengthens learning:</p>
+<ul>
+<li><strong>Faster feedback:</strong> the student gets an immediate response to a line of reasoning, a calculation or a piece of code, and does not have to wait until the next class.</li>
+<li><strong>More depth:</strong> the student can quickly compare different solution methods side by side.</li>
+<li><strong>Better thinking about one’s own thinking:</strong> by asking AI to justify a solution step by step, and checking for themselves whether that reasoning holds, the student learns to monitor their own thinking process (<em>metacognition</em>).</li>
+</ul>
+</section>
+<section id="the-student-owns-the-work" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="the-student-owns-the-work"><span class="header-section-number">3.2</span> The student owns the work</h2>
+<p>For all assignments, code and analyses one clear agreement applies: <strong>the student owns one hundred percent of the end product</strong>. It does not matter whether a line of code, a formula or a piece of text was produced with or without AI. This means:</p>
+<ul>
+<li><strong>Being able to explain.</strong> If a student cannot explain why a model was chosen, what a piece of code does or which assumptions underlie a calculation, the student does not (yet) master the material.</li>
+<li><strong>Checking critically.</strong> AI can make mistakes that sound very convincing; this is called <em>hallucinating</em>. Not every error can be found by a student, but the student is aware of this risk and does not accept an outcome without checking.</li>
+<li><strong>Being open about use.</strong> The student states which AI tool was used, for what, and how the outcome was checked (see 5.2 and chapter 6).</li>
+</ul>
+</section>
+<section id="the-learning-process-counts-not-just-the-end-product" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="the-learning-process-counts-not-just-the-end-product"><span class="header-section-number">3.3</span> The learning process counts, not just the end product</h2>
+<p>With today’s AI tools, a student can do nothing for weeks and have an acceptable-looking report produced the night before the deadline. As lecturers we therefore cannot and will not assess only the final report. The focus shifts from the <strong>end product</strong> to the <strong>learning process</strong>:</p>
+<ol type="1">
+<li><strong>Regularly visible work.</strong> No big deliveries out of nowhere, but progress built up step by step and shown regularly: code, data explorations, mathematical derivations. The work is improved in repeated rounds (<em>iterative</em> work).</li>
+<li><strong>Sharing experiences in the group.</strong> Students discuss not only <em>what</em> they did, but also <em>how</em>: what did they let AI do, what did they do themselves, and how did they check it? Which question to AI brought clarity? How did fellow students approach a similar problem?</li>
+<li><strong>Feedback during learning.</strong> The conversation in class, the working sessions and the oral explanations give the best picture of what a student can do. These <em>formative</em> moments do not count towards the grade, but help the student move forward.</li>
+</ol>
+</section>
+<section id="a-point-of-attention-ai-overproduction" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="a-point-of-attention-ai-overproduction"><span class="header-section-number">3.4</span> A point of attention: AI overproduction</h2>
+<p>AI makes it very easy to produce a lot: long reports, extra exercises, extensive feedback, entire readers. This happens a lot in practice, among students <em>and</em> lecturers. But more text is not more learning. The reader, whether a lecturer, a student or a client, has limited time, and a long AI text can hide the absence of one’s own thinking. That is why we choose <strong>quality over quantity</strong>:</p>
+<ul>
+<li>Assignments ask for the essence: a maximum length, a short conclusion, a one-page advice.</li>
+<li>Students learn to cut AI output down to what really matters.</li>
+<li>Lecturers who use AI to make teaching materials or feedback consciously choose what students really need.</li>
+</ul>
+</section>
+</section>
+<section id="thinking-skills-what-do-we-protect-what-do-we-strengthen" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Thinking skills: what do we protect, what do we strengthen?</h1>
+<p>Thinking skills (also called <em>cognitive skills</em>) are the skills we use to process information, solve problems, make decisions and learn. The addendum explicitly asks every programme: which thinking processes do we want to <strong>protect</strong>, and which can actually be <strong>strengthened</strong> with AI (NHL Stenden, 2026, pp.&nbsp;8–9)? This chapter gives our answer for Applied Mathematics. That answer is not without consequences: what we protect, we assess without AI under supervision (track 1, section 7.1); what we strengthen, we practise and assess <em>with</em> AI (track 2).</p>
+<div class="kader">
+<p><strong>Protect: the student must be able to do this, also without AI</strong></p>
+<ul>
+<li><strong>Logical reasoning:</strong> building up a derivation or calculation and checking it step by step.</li>
+<li><strong>Critical thinking:</strong> judging assumptions and outcomes, including those of AI (see 2.1).</li>
+<li><strong>Modelling:</strong> translating a practical question into a mathematical or statistical model.</li>
+<li><strong>Deciding:</strong> choosing a method or model and justifying that choice.</li>
+<li><strong>Reflecting:</strong> knowing what you do and do not understand (<em>metacognition</em>).</li>
+</ul>
+<p><strong>Strengthen: here AI may help</strong></p>
+<ul>
+<li><strong>Processing information:</strong> having difficult theory explained in a different way.</li>
+<li><strong>Solving problems:</strong> quickly exploring and comparing different approaches.</li>
+<li><strong>Creative thinking:</strong> having other angles and applications suggested.</li>
+<li><strong>Programming:</strong> understanding error messages, improving code, looking up documentation.</li>
+<li><strong>Processing feedback:</strong> getting immediate feedback on one’s own reasoning, code or text.</li>
+</ul>
+</div>
+<p>The classification is based on the thinking processes named in the addendum (analytical, creative and critical thinking, reflection, professional conduct and processing feedback; NHL Stenden, 2026, p.&nbsp;9) and on the first version of this vision. For each module, the lecturer decides which of these skills are central (see 5.2). Appendix D gives a more extensive explanation per thinking skill: what it is, how AI can help and what the pitfall is with passive use.</p>
+</section>
+<section id="working-with-ai-the-four-step-model" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Working with AI: the four-step model</h1>
+<section id="the-four-steps" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="the-four-steps"><span class="header-section-number">5.1</span> The four steps</h2>
+<p>To put the principles into practice, students work in four steps. The model is simple enough for a first-year student and remains useful up to graduation.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 53%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Step</th>
+<th style="text-align: left;">What does the student do?</th>
+<th style="text-align: left;">Question to ask yourself</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Think first</strong></td>
+<td style="text-align: left;">Before asking AI anything, the student puts the problem on paper: what is given, what is asked, which quantities and constraints are there, what outcome do I expect?</td>
+<td style="text-align: left;">What do I already know, and where exactly am I stuck?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Spar purposefully</strong></td>
+<td style="text-align: left;">The student uses AI to clarify concepts, find errors in code or test assumptions. The student asks for explanation, not for a ready-made solution.</td>
+<td style="text-align: left;">Am I learning from this, or am I letting it do the work?</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Check and understand</strong></td>
+<td style="text-align: left;">The student goes through every step and knows exactly what each line of code or each calculation step does. The student tests edge cases and compares with the course material.</td>
+<td style="text-align: left;">Could I now explain this without AI?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Share and account</strong></td>
+<td style="text-align: left;">The student regularly shares findings with fellow students and the lecturer: what did the student let AI do, what did the student do themselves, and how was it checked?</td>
+<td style="text-align: left;">Can I show how I arrived at this result?</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example of a good question to AI.</strong> A first-year student who still finds limits difficult does not ask “what is the answer?”, but: “I’m a first-year student and don’t understand how to determine the limit of (3x² + 2)/(x² − 1) as x goes to infinity. Can you explain the approach step by step, without giving the answer?” The student then works a similar exercise on their own and checks it with the rules from the course material.</p>
+<p><strong>Where does the model come from?</strong> The four-step model was developed within the programme, from its own teaching practice (version 0.1 of this vision, January 2026). It is not an externally validated model. It does fit research: AI helps learning when it gives explanations and hints instead of answers, and harms learning when used as a crutch (Bastani et al., 2025). The addendum also calls for a conscious balance between tasks with and without AI (NHL Stenden, 2026, p.&nbsp;21). We evaluate the model together with students and adjust it where needed (chapter 9).</p>
+<p>Appendix B contains a more extensive guide for students, for beginners and for advanced students.</p>
+</section>
+<section id="how-do-we-make-it-concrete" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="how-do-we-make-it-concrete"><span class="header-section-number">5.2</span> How do we make it concrete?</h2>
+<p>A vision only works if it is clear what happens in each module and each assignment. The table shows how we put the thinking skills (chapter 4), the four-step model and the agreements (6.4) into practice, and how we can see that it works. The principle: transparent where possible, and trust beyond that. It is about making learning visible, not about checking whether someone used AI.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 43%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Element</th>
+<th style="text-align: left;">How we do it</th>
+<th style="text-align: left;">How we see that it works</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Thinking skills</strong> (chapter 4)</td>
+<td style="text-align: left;">For each module, the OER and the course guide state which thinking skills the student must master independently.</td>
+<td style="text-align: left;">Assessment without AI under supervision (track 1) and oral explanation.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Four-step model</strong></td>
+<td style="text-align: left;">Every assignment form states the AI level (AIAS) and which steps must be visible, for example an own first attempt (step 1) and a short account (step 4).</td>
+<td style="text-align: left;">The own attempt and the account are discussed in class; in case of doubt a short conversation follows.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Agreements</strong> (6.4)</td>
+<td style="text-align: left;">In the first class of each module, the lecturer discusses the AI level and the agreements.</td>
+<td style="text-align: left;">Students can explain what is allowed with AI in the course.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Accounting for AI use</strong></td>
+<td style="text-align: left;">For every assignment with AI, the student answers three questions: <em>which tool, for what? what did I do myself? how did I check it?</em></td>
+<td style="text-align: left;">The answers are short and are discussed, not penalised.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beyond mathematics too.</strong> The pattern is the same in every course: <strong>think first, then spar, then check, then share</strong>. For any course, including project work, writing assignments, internships and graduation, a lecturer can ask the same three questions: what thinking must the student learn in this course? Where may AI help? And how can I see that the student masters it? The answers go into the course guide or, for internships and graduation, into the graduation manual; the NVAO asks for this too (NHL Stenden, 2026, p.&nbsp;5).</p>
+</section>
+</section>
+<section id="responsible-ai-use-privacy-data-and-ethics" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Responsible AI use: privacy, data and ethics</h1>
+<p>Using AI well is not only about learning. It is also about protecting people and data, about fairness, and about what we do and do not want to leave to technology. This matters in education, but certainly also in the professional field: applied mathematicians often work with sensitive data, and their models influence decisions about people. Responsible AI use is therefore both a <strong>condition</strong> in our teaching and a <strong>learning goal</strong> for our students.</p>
+<p>NHL Stenden works from three principles – human-centred, sustainable and design based – and the public values of humanity, justice and autonomy (NHL Stenden, 2026, pp.&nbsp;7–8). In addition, the law applies (the European AI Act and the GDPR) as well as the university’s AI Compliance Policy (AI Compliance Team, 2025). This chapter translates that to our programme.</p>
+<section id="privacy-and-data-protection" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="privacy-and-data-protection"><span class="header-section-number">6.1</span> Privacy and data protection</h2>
+<ul>
+<li><strong>Personal data: anonymise first, never in rejected tools.</strong> Names, student numbers, grades, photos and other data that identify someone are not entered into tools the university has rejected. There is no list of approved tools (yet); where possible we therefore make data unidentifiable first. This follows from the GDPR and the NHL Stenden AI Compliance Policy, and applies to students <em>and</em> lecturers.</li>
+<li><strong>Anonymise data.</strong> When students work with real data (for example from healthcare or insurance), this is done only with anonymised data and with the owner’s permission.</li>
+<li><strong>Be aware of storage.</strong> What you enter into an AI tool may be stored by the provider and sometimes used to further train the model. So assume that entered data is no longer entirely yours.</li>
+<li><strong>Mind where data ends up (sovereignty).</strong> Many AI tools come from American companies. They fall under American law, which allows government agencies to compel access to data, even if the servers are in Europe. We therefore anonymise personal and confidential data first, and never enter it into tools the university has rejected (GDPR).</li>
+</ul>
+</section>
+<section id="ownership-of-data-and-work" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="ownership-of-data-and-work"><span class="header-section-number">6.2</span> Ownership of data and work</h2>
+<ul>
+<li><strong>Company data remains the client’s.</strong> Confidential information from a client or internship company does not go into an AI tool without permission. Confidentiality agreements apply to AI as well.</li>
+<li><strong>Respect copyright.</strong> Protected material (books, articles, other people’s teaching materials) is not entered without permission (NHL Stenden, 2026, p.&nbsp;27).</li>
+<li><strong>The student’s work belongs to the student.</strong> AI never assesses student work independently. A lecturer may use AI to prepare marking or to check their own assessment, always with anonymised work. The examiner checks every outcome and sets the score and the grade themselves. A score is therefore always the lecturer’s own judgement, which they can also explain without AI. There is no legal obligation to inform students about this in advance: the GDPR does not apply to anonymised work, and the information duty of the AI Act (Art. 26) applies only to high-risk systems, such as a tool that assesses independently (6.3). Still, as a programme we are open about it: lecturers tell students how they use AI in marking (see 7.5).</li>
+<li><strong>Responsible for the outcome.</strong> Whoever uses AI output remains responsible for its correctness and checks sources, because AI can also invent non-existent sources.</li>
+</ul>
+</section>
+<section id="ethical-questions" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="ethical-questions"><span class="header-section-number">6.3</span> Ethical questions</h2>
+<ul>
+<li><strong>Bias.</strong> AI learns from existing data, and that data can be one-sided. As a result, outcomes can be unfair to certain groups. For applied mathematicians this is also subject matter: recognising bias in data and models is part of the discipline.</li>
+<li><strong>Transparency.</strong> In assignments and tests, students account for their AI use: which tool, for what, and how the outcome was checked. That is part of assessment, because the lecturer must be able to see what the student can do (chapter 7). For the programme and lecturers, the transparency rules of the AI Act (Art. 50) apply: a chatbot offered by the programme makes clear that it is AI, and images, audio or video that realistically resemble existing persons (a <em>deepfake</em>) are labelled as artificial. Teaching materials a lecturer makes with AI and checks themselves, such as readers, exercises, worked solutions and presentations, do not fall under this; there is no legal disclosure duty for them. The lecturer remains responsible for the content. Still, lecturers are open about it: those who ask transparency of students set the right example (7.5).</li>
+<li><strong>Equal opportunities.</strong> Assignments must be feasible for all students. Not every student has a paid AI subscription (about €20 a month); those who do can work with stronger models and may gain an advantage. Assignments must therefore also be feasible with free AI tools or with tools the university provides. Lecturers take equal opportunities into account, as NHL Stenden policy asks (NHL Stenden, 2026, p.&nbsp;16).</li>
+<li><strong>Sustainability.</strong> AI use costs energy. We use AI where it really adds something, not for everything (NHL Stenden, 2026, p.&nbsp;27). To put it in perspective: a short question to a chatbot is estimated to use 0.2 to 0.3 watt-hours (Google, 2025). Streaming an hour of video uses about 80 watt-hours (IEA, 2020). One hour of Netflix therefore equals a few hundred short questions. Long tasks, such as having an entire report or code written, do use more.</li>
+<li><strong>The human decides.</strong> AI never makes a decision about a student, such as a grade, an admission or a study progress decision. There is always a human who looks along and can intervene (<em>human in the loop</em>), and the lecturer is ultimately responsible. Under the AI Act, AI systems that evaluate learning outcomes are high-risk (Annex III, point 3; NHL Stenden, 2026, p.&nbsp;24), even if they only give feedback to steer the learning process. That is why we distinguish:
+<ul>
+<li>A student who asks an AI tool for feedback on their own initiative uses AI as a learning aid; the agreements in 6.4 apply.</li>
+<li>If a lecturer uses AI to prepare or check marking, the conditions in 6.2 apply: anonymised work, and the examiner sets the score.</li>
+<li>If the programme wants to deploy an AI tool that independently assesses student work or gives feedback, this happens only after review by the AI Compliance Team, with human oversight by the lecturer and with clear information to students.</li>
+</ul></li>
+<li><strong>No emotion recognition; AI proctoring only under conditions.</strong> AI systems that recognise students’ emotions are prohibited in education (AI Act, Art. 5). AI systems that detect fraud during tests, such as online proctoring, are high-risk. They may only be used if all requirements of the AI Act are met (from 2 December 2027). AI detectors, which claim to indicate whether a text was written with AI, are unreliable; a result is not in itself proof of fraud, and we do not use them to track down students (2.3). When in doubt about a student’s own contribution, we have a conversation with the student (chapter 7).</li>
+<li><strong>Own thinking capacity and freedom of choice.</strong> Students learn to use AI in such a way that their own ability to think independently and critically does not decline (see chapter 3).</li>
+</ul>
+</section>
+<section id="agreements-in-brief" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="agreements-in-brief"><span class="header-section-number">6.4</span> Agreements in brief</h2>
+<div class="kader">
+<p><strong>Seven agreements for students and lecturers</strong> (based on Annex I of the addendum)</p>
+<ol type="1">
+<li>You remain responsible for what you enter and for the quality of what you use.</li>
+<li>In assignments and tests you state which AI tool you used, for what, and how you checked the outcome.</li>
+<li>You do not enter personal data, confidential company data or non-anonymised research data into tools the university has rejected; where possible, you anonymise first.</li>
+<li>You do not enter copyright-protected material without permission.</li>
+<li>You consciously choose which tasks you leave to AI and which not.</li>
+<li>You use AI only where it adds something, also with a view to sustainability.</li>
+<li>AI never makes a decision about a student; the lecturer always oversees and is ultimately responsible.</li>
+</ol>
+<p><em>These agreements apply from the adoption of this vision by the management team (date: to be filled in).</em></p>
+</div>
+</section>
+</section>
+<section id="consequences-for-teaching-and-assessment" class="level1" data-number="7">
+<h1 data-number="7"><span class="header-section-number">7</span> Consequences for teaching and assessment</h1>
+<section id="two-tracks-assessment-with-and-without-ai" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="two-tracks-assessment-with-and-without-ai"><span class="header-section-number">7.1</span> Two tracks: assessment with and without AI</h2>
+<p>We follow the <strong>two-track approach</strong> from the addendum (NHL Stenden, 2026, pp.&nbsp;15–16; Liu &amp; Bridgeman, 2023):</p>
+<ul>
+<li><strong>Track 1 – without AI, supervised.</strong> For basic mathematical knowledge and the thinking skills we protect (chapter 4), for example a written exam.</li>
+<li><strong>Track 2 – with AI.</strong> For assignments where the professional field also uses AI, such as projects and practicals. Here we give clear instructions on what is allowed, ask for openness about use, and keep sight of the process.</li>
+</ul>
+</section>
+<section id="more-kinds-of-evidence-of-learning" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="more-kinds-of-evidence-of-learning"><span class="header-section-number">7.2</span> More kinds of evidence of learning</h2>
+<p>A report written at home, without insight into the process, says little about what a student can do. The addendum speaks of <em>proxies</em>: indirect evidence of learning, in four kinds (NHL Stenden, 2026, pp.&nbsp;14–18). We use a mix of them:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 85%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Kind</th>
+<th style="text-align: left;">Examples in our programme</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Product</strong></td>
+<td style="text-align: left;">Exam, report, model, program code, advice to a client.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Performance</strong></td>
+<td style="text-align: left;">Oral explanation, code review, presentation, defence, demonstration.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Process</strong></td>
+<td style="text-align: left;">Regular intermediate versions, logbook, derivations, account of AI use, peer feedback.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Practice</strong></td>
+<td style="text-align: left;">Internship, working on a real question from a client.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="clear-instructions-with-every-assignment" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="clear-instructions-with-every-assignment"><span class="header-section-number">7.3</span> Clear instructions with every assignment</h2>
+<ul>
+<li><strong>What we expect from students is on paper</strong>: in the OER and the course guide of each module, and in every assignment form. It states what is allowed with AI, which thinking steps the student does themselves and how the student accounts for AI use (5.2).</li>
+<li>For the AI level we use the five levels of the <em>AI Assessment Scale</em> (AIAS), from “no AI” to “AI fully integrated” (NHL Stenden, 2026, p.&nbsp;18).</li>
+<li>The student <strong>accounts</strong> briefly for AI use, with the three questions from 5.2.</li>
+<li>The lecturer <strong>discusses</strong> the instructions in class, so students know what is expected (NHL Stenden, 2026, p.&nbsp;18).</li>
+<li>In case of doubt about the student’s own contribution, a <strong>short conversation</strong> follows in which the student shows they understand the work. This is not a fraud investigation: the question is whether the student owns the work.</li>
+</ul>
+</section>
+<section id="the-role-of-the-lecturer" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="the-role-of-the-lecturer"><span class="header-section-number">7.4</span> The role of the lecturer</h2>
+<ul>
+<li>The lecturer is a <strong>coach</strong>: discusses with students how they use AI and what that does to their learning.</li>
+<li>The lecturer is an <strong>examiner</strong>: chooses the track and kinds of evidence for each test, and decides personally, based on multiple pieces of evidence.</li>
+<li>Lecturers <strong>calibrate</strong> with colleagues on borderline cases in assessment.</li>
+<li>Lecturers <strong>develop themselves</strong>: AI literacy and assessment competence in the age of AI are a joint task of the team and the university (NHL Stenden, 2026, pp.&nbsp;18–19 and 23–24). This is also a legal duty: the university must take measures to support the AI literacy of staff who work with AI (AI Act, Art. 4).</li>
+</ul>
+</section>
+<section id="how-lecturers-use-ai-themselves" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="how-lecturers-use-ai-themselves"><span class="header-section-number">7.5</span> How lecturers use AI themselves</h2>
+<p>Lecturers also use AI, for example to make teaching materials and practice exercises, check worked solutions, prepare marking or calibrate their own assessment. The same applies to them as to students:</p>
+<ul>
+<li><strong>AI as a new colleague.</strong> Treat AI like a new colleague: fast and often good, but you check the work before using it. The lecturer oversees (<em>human in the loop</em>) and is ultimately responsible for everything that reaches students, from an exercise to a grade.</li>
+<li><strong>Transparent as an example.</strong> Lecturers tell students how they use AI: in making teaching materials, in feedback and in preparing marking. This is not a legal duty (6.2 and 6.3), but our attitude: those who ask openness of students set the right example.</li>
+<li><strong>No more than necessary.</strong> For lecturers too: quality over quantity (3.4).</li>
+</ul>
+</section>
+<section id="how-we-support-students" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="how-we-support-students"><span class="header-section-number">7.6</span> How we support students</h2>
+<p>Students do not learn good AI use by themselves. The addendum therefore explicitly names targeted guidance on responsible AI use as a task of the programme (NHL Stenden, 2026, p.&nbsp;21). We support students as follows:</p>
+<ul>
+<li><strong>In every course.</strong> In the first class, the lecturer discusses what is allowed with AI and shows how AI works well in that course, for example how to ask a good question about an R error message or a limit (5.1). Because what good AI use is differs per course.</li>
+<li><strong>Demonstrating.</strong> Lecturers show in class how they work with AI themselves, including checking the outcome.</li>
+<li><strong>Building up through the programme.</strong> In the first year the emphasis is on doing it yourself first and asking targeted questions; later on AI as a sparring partner in modelling, projects and graduation (appendix B).</li>
+<li><strong>Learning together.</strong> Students share in the group what works and what does not (3.3).</li>
+<li><strong>Equal access.</strong> Assignments can be done with free AI tools or with tools the university provides (6.3).</li>
+</ul>
+</section>
+</section>
+<section id="alignment-with-nhl-stenden-policy" class="level1" data-number="8">
+<h1 data-number="8"><span class="header-section-number">8</span> Alignment with NHL Stenden policy</h1>
+<p>The table shows how this vision aligns with the addendum <em>AI in Design Based Education</em> (NHL Stenden, 2026) and with the expectations of the NVAO as described in the addendum. Page numbers refer to the addendum.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 47%">
+<col style="width: 52%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Policy or framework</th>
+<th style="text-align: left;">Where in this vision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Three principles: human-centred, sustainable, design based (pp.&nbsp;7–8)</td>
+<td style="text-align: left;">Chapters 2 and 3 (the human thinks and decides), 6.3 (sustainability), 9 (developing and evaluating together).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Protect essential skills; which thinking processes to strengthen (pp.&nbsp;8–9)</td>
+<td style="text-align: left;">Chapter 4: what we protect and what we strengthen; 2.1: critical thinking.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Knowledge and metacognition are needed to judge AI (pp.&nbsp;9, 21)</td>
+<td style="text-align: left;">Sections 3.1 and 3.2: being able to explain and check critically.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AI literacy in the learning outcomes (pp.&nbsp;9, 12–13)</td>
+<td style="text-align: left;">Chapters 5, 6 and 9: working with AI as a learning goal; elaboration in learning outcomes as a next step.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Assessment: not more control and fraud detection, but good assessment design (p.&nbsp;9)</td>
+<td style="text-align: left;">2.3 (no fraud hunting) and chapter 7.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Assessment: variety of evidence, two-track approach, AIAS (pp.&nbsp;14–18)</td>
+<td style="text-align: left;">Chapter 7.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Public values and equal access (pp.&nbsp;7, 16)</td>
+<td style="text-align: left;">6.3 and 7.6.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Role of lecturers and their professional development (pp.&nbsp;18–19)</td>
+<td style="text-align: left;">7.4 and 7.5.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Targeted coaching on responsible AI use (p.&nbsp;21)</td>
+<td style="text-align: left;">7.6.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Guidelines for responsible AI use (Annex I, p.&nbsp;27)</td>
+<td style="text-align: left;">6.4.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AI Act (EU) 2024/1689: AI literacy, prohibited practices, high risk in education, transparency</td>
+<td style="text-align: left;">Chapter 6 and 7.4; check in appendix C.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">NVAO, standards 1–4 (pp.&nbsp;4–5)</td>
+<td style="text-align: left;">Standard 1: this vision. Standard 2: chapters 5 and 7. Standard 3: chapter 7. Standard 4: section 5.2 (internship and graduation).</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="proposed-next-steps" class="level1" data-number="9">
+<h1 data-number="9"><span class="header-section-number">9</span> Proposed next steps</h1>
+<p>The addendum places direction with the management team and implementation with the whole team, in consultation with the programme committee; the examination board has its own role in assessment (NHL Stenden, 2026, p.&nbsp;4). We therefore propose the following steps:</p>
+<ol type="1">
+<li><strong>Discuss in the programme team</strong> and sharpen the vision where needed.</li>
+<li><strong>Ask for advice</strong> from the programme committee, and from the examination board on chapter 7.</li>
+<li><strong>Adoption</strong> by the management team and inclusion in the programme’s course document. From that moment the agreements in 6.4 apply.</li>
+<li><strong>Elaborate per module:</strong> the OER and course guide of each module, and every assignment form, state which thinking skills the student masters independently, which AI level (AIAS) applies to which assignment, and how the process is made visible (5.2).</li>
+<li><strong>Include AI literacy in the intended learning outcomes</strong>, as the addendum asks for the short term (NHL Stenden, 2026, p.&nbsp;4).</li>
+<li><strong>Learn and evaluate together:</strong> continuously collect experiences of lecturers, students and the professional field, discuss them in team meetings and adjust the vision when needed. That is how we work design based.</li>
+</ol>
+</section>
+<section id="references" class="level1 unnumbered">
+<h1 class="unnumbered">References</h1>
+<div class="hangindent">
+<p>AI Assessment Scale (AIAS). <a href="https://aiassessmentscale.com/" class="uri">https://aiassessmentscale.com/</a></p>
+<p>AI Compliance Team (2025, 16 December). <em>AI Compliance Beleid NHL Stenden: Governance, kaders en richtlijnen voor verantwoord gebruik van AI.</em> NHL Stenden University of Applied Sciences.</p>
+<p>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., &amp; Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. <em>Proceedings of the National Academy of Sciences, 122</em>(26), e2422633122. <a href="https://doi.org/10.1073/pnas.2422633122" class="uri">https://doi.org/10.1073/pnas.2422633122</a></p>
+<p>Elsworth, C., et al.&nbsp;(2025). <em>Measuring the environmental impact of delivering AI at Google scale.</em> Google (technical report, August 2025).</p>
+<p>Ennis, R. H. (2011). <em>The nature of critical thinking: An outline of critical thinking dispositions and abilities.</em> University of Illinois.</p>
+<p>Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. <em>Societies, 15</em>(1), 6. <a href="https://doi.org/10.3390/soc15010006" class="uri">https://doi.org/10.3390/soc15010006</a></p>
+<p>IEA – Kamiya, G. (2020, 11 December). <em>The carbon footprint of streaming video: fact-checking the headlines.</em> International Energy Agency. <a href="https://www.iea.org/commentaries/the-carbon-footprint-of-streaming-video-fact-checking-the-headlines" class="uri">https://www.iea.org/commentaries/the-carbon-footprint-of-streaming-video-fact-checking-the-headlines</a></p>
+<p>Liu, D., &amp; Bridgeman, A. (2023). <em>What to do about assessments if we can’t out-design or out-run AI?</em> Teaching@Sydney. <a href="https://educational-innovation.sydney.edu.au/teaching@sydney/what-to-do-about-assessments-if-we-cant-out-design-or-out-run-ai/" class="uri">https://educational-innovation.sydney.edu.au/teaching@sydney/what-to-do-about-assessments-if-we-cant-out-design-or-out-run-ai/</a></p>
+<p>NHL Stenden University of Applied Sciences (2025). <em>Beleid Onderwijs, Onderzoek &amp; Internationalisering 2025–2030.</em></p>
+<p>NHL Stenden University of Applied Sciences (2026, 20 October). <em>AI in Design Based Education: Addendum bij het OO&amp;I-beleid.</em> Dienst Onderwijs, Onderzoek &amp; Internationalisering.</p>
+<p>Renkema, M., Van den Boom-Muilenburg, E., Friso-van den Bos, I., Theelen, H., Wopereis, I., &amp; Schildkamp, K. (2025). <em>AI-GO! Een raamwerk voor AI-geletterdheid in het onderwijs.</em> Npuls. <a href="https://npuls.nl/kennisbank/ai-go-een-raamwerk-voor-ai-geletterdheid-in-het-onderwijs" class="uri">https://npuls.nl/kennisbank/ai-go-een-raamwerk-voor-ai-geletterdheid-in-het-onderwijs</a></p>
+<p>Risko, E. F., &amp; Gilbert, S. J. (2016). Cognitive offloading. <em>Trends in Cognitive Sciences, 20</em>(9), 676–688. <a href="https://doi.org/10.1016/j.tics.2016.07.002" class="uri">https://doi.org/10.1016/j.tics.2016.07.002</a></p>
+<p>SURF &amp; Kennisnet (2025). <em>WaardenWijzer voor digitalisering in onderwijs en onderzoek.</em> SURF.</p>
+<p>Regulation (EU) 2016/679 (General Data Protection Regulation, GDPR). <em>Official Journal of the European Union.</em></p>
+<p>Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). <em>Official Journal of the European Union.</em></p>
+</div>
+</section>
+<section id="appendix-a-glossary" class="level1 unnumbered">
+<h1 class="unnumbered">Appendix A Glossary</h1>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 72%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Term</th>
+<th style="text-align: left;">Explanation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>AI (artificial intelligence)</strong></td>
+<td style="text-align: left;">Technologies that enable computers to perform tasks that normally require human intelligence (NHL Stenden, 2026, p.&nbsp;3).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Generative AI</strong></td>
+<td style="text-align: left;">AI that creates new content, such as text, images and code. The outcome is based on probability and can differ each time (NHL Stenden, 2026, p.&nbsp;3).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Language model (LLM)</strong></td>
+<td style="text-align: left;">The type of generative AI behind chatbots: a model trained on large amounts of text that predicts text.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Prompt</strong></td>
+<td style="text-align: left;">The question or instruction you give an AI tool.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>AI literacy</strong></td>
+<td style="text-align: left;">The knowledge, skills and attitude to use AI critically, responsibly and effectively.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>AI overproduction</strong></td>
+<td style="text-align: left;">Making more than needed because AI makes it so easy: long reports, extra material or extensive feedback that does not help the reader.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>AIAS (AI Assessment Scale)</strong></td>
+<td style="text-align: left;">A scale with five levels indicating how much AI use is allowed in an assignment or test.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>GDPR</strong></td>
+<td style="text-align: left;">General Data Protection Regulation: the European privacy law (in Dutch: AVG).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>AI Act</strong></td>
+<td style="text-align: left;">European law with rules for the development and use of AI, classified by risk (in Dutch: AI-verordening).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Deployer</strong></td>
+<td style="text-align: left;">In the AI Act: the organisation that uses an AI system under its own authority in a professional capacity, such as the university. The <em>provider</em> is the company that makes the system.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>High-risk system</strong></td>
+<td style="text-align: left;">An AI system for which the AI Act sets strict requirements. In education: AI for admission, assessing learning outcomes, determining a student’s level and proctoring tests.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Human in the loop</strong></td>
+<td style="text-align: left;">There is always a human who looks along, checks and can intervene; AI does not decide on its own.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>(Digital) sovereignty</strong></td>
+<td style="text-align: left;">The extent to which an organisation retains control over its data and systems, including towards foreign companies and governments.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Bias</strong></td>
+<td style="text-align: left;">A skew in data or in a model that can make outcomes unfair.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Thinking skills (cognitive skills)</strong></td>
+<td style="text-align: left;">The skills with which we process information, solve problems, decide and learn, such as analysing and critical thinking.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Cognitive offloading</strong></td>
+<td style="text-align: left;">Leaving a thinking step you need to learn to AI without thinking. It seems as if you understand something, while you cannot do it yourself.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Critical thinking</strong></td>
+<td style="text-align: left;">Reasonable, reflective thinking focused on deciding what to believe or do: judging assumptions, reasoning and outcomes, including those of AI (Ennis, 2011).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Formative assessment</strong></td>
+<td style="text-align: left;">Assessment during learning, to give feedback; does not count towards the grade.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Summative assessment</strong></td>
+<td style="text-align: left;">Assessment at the end, on which a decision is based, for example a grade.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Hallucinating</strong></td>
+<td style="text-align: left;">AI gives an answer that sounds convincing but is incorrect or invented, for example a non-existent source.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Intellectual ownership</strong></td>
+<td style="text-align: left;">The student is fully responsible for their own work and can explain every step, even if AI was used.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Iterative work</strong></td>
+<td style="text-align: left;">Working in repeated rounds: make, get feedback, improve, repeat.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Metacognition</strong></td>
+<td style="text-align: left;">Thinking about your own thinking: knowing what you do and do not understand and adapting your learning process accordingly.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>OER</strong></td>
+<td style="text-align: left;"><em>Onderwijs- en examenregeling</em>: the Education and Examination Regulations of a programme.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Proxy (evidence of learning)</strong></td>
+<td style="text-align: left;">Indirect evidence of what a student has learned, such as a product, a performance, the process or work in practice.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Chain-of-thought</strong></td>
+<td style="text-align: left;">Having AI (or yourself) justify a solution step by step, so that each step can be checked.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Two-track approach</strong></td>
+<td style="text-align: left;">Assessment in two tracks: without AI under supervision, and with AI with clear instructions and insight into the process.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Validity</strong></td>
+<td style="text-align: left;">The extent to which a test really measures what it is supposed to measure.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="appendix-b-guide-for-students" class="level1 unnumbered">
+<h1 class="unnumbered">Appendix B Guide for students</h1>
+<p>This guide elaborates the four-step model from chapter 5. Start each study session with the question: <em>what do I want to understand better today?</em> End with: <em>what can I do now that I couldn’t before?</em></p>
+<section id="b.1-for-beginners" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="b.1-for-beginners">B.1 For beginners</h2>
+<ol type="1">
+<li><strong>Start with yourself.</strong> Write the problem down in your own words. Note what you already know and where exactly you are stuck.</li>
+<li><strong>Ask a good question.</strong> Say what you study, what your prior knowledge is and what you don’t understand. Ask for explanation, not for the answer.</li>
+<li><strong>Choose the kind of help:</strong> explanation of a concept, a step-by-step approach, or a similar example with different numbers.</li>
+<li><strong>Follow actively.</strong> Stop at every step and check whether you understand it. Keep asking: “why is this step needed?”</li>
+<li><strong>Check and compare.</strong> Then solve the problem yourself without AI, and compare with the explanation and the course material.</li>
+<li><strong>Reflect.</strong> What do you understand better now? Which questions do you take to your lecturer?</li>
+</ol>
+<p><strong>Safety rules:</strong> keep thinking and checking for yourself; work from simple to difficult; AI can make mistakes, so discuss doubts with your lecturer.</p>
+</section>
+<section id="b.2-for-advanced-students" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="b.2-for-advanced-students">B.2 For advanced students</h2>
+<ul>
+<li><strong>From using to collaborating.</strong> Don’t just ask for solutions, ask for ways of thinking: “show your reasoning for this integral step by step.”</li>
+<li><strong>Look critically.</strong> Ask for the underlying theorem, look for alternative approaches, and test the limits: “when does this method not work?”</li>
+<li><strong>Devil’s advocate.</strong> Let AI attack your own solution and look for the weak spots in your reasoning.</li>
+<li><strong>Find the errors.</strong> Give your own worked solution and ask which errors it contains and why.</li>
+<li><strong>Make connections.</strong> Ask how a topic relates to other mathematics and to applications in engineering or healthcare.</li>
+<li><strong>Your own practice material.</strong> Have exercises made that target exactly your weak points.</li>
+</ul>
+<p><strong>Critical questions to ask yourself:</strong> am I getting better at mathematical thinking, or only better at using AI? Can I now explain the material without AI? Do I solve similar problems faster and better? Tip: plan a study session without AI now and then to test what you really can do.</p>
+</section>
+</section>
+<section id="appendix-c-check-against-the-ai-act" class="level1 unnumbered">
+<h1 class="unnumbered">Appendix C Check against the AI Act</h1>
+<p>Version 0.3 was checked against the European AI Act (Regulation (EU) 2024/1689). This is not legal advice; the conclusions are submitted to the NHL Stenden AI Compliance Team. How the check was done and what it changed in the vision is described on the page <a href="./toets-ai-verordening.html">The vision checked against the AI Act</a>. The section numbers in the table follow version 0.5.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 37%">
+<col style="width: 37%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Provision</th>
+<th style="text-align: left;">What the law requires</th>
+<th style="text-align: left;">How this vision handles it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Art. 4</strong> AI literacy (since 2-2-2025; amended in 2026)</td>
+<td style="text-align: left;">The university takes measures to support the AI literacy of staff who work with AI.</td>
+<td style="text-align: left;">7.4: named as a legal duty.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Art. 5</strong> Prohibited practices (since 2-2-2025)</td>
+<td style="text-align: left;">Emotion recognition in educational institutions is prohibited.</td>
+<td style="text-align: left;">6.3: no emotion recognition.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Annex III, point 3</strong> High risk in education</td>
+<td style="text-align: left;">Admission, evaluation of learning outcomes (also as feedback), determining the level, proctoring tests.</td>
+<td style="text-align: left;">6.3: the human decides; distinction between a student’s own use and a tool deployed by the programme; AI proctoring only if all requirements are met; an AI detector is not in itself proof.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Art. 6(3)</strong> Exception</td>
+<td style="text-align: left;">Not high-risk if AI only performs a preparatory task or checks a human assessment, without replacing it.</td>
+<td style="text-align: left;">6.2: AI may only prepare or check marking, with anonymised work; the examiner checks every outcome and sets the score.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Art. 26, 27 and 86</strong> Obligations for high risk</td>
+<td style="text-align: left;">Human oversight, logs, informing, fundamental rights impact assessment, right to explanation.</td>
+<td style="text-align: left;">6.3: an own AI assessment tool only after review by the AI Compliance Team.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Art. 50</strong> Transparency</td>
+<td style="text-align: left;">A chatbot discloses that it is AI; deepfakes and AI text informing the public on matters of public interest are labelled as artificial.</td>
+<td style="text-align: left;">6.3: follows Art. 50. Teaching materials the lecturer makes with AI and checks are not covered; lecturers are open about it nonetheless (7.5).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>GDPR, Art. 22</strong></td>
+<td style="text-align: left;">No decision based solely on automated processing.</td>
+<td style="text-align: left;">6.3 and agreement 7.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Sovereignty</strong> (advice of information security)</td>
+<td style="text-align: left;">American providers fall under American law.</td>
+<td style="text-align: left;">6.1: anonymise personal and confidential data first and never enter it into tools the university has rejected (GDPR).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Note.</strong> The AI Act was amended in 2026 by Regulation (EU) 2026/1744 (the <em>digital omnibus on AI</em>). As a result, the rules for high-risk systems in education apply from 2 December 2027 instead of 2 August 2026, and the AI literacy obligation has become a duty of effort. The principles in this vision do not change. A detailed explanation is given in the supporting document <a href="./ai-verordening.html"><em>The EU AI Act in education – spirit and letter of the law</em></a> (11 December 2026).</p>
+</section>
+<section id="appendix-d-thinking-skills-and-ai" class="level1 unnumbered">
+<h1 class="unnumbered">Appendix D Thinking skills and AI</h1>
+<p>This table belongs to chapter 4. For each thinking skill it shows what it involves, how AI can help and what goes wrong when a student uses AI passively. The classification is based on the thinking processes named in the addendum (NHL Stenden, 2026, pp.&nbsp;8–9) and on version 0.1 of this vision. The last column states whether we mainly protect the skill (the student must be able to do it, also without AI) or strengthen it with AI.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 22%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Thinking skill</th>
+<th style="text-align: left;">What it is</th>
+<th style="text-align: left;">How AI can help</th>
+<th style="text-align: left;">Pitfall with passive use</th>
+<th style="text-align: left;">Choice</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Logical reasoning</strong></td>
+<td style="text-align: left;">Reasoning step by step; drawing conclusions from data.</td>
+<td style="text-align: left;">Immediate feedback on one’s own reasoning or derivation.</td>
+<td style="text-align: left;">Following a line of reasoning that seems right but contains an error.</td>
+<td style="text-align: left;">Protect</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Critical thinking</strong></td>
+<td style="text-align: left;">Judging information, reasoning and assumptions.</td>
+<td style="text-align: left;">Having counterexamples generated; looking critically at AI’s own assumptions.</td>
+<td style="text-align: left;">Accepting plausible-sounding assumptions without checking.</td>
+<td style="text-align: left;">Protect</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Analysing and modelling</strong></td>
+<td style="text-align: left;">Splitting a complex problem into parts; translating a practical question into a model.</td>
+<td style="text-align: left;">Breaking a problem into sub-problems together.</td>
+<td style="text-align: left;">Copying code or solutions without understanding their structure.</td>
+<td style="text-align: left;">Protect</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Deciding</strong></td>
+<td style="text-align: left;">Weighing alternatives and making a well-founded choice.</td>
+<td style="text-align: left;">Putting pros and cons of model choices side by side.</td>
+<td style="text-align: left;">Leaving the choice blindly to AI.</td>
+<td style="text-align: left;">Protect</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Reflecting</strong></td>
+<td style="text-align: left;">Thinking about one’s own thinking and learning.</td>
+<td style="text-align: left;">Asking questions that prompt reflection.</td>
+<td style="text-align: left;">Letting AI write the reflection.</td>
+<td style="text-align: left;">Protect</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Solving problems</strong></td>
+<td style="text-align: left;">Recognising a problem and devising and choosing an approach.</td>
+<td style="text-align: left;">Quickly making a first version and exploring other approaches.</td>
+<td style="text-align: left;">Accepting the first AI solution that comes along.</td>
+<td style="text-align: left;">Strengthen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Creative thinking</strong></td>
+<td style="text-align: left;">Coming up with new ideas and solutions.</td>
+<td style="text-align: left;">Suggesting other angles and applications.</td>
+<td style="text-align: left;">Only using AI’s ideas, no ideas of one’s own.</td>
+<td style="text-align: left;">Strengthen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Processing information</strong></td>
+<td style="text-align: left;">Understanding new material and explaining it in one’s own words.</td>
+<td style="text-align: left;">Having difficult theory explained in a different way.</td>
+<td style="text-align: left;">Confusing recognition with real understanding.</td>
+<td style="text-align: left;">Strengthen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Programming</strong></td>
+<td style="text-align: left;">Turning a calculation or model into working code.</td>
+<td style="text-align: left;">Explaining error messages, improving code, looking up documentation.</td>
+<td style="text-align: left;">Copying code you cannot explain.</td>
+<td style="text-align: left;">Strengthen</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Processing feedback</strong></td>
+<td style="text-align: left;">Understanding feedback and using it to improve the work.</td>
+<td style="text-align: left;">Immediate feedback on reasoning, code or text.</td>
+<td style="text-align: left;">Adopting feedback without understanding why.</td>
+<td style="text-align: left;">Strengthen</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// Taalknop: link naar dezelfde pagina in de andere taal (zelfde bestandsnaam in / en /en/)
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('nav a.nav-link').forEach(function (a) {
+    var t = (a.textContent || '').trim();
+    if (t === 'English') { a.setAttribute('href', 'en/' + page); }
+    if (t === 'Nederlands') { a.setAttribute('href', '../' + page); }
+  });
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Draft – proposal for discussion, not yet adopted. An initiative of lecturers in Applied Mathematics; not an official position of the university. Translated from the Dutch original.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,0 +1,126 @@
+---
+title: "The AI fan for assessment – for students"
+subtitle: "What may you do with AI in an Applied Mathematics assignment or test? With a check of our AI vision against the students' version of the fan"
+author: "Nico Booij, lecturer in Applied Mathematics"
+date: 2026-12-17
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-tip appearance="simple"}
+This page is the **students' part**. There is a separate page for lecturers: [The AI fan for lecturers](waaier-docenten.qmd). Section numbers refer to the [AI vision, version 0.5](visie.qmd). This is a translation of the [Dutch original](../waaier-studenten.html); the AI fan itself is a Dutch-language tool.
+:::
+
+# In brief {.unnumbered}
+
+For every assignment and test you want to know in advance: **may I use AI here, and if so, how?** That is what Npuls made the **AI fan** (*AI-waaier*) for, with a separate version for students (Van Beek, n.d.). The fan has five categories, from *no AI* to *innovating with AI*. On this page you read what those categories mean in Applied Mathematics (TW), what you submit, and how the fan fits our AI vision.
+
+::: kader
+**What to remember**
+
+1. The course guide and the assignment form state a **category** (1 to 5) for every assignment. The lecturer discusses this in the first class.
+2. The higher the category, the more AI is allowed. But **you always own your work**: you can explain and defend every step, with or without AI.
+3. When you use AI, you briefly answer **three questions**: *which tool, for what? what did I do myself? how did I check it?*
+4. Work with the **four-step model**: think first, then spar purposefully, then check and understand, then share and account for your work.
+:::
+
+![The Npuls AI fan (Van Beek, n.d.; CC BY 4.0). Categories from left to right: 1 No AI, 2 Planning with AI, 3 Improving with AI, 4 Collaborating with AI, 5 Innovating with AI.](img/waaier.png){width="80%"}
+
+# The five categories in Applied Mathematics
+
+The students' version of the fan states for each category what you may do, what you show and what you submit. All examples in the fan are writing assignments (a report). Below they are translated to mathematics, statistics and programming.
+
+## Category 1 – No AI
+
+**What may you do?** No AI, in any way.
+
+**What do you show?** That you can do it yourself: reason, calculate, set up a model, choose a method and justify your choice.
+
+**Where do you come across this?** In written exams, formative tests in class and oral exams. Always **under supervision**.
+
+**Why?** These are the thinking skills we *protect* (vision, chapter 4). You need them to be able to judge the output of AI later on.
+
+*Tip:* plan a study session without AI now and then, to test what you really can do (vision, appendix B).
+
+## Category 2 – Planning with AI
+
+**What may you do?** Use AI to explore and plan: which approach or type of model fits this question, which search terms can you use, how can you structure a report. **You do the working out yourself.**
+
+**What do you show?** That you make the choices and work them out yourself, and that you can explain how AI helped you in the early phase. You keep track of what is yours and what comes from AI.
+
+**Example.** In a modelling assignment you ask AI which kinds of models fit this type of question. You choose one yourself, justify why, and work out the model yourself.
+
+## Category 3 – Improving with AI
+
+**What may you do?** **First you make your own version.** Then AI may help improve it: having your own derivation checked, having an error message in R or Python explained, tidying up your code, making your text clearer or asking for feedback.
+
+**What do you show?** That you started on your own first, and what AI suggested and what you did with it. You check everything AI produces.
+
+**Example.** You work an exercise on limits yourself. If you get stuck or have doubts, you ask AI to explain the approach, not for the answer. Then you work a similar exercise yourself (vision 5.1).
+
+## Category 4 – Collaborating with AI
+
+**What may you do?** Use AI in all parts: exploring data, writing code, carrying out an analysis, making a first draft of your report. **You stay in control.**
+
+**What do you show?** That you understand what AI makes and can judge whether it is right. The choice of model and the interpretation of the results are yours. You can explain your choices, for example in a conversation or a logbook.
+
+**Example.** In a regression case or a project with a client, AI helps with the code and the analysis. You choose the model, check the assumptions, interpret the results and write the advice, and you can explain every line of code.
+
+## Category 5 – Innovating with AI
+
+**What may you do?** Use AI as a creative partner, to make something that isn't possible without AI. You experiment with tools and deliberately choose which tool and which prompts you use.
+
+**What do you show?** That you use AI purposefully, and that you can name the opportunities, risks and limitations of AI. You remain ultimately responsible for the quality.
+
+**Example.** An assignment about AI itself: investigate whether a model contains bias, or compare how different AI tools tackle a statistical problem and where they go wrong.
+
+# What do you submit?
+
+The fan asks per category for screenshots, overviews of what AI made and reflections. In TW we keep it short (vision 3.4 and 5.2):
+
+| Category | What do you submit besides your work? |
+|:--|:--|
+| 1 No AI | Nothing extra. You show it in the exam, the test or the conversation. |
+| 2 Planning with AI | The three accounting questions: *which tool, for what? what did I do myself? how did I check it?* |
+| 3 Improving with AI | Your own first attempt (what you did before using AI) and the three accounting questions. |
+| 4 Collaborating with AI | Your own first attempt and the three accounting questions. Often an oral explanation follows too. |
+| 5 Innovating with AI | The three accounting questions, plus briefly why AI adds value here. |
+
+The answers to the three questions are **discussed, not penalised**. If a lecturer doubts whether you understand the work yourself, a short conversation follows. That is not a fraud investigation: you show that you own your work (vision 7.3).
+
+**To be honest:** at home nobody can check whether you used AI only for an outline (category 2) or also for improvement (category 3). So see those categories mainly as **advice for learning well**. If you let AI do the thinking, you will notice it soon enough in the exam, where no AI is allowed.
+
+# Does our AI vision comply with the students' version of the fan?
+
+The table puts what the students' version of the fan asks of students next to our vision (version 0.5).
+
+| What the fan asks of students | Where in our vision | Verdict |
+|:-----------------------|:-----------------------|:--------|
+| Know in advance what is and isn't allowed with AI | 5.2 and 7.3: AI level in every assignment form and the course guide; 7.6: discussed in the first class. | Complies |
+| Cat. 1: do the assignment with own knowledge and skills, without AI | Chapter 4 (what we protect) and 7.1 (track 1, without AI under supervision). | Complies |
+| Cat. 2: keep track of what is yours and what comes from AI | 5.2: accounting question "what did I do myself?"; four-step model step 4. | Complies |
+| Cat. 3: first make an own version, then AI | Four-step model step 1 "Think first"; 5.2: own attempt in the assignment form. | Complies |
+| Always check what AI makes yourself, and adjust where needed | 3.2 (checking critically, hallucinating) and step 3 "Check and understand". | Complies |
+| Cat. 4: stay in control and be able to explain choices in a conversation, reflection or logbook | 3.2 (the student owns the work), 7.2 (oral explanation, logbook). | Complies |
+| Cat. 5: use AI purposefully, creatively and critically; justify choice of tools and prompts; name opportunities, risks and limitations | Appendix B.2 (looking critically, testing the limits of AI), 6.3 (bias, equal opportunities, sustainability). Experimenting as a goal is not explicit. | Partly: fits within the vision |
+| Submit: first version, screenshots or description of AI use, overview of AI parts, reflection | 5.2: three accounting questions and an own first attempt; kept short because of AI overproduction (3.4). | Complies, lighter than the fan |
+| Work honestly and consciously; show what you can do yourself | Chapter 3 (three principles) and the attitude "transparent where possible, trust beyond that" (2.3). | Complies |
+| Privacy (disclaimer: responsibility of the institution) | 6.1 and agreement 3: no personal data in rejected tools, anonymise first; also applies to students. | Complies, goes further |
+
+**Where the vision goes further than the students' version of the fan:**
+
+- **A way of learning with AI**: the four-step model (5.1) and a guide for beginners and advanced students (appendix B). The fan says what is allowed; the vision also shows *how* to learn with AI instead of handing over the thinking.
+- **Explaining why**: which thinking skills you must master yourself and which AI may strengthen (chapter 4).
+- **Trust instead of control**: no fraud hunting, but a conversation in case of doubt (2.3 and 7.3).
+- **Equal opportunities**: assignments must also be feasible with free AI tools (6.3 and 7.6).
+- **Support**: lecturers show in their course how AI works well, and tell how they use AI themselves (7.5 and 7.6).
+
+**Conclusion.** For students too, our vision complies with the AI fan. The fan's categories are a clear way to show per assignment what is allowed; the vision adds a way of learning with AI. The only partial point, room for experimenting with AI (category 5), belongs to the elaboration per module, for example in projects and at graduation.
+
+# References {.unnumbered}
+
+::: {.hangindent}
+Booij, N. (2026, 14 December). *Visie op AI in het onderwijs – opleiding Toegepaste Wiskunde* (version 0.5, proposal for discussion). NHL Stenden University of Applied Sciences.
+
+Van Beek, L. (n.d.). *AI-waaier student: AI-gebruik bij opdrachten en examens.* Npuls, Utrecht. CC BY 4.0. <https://npuls.nl/kennisbank/ai-waaier-voor-toetsen>
+:::

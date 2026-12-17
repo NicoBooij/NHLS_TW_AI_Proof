@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Nico Booij, lecturer in Applied Mathematics">
+<meta name="dcterms.date" content="2026-12-15">
+
+<title>The AI fan for assessment – for lecturers – Applied Mathematics: AI-proof</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="stijl.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Applied Mathematics: AI-proof</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./visie.html"> 
+<span class="menu-text">AI vision (v0.5)</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-eu-ai-act" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">EU AI Act</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-eu-ai-act">    
+        <li>
+    <a class="dropdown-item" href="./ai-verordening.html">
+ <span class="dropdown-text">The law explained</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./toets-ai-verordening.html">
+ <span class="dropdown-text">The vision checked against the law</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-ai-fan" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">AI fan</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-ai-fan">    
+        <li>
+    <a class="dropdown-item" href="./waaier-docenten.html">
+ <span class="dropdown-text">For lecturers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./waaier-studenten.html">
+ <span class="dropdown-text">For students</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./meedoen.html"> 
+<span class="menu-text">Join the discussion</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./../index.html"> 
+<span class="menu-text">Nederlands</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/NicoBooij/NHLS_TW_AI_Proof"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#in-brief" id="toc-in-brief" class="nav-link active" data-scroll-target="#in-brief">In brief</a></li>
+  <li><a href="#what-is-the-ai-fan" id="toc-what-is-the-ai-fan" class="nav-link" data-scroll-target="#what-is-the-ai-fan"><span class="header-section-number">1</span> What is the AI fan?</a></li>
+  <li><a href="#the-five-categories-in-brief" id="toc-the-five-categories-in-brief" class="nav-link" data-scroll-target="#the-five-categories-in-brief"><span class="header-section-number">2</span> The five categories in brief</a></li>
+  <li><a href="#the-ai-fan-in-tw-practice" id="toc-the-ai-fan-in-tw-practice" class="nav-link" data-scroll-target="#the-ai-fan-in-tw-practice"><span class="header-section-number">3</span> The AI fan in TW practice</a>
+  <ul class="collapse">
+  <li><a href="#which-category-fits-which-assessment-format" id="toc-which-category-fits-which-assessment-format" class="nav-link" data-scroll-target="#which-category-fits-which-assessment-format"><span class="header-section-number">3.1</span> Which category fits which assessment format?</a></li>
+  <li><a href="#what-goes-into-the-course-guide-and-assignment-form" id="toc-what-goes-into-the-course-guide-and-assignment-form" class="nav-link" data-scroll-target="#what-goes-into-the-course-guide-and-assignment-form"><span class="header-section-number">3.2</span> What goes into the course guide and assignment form?</a></li>
+  <li><a href="#caveats-from-a-tw-perspective" id="toc-caveats-from-a-tw-perspective" class="nav-link" data-scroll-target="#caveats-from-a-tw-perspective"><span class="header-section-number">3.3</span> Caveats from a TW perspective</a></li>
+  </ul></li>
+  <li><a href="#does-our-ai-vision-comply-with-the-fan" id="toc-does-our-ai-vision-comply-with-the-fan" class="nav-link" data-scroll-target="#does-our-ai-vision-comply-with-the-fan"><span class="header-section-number">4</span> Does our AI vision comply with the fan?</a></li>
+  <li><a href="#proposal-for-the-programme" id="toc-proposal-for-the-programme" class="nav-link" data-scroll-target="#proposal-for-the-programme"><span class="header-section-number">5</span> Proposal for the programme</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">The AI fan for assessment – for lecturers</h1>
+<p class="subtitle lead">The Npuls AI fan (AI-waaier) applied to Applied Mathematics, with a check against our AI vision</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Nico Booij, lecturer in Applied Mathematics </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">15 December 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-simple callout-tip">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>This page is the <strong>lecturers’ part</strong>. There is a separate page for students: <a href="./waaier-studenten.html">The AI fan for students</a>. Section numbers refer to the <a href="./visie.html">AI vision, version 0.5</a>. This is a translation of the <a href="../waaier-docenten.html">Dutch original</a>; the AI fan itself is a Dutch-language tool.</p>
+</div>
+</div>
+</div>
+<section id="in-brief" class="level1 unnumbered">
+<h1 class="unnumbered">In brief</h1>
+<p>Npuls has developed the <strong>AI fan for assessment</strong> (<em>AI-waaier voor toetsen</em>): a tool to set out for each assignment or test how much AI a student may use. This page summarises the fan, translates it to the practice of Applied Mathematics (TW) lecturers and shows to what extent our vision already aligns.</p>
+<div class="kader">
+<p><strong>The conclusion in four points</strong></p>
+<ol type="1">
+<li><strong>The AI fan is a practical tool</strong>, not a vision. It helps a lecturer set out in advance, for each assignment or test, how much AI a student may use, in five categories: <em>no AI, planning, improving, collaborating and innovating with AI</em>.</li>
+<li><strong>Our vision already largely complies with it.</strong> The fan uses almost the same five levels as the <em>AI Assessment Scale</em> (AIAS) that our vision already prescribes for every assignment form (vision 5.2 and 7.3). Almost all points of attention for lecturers from the fan are also in the vision; on two points the alignment is partial (chapter 4).</li>
+<li><strong>The vision goes further</strong> than the fan on a number of points: AI use by lecturers, privacy and the AI Act, the four-step model, no fraud hunting and AI overproduction.</li>
+<li><strong>In practice:</strong> use the fan as a Dutch-language, visual representation of the AI level in the course guide, the assignment form and the first class. Keep three TW caveats in mind: category 1 only under supervision, categories 2 and 3 cannot be checked at home, and the fan’s submission lists can be shorter (chapter 3).</li>
+</ol>
+</div>
+</section>
+<section id="what-is-the-ai-fan" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> What is the AI fan?</h1>
+<p>The AI fan was developed by Npuls, the Dutch national programme for the digital transformation of vocational and higher education (Van Beek, n.d.). There is a version for lecturers and a version for students. The lecturers’ version contains, for each category, both the student’s side and points of attention for the lecturer. The fan is licensed under Creative Commons Attribution 4.0: we may use and adapt it freely, with attribution.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/waaier.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>The Npuls AI fan (Van Beek, n.d.; CC BY 4.0). Categories from left to right: 1 No AI, 2 Planning with AI (idea/structure), 3 Improving with AI (editing), 4 Collaborating with AI (supplementing), 5 Innovating with AI (co-creation).</figcaption>
+</figure>
+</div>
+<p><strong>Purpose.</strong> The fan helps lecturers make clear agreements <strong>in advance</strong> about AI use in assignments and exams. Students then know what is and isn’t allowed, which provides clarity, transparency and equal treatment. Lecturers can use the fan when <strong>designing</strong> assignments and tests, <strong>discussing</strong> expectations with students and <strong>assessing</strong> work.</p>
+<p><strong>What the fan does not do.</strong> The fan offers no vision on learning with AI and does not say which category fits which learning goal; that is up to the programme and the lecturer. The fan explicitly leaves privacy to the institution: it is responsible for complying with laws and regulations.</p>
+<p><strong>Relation to the AIAS.</strong> The five categories correspond almost exactly to the five levels of the <em>AI Assessment Scale</em> (Perkins et al., 2024), which the NHL Stenden AI addendum and our vision already mention. The fan does not mention the AIAS, but it is in fact a Dutch-language, elaborated version of it, with examples and points of attention.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">AI fan</th>
+<th style="text-align: left;">AIAS (version 2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1 No AI</td>
+<td style="text-align: left;">1 No AI</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2 Planning with AI (idea, structure)</td>
+<td style="text-align: left;">2 AI Planning</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3 Improving with AI (editing)</td>
+<td style="text-align: left;">3 AI Collaboration</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4 Collaborating with AI (supplementing)</td>
+<td style="text-align: left;">4 Full AI</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5 Innovating with AI (co-creation)</td>
+<td style="text-align: left;">5 AI Exploration</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="the-five-categories-in-brief" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> The five categories in brief</h1>
+<p>The table summarises for each category what the student may do, what the student shows and where the lecturer pays attention. The examples in the fan are all writing assignments (a report of 600–800 words); in chapter 3 we translate them to TW.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 27%">
+<col style="width: 27%">
+<col style="width: 27%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Category</th>
+<th style="text-align: left;">What may the student do?</th>
+<th style="text-align: left;">What does the student show and submit?</th>
+<th style="text-align: left;">Points of attention for the lecturer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1 No AI</strong></td>
+<td style="text-align: left;">Not use AI in any way.</td>
+<td style="text-align: left;">Own knowledge and skills. In the example: handwriting or version history, reference list, reflection on the approach.</td>
+<td style="text-align: left;">Carry out in a <strong>controlled setting</strong>. Explain in advance <strong>why</strong> AI is not allowed; think about the test conditions.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2 Planning with AI</strong></td>
+<td style="text-align: left;">AI for brainstorming, search terms, an outline or structure. The student makes the end product.</td>
+<td style="text-align: left;">How AI was used and which choices the student made. Submits first version, final version and a description or screenshot of the AI use.</td>
+<td style="text-align: left;">AI only for preparation. Assess the student’s own thinking. Discuss the difference between seeking inspiration and having content made.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3 Improving with AI</strong></td>
+<td style="text-align: left;">AI to improve own work: spelling, structure, adapting for another audience, feedback.</td>
+<td style="text-align: left;"><strong>First an own version</strong>, then AI. An overview of what AI made or changed, and a reflection.</td>
+<td style="text-align: left;">Make clear which improvements are allowed. Encourage critical use of AI feedback. Assess whether the student still understands the content.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4 Collaborating with AI</strong></td>
+<td style="text-align: left;">AI in all parts: research, analysis, first draft, text. The student stays in control.</td>
+<td style="text-align: left;">Critical use and own conclusions. An overview of how and why AI was used, with a critical reflection: what was right and what wasn’t?</td>
+<td style="text-align: left;">Assess not only the product, but also <strong>process, choices and reflection</strong>. Choose formats where students justify choices <strong>orally</strong> or in writing.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5 Innovating with AI</strong></td>
+<td style="text-align: left;">AI as a creative partner to make something that isn’t possible without AI.</td>
+<td style="text-align: left;">Purposeful AI use, responsible choice of tools and prompts, opportunities and risks of AI.</td>
+<td style="text-align: left;">Allow room for experiment. Discuss ethics (bias, authorship, responsibility). Ensure <strong>equal access</strong> to tools. Include AI literacy and critical thinking in the <strong>assessment criteria</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>A common thread runs through all categories: <strong>make clear in advance what is allowed, let the student account for their own contribution and assess the student’s own thinking.</strong> The higher the category, the more the process and the account count.</p>
+</section>
+<section id="the-ai-fan-in-tw-practice" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> The AI fan in TW practice</h1>
+<section id="which-category-fits-which-assessment-format" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="which-category-fits-which-assessment-format"><span class="header-section-number">3.1</span> Which category fits which assessment format?</h2>
+<p>Our vision chooses per assignment based on one question: which thinking steps must the student learn here themselves (vision 2.1 and chapter 4)? What we <strong>protect</strong> (logical reasoning, critical thinking, modelling, deciding, reflecting) we assess without AI under supervision; what we <strong>strengthen</strong> we practise and assess <em>with</em> AI. This gives the following classification for common TW situations. It is a proposal: the examiner chooses per assignment.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 39%">
+<col style="width: 15%">
+<col style="width: 45%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Situation in TW</th>
+<th style="text-align: center;">Category</th>
+<th style="text-align: left;">Why</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Written exam (e.g.&nbsp;statistics, calculus)</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">Assesses the thinking skills we protect; under supervision (track 1).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Formative test in class</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">Shows student and lecturer what the student can do alone; does not count towards the grade.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Oral exam or defence</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;">The conversation itself is the evidence of ownership.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Practice exercises and homework</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;">Think first, then AI for explanation and feedback on one’s own work (four-step model). Advice, not control.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Programming practical (R, Python, Matlab)</td>
+<td style="text-align: center;">3–4</td>
+<td style="text-align: left;">AI may explain error messages and improve code; the student can explain every line.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Modelling assignment or case (e.g.&nbsp;regression, reliability)</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">AI may help with analysis and code; the model choice and interpretation are done and justified by the student.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Project with a client, internship, graduation</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;">As in the professional field; with intermediate products, conversations and an account of AI use.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Assignment about AI itself (e.g.&nbsp;bias in a model, comparing AI tools)</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">Here AI is the subject; opportunities, risks and limitations of AI are part of the assessment.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-goes-into-the-course-guide-and-assignment-form" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="what-goes-into-the-course-guide-and-assignment-form"><span class="header-section-number">3.2</span> What goes into the course guide and assignment form?</h2>
+<p>Our vision requires that the OER (Education and Examination Regulations) and the course guide of each module and every assignment form state what is allowed with AI (vision 5.2 and 7.3). With the fan this becomes short and recognisable:</p>
+<ol type="1">
+<li><strong>The category</strong> (1 to 5), possibly with the fan image.</li>
+<li><strong>One sentence why</strong>: which thinking the student learns here themselves. The fan asks for this too (“make clear why AI is not allowed”).</li>
+<li><strong>What the student makes visible.</strong> For categories 2 to 5: the three accounting questions from the vision: <em>which tool, for what? what did I do myself? how did I check it?</em> For category 3 and higher also an own first attempt before using AI (step 1 of the four-step model).</li>
+<li><strong>How it is assessed</strong>: only the product, or also the process, intermediate products and an oral explanation.</li>
+</ol>
+<p>In the <strong>first class</strong> of the module, the lecturer discusses the categories of the assignments (vision 7.6). The students’ version of the fan is a handy tool to hand out or show.</p>
+</section>
+<section id="caveats-from-a-tw-perspective" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="caveats-from-a-tw-perspective"><span class="header-section-number">3.3</span> Caveats from a TW perspective</h2>
+<p>The fan is useful, but we apply it in the spirit of our vision. Five caveats:</p>
+<ul>
+<li><strong>Category 1 only under supervision.</strong> The fan mentions a controlled setting, but gives as an example a report written at home, with version history as evidence. At home, “no AI” cannot be checked, and we don’t go fraud hunting (vision 2.3). In TW, category 1 therefore means: track 1, under supervision.</li>
+<li><strong>Categories 2 and 3 cannot be enforced at home.</strong> Whether a student used AI only for an outline (2) or also for improvement (3) cannot be verified. For homework these categories are therefore mainly <strong>advice for good learning</strong>. In assessment, what counts is whether the student owns the work: can the student explain it? In case of doubt a short conversation follows, not a fraud investigation (vision 7.3).</li>
+<li><strong>Translate writing examples to mathematics.</strong> “First an own version” becomes in TW: first set up the problem yourself, choose an approach and make an estimate. “Improving spelling and structure” becomes: having an error message explained or having your own derivation checked.</li>
+<li><strong>Keep submission lists short.</strong> The fan asks per category for screenshots, overviews of AI parts and reflections. That can lead to a lot of extra paper without more learning (AI overproduction, vision 3.4). The three accounting questions from the vision suffice; they are discussed, not penalised.</li>
+<li><strong>Category 5 deliberately and sparingly.</strong> Room for experiment is valuable, especially in projects and graduation. But even then the student must master the thinking skills we protect; those we assess elsewhere without AI.</li>
+</ul>
+</section>
+</section>
+<section id="does-our-ai-vision-comply-with-the-fan" class="level1" data-number="4">
+<h1 data-number="4"><span class="header-section-number">4</span> Does our AI vision comply with the fan?</h1>
+<p>The table puts the points of attention for lecturers from the fan next to our vision (version 0.5). Section numbers refer to the vision.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 42%">
+<col style="width: 42%">
+<col style="width: 15%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Point of attention from the fan</th>
+<th style="text-align: left;">Where in our vision</th>
+<th style="text-align: left;">Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Make clear in advance per assignment how much AI is allowed (cat. 1–5)</td>
+<td style="text-align: left;">5.2 and 7.3: AI level (AIAS) in every assignment form, OER and course guide; discuss in the first class.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Explain <strong>why</strong> AI is not allowed (cat. 1)</td>
+<td style="text-align: left;">Chapter 4: what we protect, and why; 2.1: the thinking steps the student must learn.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Controlled setting and test conditions (cat. 1)</td>
+<td style="text-align: left;">7.1: track 1, without AI under supervision.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Difference between seeking inspiration and having content made (cat. 2)</td>
+<td style="text-align: left;">2.1 and four-step model step 2: ask for explanation, not a ready-made solution.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">First an own version, then AI (cat. 3)</td>
+<td style="text-align: left;">Four-step model step 1 “Think first”; 5.2: own attempt in the assignment form.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Student explains how AI was used</td>
+<td style="text-align: left;">3.2 and 5.2: three accounting questions; agreement 2 (6.4).</td>
+<td style="text-align: left;">Complies, lighter than the fan</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Check AI output critically</td>
+<td style="text-align: left;">3.2 (checking critically, hallucinating) and step 3 of the four-step model.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Assess process, choices and reflection, not only the product (cat. 4–5)</td>
+<td style="text-align: left;">3.3 (learning process counts) and 7.2 (product, performance, process, practice).</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Let students justify choices orally or in writing</td>
+<td style="text-align: left;">7.2 (oral explanation, defence) and 7.3 (short conversation in case of doubt).</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">The student stays in control and makes own professional judgements</td>
+<td style="text-align: left;">3.2: the student owns one hundred percent of the work.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ethics: transparency, bias, authorship, responsibility (cat. 5)</td>
+<td style="text-align: left;">6.2 and 6.3: bias, transparency, copyright, responsible for the outcome.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Equal access to AI tools (cat. 5)</td>
+<td style="text-align: left;">6.3 and 7.6: assignments feasible with free tools or tools of the university.</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Dialogue in class about AI and the professional field</td>
+<td style="text-align: left;">3.3 (sharing experiences in the group), 7.6 (demonstrating, learning together).</td>
+<td style="text-align: left;">Complies</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Privacy is the institution’s responsibility (disclaimer)</td>
+<td style="text-align: left;">6.1 and agreement 3: anonymise, not in rejected tools, GDPR and AI Act.</td>
+<td style="text-align: left;">Complies, goes further</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AI literacy and critical thinking <strong>in the assessment criteria</strong> (cat. 5)</td>
+<td style="text-align: left;">Next step 5: AI literacy in the intended learning outcomes. Assessment criteria per assignment are not mentioned.</td>
+<td style="text-align: left;">Partly: elaborate per module</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Room for experiment and innovation</strong> with AI (cat. 5)</td>
+<td style="text-align: left;">Chapter 4: strengthening creative thinking and problem solving with AI. The emphasis is on protecting; experimenting as a goal is not explicit.</td>
+<td style="text-align: left;">Partly: fits within the vision</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Where the vision goes further than the fan.</strong> The fan is only about AI use by students in assignments and tests. Our vision also covers:</p>
+<ul>
+<li><strong>AI use by lecturers</strong> (7.5): AI as a new colleague, <em>human in the loop</em> in marking, the examiner sets the score;</li>
+<li><strong>law and policy</strong>: the AI Act (appendix C), the GDPR, sovereignty and the NHL Stenden addendum (chapter 8);</li>
+<li><strong>a way of working for students</strong>: the four-step model and the guide (chapter 5, appendix B);</li>
+<li><strong>an attitude</strong>: no fraud hunting, “transparent where possible, and trust beyond that” (2.3);</li>
+<li><strong>AI overproduction and sustainability</strong> (3.4 and 6.3).</li>
+</ul>
+<p><strong>Conclusion.</strong> Our vision complies with the AI fan and fits it well: the fan is a handy elaboration of the AI level the vision already asks for per assignment. The vision does not need to be changed for it. The two partial points, AI literacy in the assessment criteria and room for experiment, belong to the elaboration per module (next steps 4 and 5 of the vision).</p>
+</section>
+<section id="proposal-for-the-programme" class="level1" data-number="5">
+<h1 data-number="5"><span class="header-section-number">5</span> Proposal for the programme</h1>
+<ol type="1">
+<li><strong>Use the fan as the form for the AI level.</strong> Where the vision says “AI level (AIAS)”, lecturers can state the fan’s category in the course guide and assignment form; the numbering is the same. When using the image we credit the source (CC BY 4.0).</li>
+<li><strong>A TW classification as a starting point.</strong> The table in 3.1 can serve as a common starting point; the examiner chooses per assignment and explains why in one sentence.</li>
+<li><strong>Account briefly.</strong> We keep the vision’s three accounting questions instead of the fan’s longer submission lists.</li>
+<li><strong>Include in the elaboration per module:</strong> where AI literacy and critical thinking appear in the assessment criteria, and whether there is room for a category 5 assignment in a project or at graduation.</li>
+</ol>
+</section>
+<section id="references" class="level1 unnumbered">
+<h1 class="unnumbered">References</h1>
+<div class="hangindent">
+<p>Booij, N. (2026, 14 December). <em>Visie op AI in het onderwijs – opleiding Toegepaste Wiskunde</em> (version 0.5, proposal for discussion). NHL Stenden University of Applied Sciences.</p>
+<p>NHL Stenden University of Applied Sciences (2026, 20 October). <em>AI in Design Based Education: Addendum bij het OO&amp;I-beleid.</em> Dienst Onderwijs, Onderzoek &amp; Internationalisering.</p>
+<p>Perkins, M., Furze, L., Roe, J., &amp; MacVaugh, J. (2024). The Artificial Intelligence Assessment Scale (AIAS): A framework for ethical integration of generative AI in educational assessment. <em>Journal of University Teaching and Learning Practice, 21</em>(6). <a href="https://aiassessmentscale.com/" class="uri">https://aiassessmentscale.com/</a></p>
+<p>Van Beek, L. (n.d.). <em>AI-waaier docent: AI-gebruik bij opdrachten en examens</em> (with a version for students). Npuls, Utrecht. CC BY 4.0. <a href="https://npuls.nl/kennisbank/ai-waaier-voor-toetsen" class="uri">https://npuls.nl/kennisbank/ai-waaier-voor-toetsen</a></p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+// Taalknop: link naar dezelfde pagina in de andere taal (zelfde bestandsnaam in / en /en/)
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('nav a.nav-link').forEach(function (a) {
+    var t = (a.textContent || '').trim();
+    if (t === 'English') { a.setAttribute('href', 'en/' + page); }
+    if (t === 'Nederlands') { a.setAttribute('href', '../' + page); }
+  });
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Draft – proposal for discussion, not yet adopted. An initiative of lecturers in Applied Mathematics; not an official position of the university. Translated from the Dutch original.</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

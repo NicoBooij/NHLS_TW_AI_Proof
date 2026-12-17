@@ -1,0 +1,94 @@
+---
+title: "De visie getoetst aan de AI-verordening"
+subtitle: "Hoe verhoudt de AI-visie van Toegepaste Wiskunde zich tot de Europese AI-verordening (EU AI Act)?"
+author: "Nico Booij, docent Toegepaste Wiskunde"
+date: 2026-12-14
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-important appearance="simple"}
+## Uitleg door een docent, geen juridisch advies
+De toetsing is gedaan door een docent als voorbereiding op de visie. De conclusies worden voorgelegd aan het AI Compliance Team van de hogeschool. Voor de achtergrond bij de wet zelf, zie [De AI-verordening in het onderwijs](ai-verordening.qmd).
+:::
+
+# In het kort {.unnumbered}
+
+Op 10 december 2026 is versie 0.3 van de [AI-visie](visie.qmd) naast de Europese AI-verordening (Verordening (EU) 2024/1689) gelegd. De visie sloot toen al goed aan op de kern van de wet: AI neemt geen beslissingen over studenten, de docent blijft examinator, en studenten en docenten zijn open over hun AI-gebruik. Op een paar punten moest de visie worden aangevuld. Die aanvullingen zijn verwerkt in versie 0.4 en 0.5.
+
+::: kader
+**Conclusie voor versie 0.5**
+
+De visie voldoet aan de AI-verordening en gaat op één punt verder: AI neemt in de visie nooit een beslissing over een student, ook niet waar de wet dat onder strenge voorwaarden zou toestaan. Verder volgt de visie de wet en legt ze geen extra regels op.
+:::
+
+# Resultaat: versie 0.5 naast de AI-verordening
+
+| Bepaling | Wat de wet vraagt | Waar in de visie (versie 0.5) | Oordeel |
+|:-------------|:-------------------|:-------------------|:------|
+| **Art. 4** AI-geletterdheid | De hogeschool neemt maatregelen om de AI-geletterdheid van medewerkers die met AI werken te ondersteunen (inspanningsplicht sinds de wijziging van 2026). | 7.4: als wettelijke plicht benoemd; vervolgstap 5: AI-geletterdheid ook als leerdoel voor studenten. | Voldoet, gaat verder |
+| **Art. 5** Verboden praktijken | Emotieherkenning in onderwijsinstellingen is verboden. | 6.3: geen emotieherkenning. | Voldoet |
+| **Bijlage III, 3a en 3c** Toelating en onderwijsniveau | Hoog risico. | 6.3 en afspraak 7: AI neemt geen beslissing over toelating of studievoortgang. | Voldoet |
+| **Bijlage III, 3b** Evaluatie van leerresultaten | Hoog risico, ook als de evaluatie alleen feedback geeft om het leerproces te sturen. | 6.3: onderscheid tussen eigen gebruik door de student en een tool die de opleiding inzet; zo'n tool alleen na toetsing door het AI Compliance Team. | Voldoet |
+| **Art. 6 lid 3** Uitzondering | Geen hoog risico als AI alleen voorbereidt of een menselijke beoordeling controleert. | 6.2: AI mag het nakijken alleen voorbereiden of controleren, met geanonimiseerd werk; de examinator stelt zelf de score vast. | Voldoet |
+| **Bijlage III, 3d** Toezicht bij toetsen | Hoog risico (zoals AI-proctoring). | 6.3: alleen als aan alle eisen is voldaan; een AI-detector is op zichzelf geen bewijs; bij twijfel een gesprek. | Voldoet |
+| **Art. 26, 27 en 86** Plichten bij hoog risico | Menselijk toezicht, logbestanden, informeren, grondrechtentoets, recht op uitleg. | 6.3: een AI-beoordelingstool alleen na toetsing door het AI Compliance Team, met menselijk toezicht en informatie aan studenten. | Voldoet |
+| **Art. 50** Transparantie | Een chatbot maakt bekend dat het AI is; deepfakes worden als kunstmatig aangeduid. | 6.3: volgt art. 50. Lesmateriaal dat de docent met AI maakt en controleert valt er niet onder; docenten zijn er wel open over (7.5). | Voldoet |
+| **AVG art. 22** Geautomatiseerde besluiten | Geen besluit uitsluitend op basis van geautomatiseerde verwerking. | 6.3 en afspraak 7: de mens beslist. | Voldoet, gaat verder |
+| **Soevereiniteit** (advies informatiebeveiliging; AVG) | Amerikaanse aanbieders vallen onder Amerikaanse wetgeving. | 6.1: persoonsgegevens en vertrouwelijke gegevens eerst anonimiseren en nooit in tools die de hogeschool heeft afgekeurd. | Voldoet |
+
+**Sterk punt.** Het uitgangspunt "AI neemt nooit een beslissing over een student; de docent houdt altijd toezicht" (afspraak 7) raakt precies het zwaarste deel van de verordening voor het onderwijs. Ook de tweesporenaanpak, het gesprek bij twijfel en de nadruk op het leerproces passen goed bij de wet: de opleiding hoeft daardoor geen hoog-risicosystemen in te zetten om haar toetsing te borgen.
+
+# Wat de toets aan de visie veranderde
+
+De werknotitie van 10 december 2026 deed vijf tekstvoorstellen (A–E) en een paar kleinere aanbevelingen. Daarna is de wet zelf gewijzigd door Verordening (EU) 2026/1744 (de *digitale omnibus over AI*, in werking sinds 27 juli 2026). De tabel laat zien wat er met de voorstellen is gebeurd.
+
+| Voorstel uit de werknotitie | Wat er in de visie staat (versie 0.5) |
+|:-----------------------|:-----------------------|
+| **A.** Soevereiniteit toevoegen: let op waar gegevens terechtkomen. | Overgenomen in 6.1, met een formulering op het niveau van de wet: eerst anonimiseren, nooit in tools die de hogeschool heeft afgekeurd. |
+| **B.** "De mens beslist" aanscherpen: ook feedback door AI is hoog risico als de opleiding zo'n tool inzet. | Overgenomen in 6.3. Aangevuld met de voorwaarden voor nakijken met AI (6.2): alleen voorbereiden of controleren, geanonimiseerd werk, de examinator stelt de score vast. |
+| **C.** Geen emotieherkenning en geen AI-toezicht bij toetsen; AI-detectors niet als bewijs. | Overgenomen in 6.3, maar teruggebracht tot wat de wet zegt: emotieherkenning is verboden; proctoring mag alleen als aan alle eisen is voldaan; een detectoruitslag is op zichzelf geen bewijs. |
+| **D.** AI-geletterdheid als wettelijke plicht noemen. | Overgenomen in 7.4. Na de omnibus geformuleerd als plicht om AI-geletterdheid te *ondersteunen* (inspanningsplicht). |
+| **E.** Vermelden wanneer lesmateriaal met AI is gemaakt. | **Niet overgenomen als regel.** Voor lesmateriaal dat de docent zelf controleert, geldt geen wettelijke vermeldingsplicht (art. 50 lid 4). Openheid erover is wel de houding van de opleiding (7.5). |
+| Kleinere punten: direct naar bijlage III verwijzen, begrippen *gebruiksverantwoordelijke* en *hoog-risicosysteem* toevoegen, een regel over de AI-verordening in de beleidstabel. | Alle drie verwerkt (6.3, bijlage A en hoofdstuk 8). |
+| Tijdlijn: hoog risico vanaf 2 augustus 2026; voorstel tot uitstel nog onzeker. | Achterhaald: door de omnibus gelden de regels voor hoog risico in het onderwijs vanaf **2 december 2027**. Verwerkt in bijlage C van de visie. |
+
+# De oorspronkelijke werknotitie (10 december 2026)
+
+Voor de volledigheid staat hieronder de werknotitie zoals die op 10 december 2026 is geschreven. Let op: de paragraafnummers verwijzen naar **versie 0.3** van de visie, en de tijdlijn is van vóór de omnibus.
+
+::: {.callout-note collapse="true" appearance="simple"}
+## Werknotitie: versie 0.3 naast Verordening (EU) 2024/1689 (klik om te openen)
+
+**In het kort.** De visie sluit goed aan op de kern van de AI-verordening: AI neemt geen beslissingen over studenten, de docent blijft examinator, en studenten en docenten zijn open over hun AI-gebruik. Er zijn vier punten om aan te vullen: (1) AI-geletterdheid is sinds februari 2025 een wettelijke plicht, niet alleen een ambitie; (2) de verboden op emotieherkenning en de regels voor AI-toezicht bij toetsen ontbreken; (3) AI die studentwerk beoordeelt is ook hoog risico als het alleen om feedback gaat, als de opleiding zo'n tool zelf inzet; (4) soevereiniteit (advies van de informatiebeveiliging) staat er nog niet in.
+
+**Wat de AI-verordening van een opleiding vraagt.** De AI-verordening verdeelt de plichten over *aanbieders* (de bedrijven die AI-systemen maken) en *gebruiksverantwoordelijken* (organisaties die een AI-systeem onder eigen verantwoordelijkheid beroepsmatig gebruiken, art. 3 lid 4). De hogeschool is gebruiksverantwoordelijke als zij of een opleiding een AI-tool in het onderwijs inzet. Een student die thuis op eigen initiatief een chatbot gebruikt, valt daar niet onder. De meeste plichten voor algemene AI-modellen liggen bij de aanbieder. Voor de opleiding draait het om drie vragen: welke AI-toepassingen zijn **verboden**, welke zijn **hoog risico**, en wat geldt er **altijd**?
+
+**Onderwijs als hoog-risicogebied.** Bijlage III, punt 3, noemt vier soorten AI-systemen in het onderwijs die hoog risico zijn: (a) toelating of plaatsing; (b) het evalueren van leerresultaten, ook als die evaluatie het leerproces stuurt; (c) het bepalen van het passende onderwijsniveau; (d) het monitoren van ongeoorloofd gedrag tijdens toetsen. Punt b is breder dan vaak gedacht: ook een tool die de opleiding inzet om studentwerk te beoordelen en op basis daarvan feedback te geven, kan eronder vallen. Een uitzondering (art. 6 lid 3) is mogelijk voor een smalle, voorbereidende taak die het oordeel van de docent niet vervangt.
+
+| Bepaling | Wat de wet vraagt | Visie versie 0.3 | Oordeel |
+|:----------|:------------------|:------------------|:------|
+| **Art. 4** AI-geletterdheid | Medewerkers zijn voldoende AI-geletterd. | Docenten ontwikkelen zich; AI-geletterdheid in leerresultaten. Gepresenteerd als ambitie, niet als plicht. | Deels |
+| **Art. 5 lid 1 f** Emotieherkenning | Verboden in onderwijsinstellingen. | Niet genoemd. | Ontbreekt |
+| **Bijlage III, 3a en 3c** Toelating en niveau | Hoog risico. | AI neemt geen studievoortgangsbeslissing. | Sluit aan |
+| **Bijlage III, 3b** Evaluatie van leerresultaten | Hoog risico, ook bij feedback. | AI geeft geen cijfer; onderscheid tussen eigen gebruik door de student en een tool van de opleiding ontbreekt. | Deels |
+| **Bijlage III, 3d** Toezicht bij toetsen | Hoog risico. | Niet genoemd; het gesprek bij twijfel is wel een goed alternatief voor AI-detectie. | Ontbreekt |
+| **Art. 26, 27, 86** Plichten bij hoog risico | Toezicht, logs, informeren, grondrechtentoets, uitleg. | Alleen indirect. | Ontbreekt |
+| **Art. 50** Transparantie | Deepfakes en AI-tekst die het publiek informeert vermelden. | Open zijn over AI-gebruik; lesmateriaal niet apart genoemd. | Deels |
+| **AVG art. 22** | Geen besluit uitsluitend op basis van geautomatiseerde verwerking. | AI beslist niet. | Sluit aan |
+| **Soevereiniteit** | Amerikaanse aanbieders vallen onder Amerikaanse wetgeving. | Niet genoemd. | Ontbreekt |
+
+**Tekstvoorstellen voor versie 0.4.** (A) soevereiniteit toevoegen in de paragraaf over privacy; (B) "De mens beslist" aanscherpen met het onderscheid tussen eigen gebruik door de student en een tool die de opleiding inzet; (C) geen emotieherkenning en geen AI-toezicht bij toetsen, AI-detectors niet als bewijs; (D) AI-geletterdheid als wettelijke plicht; (E) vermelden wanneer lesmateriaal met AI is gemaakt. Zie hoofdstuk 2 voor wat ermee is gebeurd.
+:::
+
+# Bronnen {.unnumbered}
+
+::: {.hangindent}
+Booij, N. (2026, 14 december). *Visie op AI in het onderwijs – opleiding Toegepaste Wiskunde* (versie 0.5, voorstel ter bespreking). NHL Stenden Hogeschool.
+
+Verordening (EU) 2016/679 (Algemene verordening gegevensbescherming, AVG). *Publicatieblad van de Europese Unie*, L 119.
+
+Verordening (EU) 2024/1689 van het Europees Parlement en de Raad van 13 juni 2024 tot vaststelling van geharmoniseerde regels betreffende artificiële intelligentie (AI-verordening). <https://eur-lex.europa.eu/eli/reg/2024/1689/oj>
+
+Verordening (EU) 2026/1744 tot wijziging van Verordening (EU) 2024/1689 (digitale omnibus over AI). <https://eur-lex.europa.eu/eli/reg/2026/1744/oj>
+:::

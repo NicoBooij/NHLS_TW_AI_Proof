@@ -9,7 +9,7 @@
 <a href="https://nicobooij.github.io/NHLS_TW_AI_Proof/"><b>🌐 Naar de website</b></a> &nbsp;·&nbsp;
 <a href="VISIE.md"><b>📖 Lees de visie</b></a> &nbsp;·&nbsp;
 <a href="https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions"><b>💬 Praat mee</b></a> &nbsp;·&nbsp;
-<a href="#in-english"><b>🇬🇧 In English</b></a>
+<a href="https://nicobooij.github.io/NHLS_TW_AI_Proof/en/"><b>🇬🇧 English website</b></a>
 </p>
 
 AI-tools maken in een paar seconden een uitwerking, een stuk code of een heel verslag. Studenten gebruiken ze, docenten gebruiken ze, het werkveld gebruikt ze. De vraag is dus niet óf AI in ons onderwijs zit, maar **hoe we ervoor zorgen dat studenten er beter van leren denken in plaats van minder.**
@@ -60,6 +60,7 @@ Niet dat AI buiten de deur blijft, en ook niet dat alles met AI mag. Wel dat een
 ## Verdieping
 
 - ⚖️ **[De AI-verordening in het onderwijs](https://nicobooij.github.io/NHLS_TW_AI_Proof/ai-verordening.html)**: geest en letter van de Europese wet, met situaties uit ons onderwijs en veelgestelde vragen. Wat mag wel, wat niet, en wat zegt de wet helemaal niet?
+- ✅ **[De visie getoetst aan de AI-verordening](https://nicobooij.github.io/NHLS_TW_AI_Proof/toets-ai-verordening.html)**: versie 0.5 naast de EU AI Act, en wat de toets aan de visie veranderde.
 - 🪭 **De AI-waaier van Npuls, vertaald naar TW**: welke categorie AI-gebruik past bij welke opdracht, en voldoet onze visie eraan? [Voor docenten](https://nicobooij.github.io/NHLS_TW_AI_Proof/waaier-docenten.html) · [Voor studenten](https://nicobooij.github.io/NHLS_TW_AI_Proof/waaier-studenten.html)
 
 ## Praat mee
@@ -80,7 +81,7 @@ De visie is een **voorstel**: niet af, en juist daarom gedeeld. Een opleiding wo
 
 ## In English
 
-This repository shares the draft vision on AI in education of the bachelor programme Applied Mathematics (Toegepaste Wiskunde). Its core: *AI strengthens critical thinking, but does not take it over.* Students remain full owners of their work, the learning process counts as much as the end product, and we prefer transparency and trust over fraud detection. The vision is a proposal (version 0.5, December 2026), not yet adopted. We publish it openly to start a broad discussion with colleagues, students, industry and other institutions. Reactions in English are very welcome in [Discussions](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions).
+This repository shares the draft vision on AI in education of the bachelor programme Applied Mathematics (Toegepaste Wiskunde). Its core: *AI strengthens critical thinking, but does not take it over.* Students remain full owners of their work, the learning process counts as much as the end product, and we prefer transparency and trust over fraud detection. The vision is a proposal (version 0.5, December 2026), not yet adopted. We publish it openly to start a broad discussion with colleagues, students, industry and other institutions. The full website is also available in English: **[nicobooij.github.io/NHLS_TW_AI_Proof/en](https://nicobooij.github.io/NHLS_TW_AI_Proof/en/)**. Reactions in English are very welcome in [Discussions](https://github.com/NicoBooij/NHLS_TW_AI_Proof/discussions).
 
 ---
 

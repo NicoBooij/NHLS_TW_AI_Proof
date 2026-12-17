@@ -1,0 +1,11 @@
+<script>
+// Taalknop: link naar dezelfde pagina in de andere taal (zelfde bestandsnaam in / en /en/)
+(function () {
+  var page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('nav a.nav-link').forEach(function (a) {
+    var t = (a.textContent || '').trim();
+    if (t === 'English') { a.setAttribute('href', 'en/' + page); }
+    if (t === 'Nederlands') { a.setAttribute('href', '../' + page); }
+  });
+})();
+</script>

@@ -1,0 +1,149 @@
+---
+title: "The AI fan for assessment – for lecturers"
+subtitle: "The Npuls AI fan (AI-waaier) applied to Applied Mathematics, with a check against our AI vision"
+author: "Nico Booij, lecturer in Applied Mathematics"
+date: 2026-12-15
+date-format: "D MMMM YYYY"
+number-sections: true
+---
+
+::: {.callout-tip appearance="simple"}
+This page is the **lecturers' part**. There is a separate page for students: [The AI fan for students](waaier-studenten.qmd). Section numbers refer to the [AI vision, version 0.5](visie.qmd). This is a translation of the [Dutch original](../waaier-docenten.html); the AI fan itself is a Dutch-language tool.
+:::
+
+# In brief {.unnumbered}
+
+Npuls has developed the **AI fan for assessment** (*AI-waaier voor toetsen*): a tool to set out for each assignment or test how much AI a student may use. This page summarises the fan, translates it to the practice of Applied Mathematics (TW) lecturers and shows to what extent our vision already aligns.
+
+::: kader
+**The conclusion in four points**
+
+1. **The AI fan is a practical tool**, not a vision. It helps a lecturer set out in advance, for each assignment or test, how much AI a student may use, in five categories: *no AI, planning, improving, collaborating and innovating with AI*.
+2. **Our vision already largely complies with it.** The fan uses almost the same five levels as the *AI Assessment Scale* (AIAS) that our vision already prescribes for every assignment form (vision 5.2 and 7.3). Almost all points of attention for lecturers from the fan are also in the vision; on two points the alignment is partial (chapter 4).
+3. **The vision goes further** than the fan on a number of points: AI use by lecturers, privacy and the AI Act, the four-step model, no fraud hunting and AI overproduction.
+4. **In practice:** use the fan as a Dutch-language, visual representation of the AI level in the course guide, the assignment form and the first class. Keep three TW caveats in mind: category 1 only under supervision, categories 2 and 3 cannot be checked at home, and the fan's submission lists can be shorter (chapter 3).
+:::
+
+# What is the AI fan?
+
+The AI fan was developed by Npuls, the Dutch national programme for the digital transformation of vocational and higher education (Van Beek, n.d.). There is a version for lecturers and a version for students. The lecturers' version contains, for each category, both the student's side and points of attention for the lecturer. The fan is licensed under Creative Commons Attribution 4.0: we may use and adapt it freely, with attribution.
+
+![The Npuls AI fan (Van Beek, n.d.; CC BY 4.0). Categories from left to right: 1 No AI, 2 Planning with AI (idea/structure), 3 Improving with AI (editing), 4 Collaborating with AI (supplementing), 5 Innovating with AI (co-creation).](img/waaier.png){width="80%"}
+
+**Purpose.** The fan helps lecturers make clear agreements **in advance** about AI use in assignments and exams. Students then know what is and isn't allowed, which provides clarity, transparency and equal treatment. Lecturers can use the fan when **designing** assignments and tests, **discussing** expectations with students and **assessing** work.
+
+**What the fan does not do.** The fan offers no vision on learning with AI and does not say which category fits which learning goal; that is up to the programme and the lecturer. The fan explicitly leaves privacy to the institution: it is responsible for complying with laws and regulations.
+
+**Relation to the AIAS.** The five categories correspond almost exactly to the five levels of the *AI Assessment Scale* (Perkins et al., 2024), which the NHL Stenden AI addendum and our vision already mention. The fan does not mention the AIAS, but it is in fact a Dutch-language, elaborated version of it, with examples and points of attention.
+
+| AI fan | AIAS (version 2) |
+|:---------------------|:---------------------|
+| 1 No AI | 1 No AI |
+| 2 Planning with AI (idea, structure) | 2 AI Planning |
+| 3 Improving with AI (editing) | 3 AI Collaboration |
+| 4 Collaborating with AI (supplementing) | 4 Full AI |
+| 5 Innovating with AI (co-creation) | 5 AI Exploration |
+
+# The five categories in brief
+
+The table summarises for each category what the student may do, what the student shows and where the lecturer pays attention. The examples in the fan are all writing assignments (a report of 600–800 words); in chapter 3 we translate them to TW.
+
+| Category | What may the student do? | What does the student show and submit? | Points of attention for the lecturer |
+|:--------|:--------------|:--------------|:--------------|
+| **1 No AI** | Not use AI in any way. | Own knowledge and skills. In the example: handwriting or version history, reference list, reflection on the approach. | Carry out in a **controlled setting**. Explain in advance **why** AI is not allowed; think about the test conditions. |
+| **2 Planning with AI** | AI for brainstorming, search terms, an outline or structure. The student makes the end product. | How AI was used and which choices the student made. Submits first version, final version and a description or screenshot of the AI use. | AI only for preparation. Assess the student's own thinking. Discuss the difference between seeking inspiration and having content made. |
+| **3 Improving with AI** | AI to improve own work: spelling, structure, adapting for another audience, feedback. | **First an own version**, then AI. An overview of what AI made or changed, and a reflection. | Make clear which improvements are allowed. Encourage critical use of AI feedback. Assess whether the student still understands the content. |
+| **4 Collaborating with AI** | AI in all parts: research, analysis, first draft, text. The student stays in control. | Critical use and own conclusions. An overview of how and why AI was used, with a critical reflection: what was right and what wasn't? | Assess not only the product, but also **process, choices and reflection**. Choose formats where students justify choices **orally** or in writing. |
+| **5 Innovating with AI** | AI as a creative partner to make something that isn't possible without AI. | Purposeful AI use, responsible choice of tools and prompts, opportunities and risks of AI. | Allow room for experiment. Discuss ethics (bias, authorship, responsibility). Ensure **equal access** to tools. Include AI literacy and critical thinking in the **assessment criteria**. |
+
+A common thread runs through all categories: **make clear in advance what is allowed, let the student account for their own contribution and assess the student's own thinking.** The higher the category, the more the process and the account count.
+
+# The AI fan in TW practice
+
+## Which category fits which assessment format?
+
+Our vision chooses per assignment based on one question: which thinking steps must the student learn here themselves (vision 2.1 and chapter 4)? What we **protect** (logical reasoning, critical thinking, modelling, deciding, reflecting) we assess without AI under supervision; what we **strengthen** we practise and assess *with* AI. This gives the following classification for common TW situations. It is a proposal: the examiner chooses per assignment.
+
+| Situation in TW | Category | Why |
+|:-------------------|:------:|:----------------------|
+| Written exam (e.g. statistics, calculus) | 1 | Assesses the thinking skills we protect; under supervision (track 1). |
+| Formative test in class | 1 | Shows student and lecturer what the student can do alone; does not count towards the grade. |
+| Oral exam or defence | 1 | The conversation itself is the evidence of ownership. |
+| Practice exercises and homework | 3 | Think first, then AI for explanation and feedback on one's own work (four-step model). Advice, not control. |
+| Programming practical (R, Python, Matlab) | 3–4 | AI may explain error messages and improve code; the student can explain every line. |
+| Modelling assignment or case (e.g. regression, reliability) | 4 | AI may help with analysis and code; the model choice and interpretation are done and justified by the student. |
+| Project with a client, internship, graduation | 4 | As in the professional field; with intermediate products, conversations and an account of AI use. |
+| Assignment about AI itself (e.g. bias in a model, comparing AI tools) | 5 | Here AI is the subject; opportunities, risks and limitations of AI are part of the assessment. |
+
+## What goes into the course guide and assignment form?
+
+Our vision requires that the OER (Education and Examination Regulations) and the course guide of each module and every assignment form state what is allowed with AI (vision 5.2 and 7.3). With the fan this becomes short and recognisable:
+
+1. **The category** (1 to 5), possibly with the fan image.
+2. **One sentence why**: which thinking the student learns here themselves. The fan asks for this too ("make clear why AI is not allowed").
+3. **What the student makes visible.** For categories 2 to 5: the three accounting questions from the vision: *which tool, for what? what did I do myself? how did I check it?* For category 3 and higher also an own first attempt before using AI (step 1 of the four-step model).
+4. **How it is assessed**: only the product, or also the process, intermediate products and an oral explanation.
+
+In the **first class** of the module, the lecturer discusses the categories of the assignments (vision 7.6). The students' version of the fan is a handy tool to hand out or show.
+
+## Caveats from a TW perspective
+
+The fan is useful, but we apply it in the spirit of our vision. Five caveats:
+
+- **Category 1 only under supervision.** The fan mentions a controlled setting, but gives as an example a report written at home, with version history as evidence. At home, "no AI" cannot be checked, and we don't go fraud hunting (vision 2.3). In TW, category 1 therefore means: track 1, under supervision.
+- **Categories 2 and 3 cannot be enforced at home.** Whether a student used AI only for an outline (2) or also for improvement (3) cannot be verified. For homework these categories are therefore mainly **advice for good learning**. In assessment, what counts is whether the student owns the work: can the student explain it? In case of doubt a short conversation follows, not a fraud investigation (vision 7.3).
+- **Translate writing examples to mathematics.** "First an own version" becomes in TW: first set up the problem yourself, choose an approach and make an estimate. "Improving spelling and structure" becomes: having an error message explained or having your own derivation checked.
+- **Keep submission lists short.** The fan asks per category for screenshots, overviews of AI parts and reflections. That can lead to a lot of extra paper without more learning (AI overproduction, vision 3.4). The three accounting questions from the vision suffice; they are discussed, not penalised.
+- **Category 5 deliberately and sparingly.** Room for experiment is valuable, especially in projects and graduation. But even then the student must master the thinking skills we protect; those we assess elsewhere without AI.
+
+# Does our AI vision comply with the fan?
+
+The table puts the points of attention for lecturers from the fan next to our vision (version 0.5). Section numbers refer to the vision.
+
+| Point of attention from the fan | Where in our vision | Verdict |
+|:-----------------------|:-----------------------|:--------|
+| Make clear in advance per assignment how much AI is allowed (cat. 1–5) | 5.2 and 7.3: AI level (AIAS) in every assignment form, OER and course guide; discuss in the first class. | Complies |
+| Explain **why** AI is not allowed (cat. 1) | Chapter 4: what we protect, and why; 2.1: the thinking steps the student must learn. | Complies |
+| Controlled setting and test conditions (cat. 1) | 7.1: track 1, without AI under supervision. | Complies |
+| Difference between seeking inspiration and having content made (cat. 2) | 2.1 and four-step model step 2: ask for explanation, not a ready-made solution. | Complies |
+| First an own version, then AI (cat. 3) | Four-step model step 1 "Think first"; 5.2: own attempt in the assignment form. | Complies |
+| Student explains how AI was used | 3.2 and 5.2: three accounting questions; agreement 2 (6.4). | Complies, lighter than the fan |
+| Check AI output critically | 3.2 (checking critically, hallucinating) and step 3 of the four-step model. | Complies |
+| Assess process, choices and reflection, not only the product (cat. 4–5) | 3.3 (learning process counts) and 7.2 (product, performance, process, practice). | Complies |
+| Let students justify choices orally or in writing | 7.2 (oral explanation, defence) and 7.3 (short conversation in case of doubt). | Complies |
+| The student stays in control and makes own professional judgements | 3.2: the student owns one hundred percent of the work. | Complies |
+| Ethics: transparency, bias, authorship, responsibility (cat. 5) | 6.2 and 6.3: bias, transparency, copyright, responsible for the outcome. | Complies |
+| Equal access to AI tools (cat. 5) | 6.3 and 7.6: assignments feasible with free tools or tools of the university. | Complies |
+| Dialogue in class about AI and the professional field | 3.3 (sharing experiences in the group), 7.6 (demonstrating, learning together). | Complies |
+| Privacy is the institution's responsibility (disclaimer) | 6.1 and agreement 3: anonymise, not in rejected tools, GDPR and AI Act. | Complies, goes further |
+| AI literacy and critical thinking **in the assessment criteria** (cat. 5) | Next step 5: AI literacy in the intended learning outcomes. Assessment criteria per assignment are not mentioned. | Partly: elaborate per module |
+| **Room for experiment and innovation** with AI (cat. 5) | Chapter 4: strengthening creative thinking and problem solving with AI. The emphasis is on protecting; experimenting as a goal is not explicit. | Partly: fits within the vision |
+
+**Where the vision goes further than the fan.** The fan is only about AI use by students in assignments and tests. Our vision also covers:
+
+- **AI use by lecturers** (7.5): AI as a new colleague, *human in the loop* in marking, the examiner sets the score;
+- **law and policy**: the AI Act (appendix C), the GDPR, sovereignty and the NHL Stenden addendum (chapter 8);
+- **a way of working for students**: the four-step model and the guide (chapter 5, appendix B);
+- **an attitude**: no fraud hunting, "transparent where possible, and trust beyond that" (2.3);
+- **AI overproduction and sustainability** (3.4 and 6.3).
+
+**Conclusion.** Our vision complies with the AI fan and fits it well: the fan is a handy elaboration of the AI level the vision already asks for per assignment. The vision does not need to be changed for it. The two partial points, AI literacy in the assessment criteria and room for experiment, belong to the elaboration per module (next steps 4 and 5 of the vision).
+
+# Proposal for the programme
+
+1. **Use the fan as the form for the AI level.** Where the vision says "AI level (AIAS)", lecturers can state the fan's category in the course guide and assignment form; the numbering is the same. When using the image we credit the source (CC BY 4.0).
+2. **A TW classification as a starting point.** The table in 3.1 can serve as a common starting point; the examiner chooses per assignment and explains why in one sentence.
+3. **Account briefly.** We keep the vision's three accounting questions instead of the fan's longer submission lists.
+4. **Include in the elaboration per module:** where AI literacy and critical thinking appear in the assessment criteria, and whether there is room for a category 5 assignment in a project or at graduation.
+
+# References {.unnumbered}
+
+::: {.hangindent}
+Booij, N. (2026, 14 December). *Visie op AI in het onderwijs – opleiding Toegepaste Wiskunde* (version 0.5, proposal for discussion). NHL Stenden University of Applied Sciences.
+
+NHL Stenden University of Applied Sciences (2026, 20 October). *AI in Design Based Education: Addendum bij het OO&I-beleid.* Dienst Onderwijs, Onderzoek & Internationalisering.
+
+Perkins, M., Furze, L., Roe, J., & MacVaugh, J. (2024). The Artificial Intelligence Assessment Scale (AIAS): A framework for ethical integration of generative AI in educational assessment. *Journal of University Teaching and Learning Practice, 21*(6). <https://aiassessmentscale.com/>
+
+Van Beek, L. (n.d.). *AI-waaier docent: AI-gebruik bij opdrachten en examens* (with a version for students). Npuls, Utrecht. CC BY 4.0. <https://npuls.nl/kennisbank/ai-waaier-voor-toetsen>
+:::

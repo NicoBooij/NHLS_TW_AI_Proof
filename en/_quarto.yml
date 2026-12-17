@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - visie.qmd
+    - ai-verordening.qmd
+    - toets-ai-verordening.qmd
+    - waaier-docenten.qmd
+    - waaier-studenten.qmd
+    - meedoen.qmd
+  resources:
+    - img/
+
+lang: en
+
+website:
+  title: "Applied Mathematics: AI-proof"
+  description: "Open proposal: how the Applied Mathematics programme uses AI to strengthen critical thinking. Read along, respond and join the discussion."
+  search: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: visie.qmd
+        text: AI vision (v0.5)
+      - text: EU AI Act
+        menu:
+          - href: ai-verordening.qmd
+            text: The law explained
+          - href: toets-ai-verordening.qmd
+            text: The vision checked against the law
+      - text: AI fan
+        menu:
+          - href: waaier-docenten.qmd
+            text: For lecturers
+          - href: waaier-studenten.qmd
+            text: For students
+      - href: meedoen.qmd
+        text: Join the discussion
+    right:
+      - text: "Nederlands"
+        href: ../index.html
+        aria-label: "Nederlandse versie"
+      - icon: github
+        href: https://github.com/NicoBooij/NHLS_TW_AI_Proof
+        aria-label: GitHub
+  page-footer:
+    center: "Draft – proposal for discussion, not yet adopted. An initiative of lecturers in Applied Mathematics; not an official position of the university. Translated from the Dutch original."
+
+format:
+  html:
+    theme: cosmo
+    css: stijl.css
+    include-after-body: taalknop.html
+    toc: true
+    toc-title: "On this page"
+    toc-depth: 3
+    number-sections: false
+    smooth-scroll: true
