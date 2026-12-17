@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - visie.qmd
+    - meedoen.qmd
 
 lang: nl
 
